@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-12",
-  "count": 4438,
+  "count": 4441,
   "greylisted_count": 712,
   "works": [
     {
@@ -133152,6 +133152,75 @@
       "language": "English",
       "added": "2026-12-12",
       "summary": "A Malfoid video on YouTube by Malfoid Films.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-syPHeE1ekkU",
+      "title": "Your Boyfriend | Malfoid AI Fan Film EP-04",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Sanctum_Studio_AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=syPHeE1ekkU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Sanctum_Studio_AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Yjx8Ep-VAzM",
+      "title": "Copycat — Malfoy Showed Up Wearing Harry's Dark Glasses",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Anon Media.",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Yjx8Ep-VAzM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Anon Media..",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-zaNbeT3KeOI",
+      "title": "Deku in Harry Potter | Izuku x Female Draco Malfoy | MHA Texting Story Part 07",
+      "kinds": [
+        "video"
+      ],
+      "creator": "TEXTORIA",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=zaNbeT3KeOI",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by TEXTORIA.",
       "tags": [
         "video",
         "youtube"
