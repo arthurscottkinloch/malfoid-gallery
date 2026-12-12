@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-12",
-  "count": 4419,
+  "count": 4438,
   "greylisted_count": 712,
   "works": [
     {
@@ -132715,6 +132715,443 @@
       "language": "English",
       "added": "2026-12-12",
       "summary": "A Malfoid video on YouTube by Lorelight Films.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-wzwnQh9rwj0",
+      "title": "\"The Yule Ball\" | Malfoid (Ep. 4)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Dracaena Malfoy | Malfoid",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=wzwnQh9rwj0",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Dracaena Malfoy | Malfoid.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-KP0M7c1-Uns",
+      "title": "Malfoid | A Familiar Name | Episode 3 sneak peek",
+      "kinds": [
+        "video"
+      ],
+      "creator": "TheClaymoreSword",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=KP0M7c1-Uns",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by TheClaymoreSword.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-mrF3VlW27QI",
+      "title": "Malfoid | Draconia's Feelings | Special Episode Part 1",
+      "kinds": [
+        "video"
+      ],
+      "creator": "TheClaymoreSword",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=mrF3VlW27QI",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by TheClaymoreSword.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-d9xJE91LWUo",
+      "title": "Malfoid - Jingle Bells",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Dailypieces",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=d9xJE91LWUo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Dailypieces.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-lhuTBmO58Hw",
+      "title": "Malfoid Episode 1 - Another Argument with Potter",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Samji Smokes",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=lhuTBmO58Hw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Samji Smokes.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-VzOCpc7ivQ4",
+      "title": "Draconia Malfoy | Part 4:Behind Closed Doors | Malfoid | Harry | Enemies to Lovers | Fantasy Romance",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Vellume Studios",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=VzOCpc7ivQ4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Vellume Studios.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-i_c-sDPIdEs",
+      "title": "Draconia Malfoy: Chaos Reign E01 — Anniversary",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Mouse",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=i_c-sDPIdEs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Mouse.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-YNt63iBdrng",
+      "title": "[Brooklyn就是布鲁克林]Ginny or Malfoy? #malfoid #Malfoy #MalfoyGirl #HarryPotter #HarryPotterFanart",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Beyond4AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=YNt63iBdrng",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Beyond4AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-i1SJ90O54do",
+      "title": "[Muses某猫]Do you hate me that much, Potter?",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Beyond4AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=i1SJ90O54do",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Beyond4AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-nxlH47-rKG4",
+      "title": "The Emerald Owl - Malfoid Alt",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Emerald Owl",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=nxlH47-rKG4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by The Emerald Owl.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-KYt8jPezqpc",
+      "title": "The Emerald Owl - Haters Gonna Hate",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Emerald Owl",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=KYt8jPezqpc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by The Emerald Owl.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-DvulfP50kIE",
+      "title": "The Friday Night Dare🔥/ Malfoid Publicly Claimed Potter | Full AI Mini-Series #malfoyd",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Very Drama Lab",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=DvulfP50kIE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Very Drama Lab.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-kZFmNtXrFzc",
+      "title": "Lost and Found 🧣 Draconia × Harry in 1950s London | Fan Film",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Lord Of Happyness",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=kZFmNtXrFzc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Lord Of Happyness.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-s9JWSbQEYpM",
+      "title": "The Weeknd & Ariana Grande — Save Your Tears (Remix) con Draconia Malfoy!",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Ethanpoz01",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=s9JWSbQEYpM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Ethanpoz01.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-8DQMI82GjYU",
+      "title": "Wait... Did Fem Draco Just Call Him \"HARRY\"?! 😳❤️ | Hermione Was Shook!",
+      "kinds": [
+        "video"
+      ],
+      "creator": "KLE_DUBS",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=8DQMI82GjYU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by KLE_DUBS.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Z2Zd3PAmbq4",
+      "title": "Malfoid: No Mercy Magic | The Chronicles of Bone",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Nightbloom Studios",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Z2Zd3PAmbq4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Nightbloom Studios.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-SKM5qYriAkE",
+      "title": "Detention Pt 2",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Josh Rother",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=SKM5qYriAkE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Josh Rother.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-pTLt-dlhtk0",
+      "title": "Draconia hung the mistletoe herself and still had the audacity to blame tradition.",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Malfoid Films",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=pTLt-dlhtk0",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Malfoid Films.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-3poAISyUOII",
+      "title": "Harry Smiled at Draconia… and She Almost Forgot to Hate Him 💚",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Malfoid Films",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=3poAISyUOII",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-12",
+      "summary": "A Malfoid video on YouTube by Malfoid Films.",
       "tags": [
         "video",
         "youtube"
