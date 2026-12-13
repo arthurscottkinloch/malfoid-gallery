@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-12",
-  "count": 4441,
+  "latest_added": "2026-12-13",
+  "count": 4458,
   "greylisted_count": 712,
   "works": [
     {
@@ -133221,6 +133221,397 @@
       "language": "English",
       "added": "2026-12-12",
       "summary": "A Malfoid video on YouTube by TEXTORIA.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-kltmqjSZULw",
+      "title": "Malfoid | The Goblet of Fire (Part Three) – A Weasley Christmas",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Astraeus",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=kltmqjSZULw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Astraeus.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-NgrfrzFoO4o",
+      "title": "Something Lovely | Malfoid AI Fan Film EP-05",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Sanctum_Studio_AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=NgrfrzFoO4o",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Sanctum_Studio_AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-hWSumsuRqbg",
+      "title": "Ginny Doesn't Know",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Ascendant Art",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=hWSumsuRqbg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Ascendant Art.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-mqSpI80EJ6c",
+      "title": "Before I Make a Move 💔 | Harry Potter & Draconia Malfoy | Official music video",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Shadowvale Cinema",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=mqSpI80EJ6c",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Shadowvale Cinema.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-L8Uv968sa8g",
+      "title": "Draconia's School of Spite and Sorcery | A small matter of scale",
+      "kinds": [
+        "video"
+      ],
+      "creator": "SlopHouse Studios",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=L8Uv968sa8g",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by SlopHouse Studios.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-vVqQx1RKP8Q",
+      "title": "Keepers At Hogwarts- Prisoner of Cats #anime #harrypotter #potterverse #jkrowling #malfoid #hogwarts",
+      "kinds": [
+        "video"
+      ],
+      "creator": "CMDobbs",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=vVqQx1RKP8Q",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by CMDobbs.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-KyjZ2O5SPxY",
+      "title": "What If Harry Saw Through Malfoid? | Original Song · World 001",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Anisongate: What If",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=KyjZ2O5SPxY",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Anisongate: What If.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-tDcUj9LsFas",
+      "title": "Darconia Malfoid - THE MUSCIAL (11. I said it!)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Sky Brandl73",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=tDcUj9LsFas",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Sky Brandl73.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-9Bsa_jwHdyQ",
+      "title": ". FEM DRACO BLACKMAILED LUCIUS ABOUT HIS HAIRLINE TO TAKE HER SONS TO COMIC-CON?! 😱🐍⚡",
+      "kinds": [
+        "video"
+      ],
+      "creator": "MINDA DUBS",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=9Bsa_jwHdyQ",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by MINDA DUBS.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-wEL85eQ0EP8",
+      "title": "Miss Malfoy EP1 – Part 1: Something That Hasn't Happened in a Hundred Years | Draconia × Harry",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Draconia Edits",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=wEL85eQ0EP8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Draconia Edits.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-LEQ2dEZVSiE",
+      "title": "The Emerald Owl - Malfoid Academia",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Emerald Owl",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=LEQ2dEZVSiE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by The Emerald Owl.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-AnlgtighZYA",
+      "title": "Draconia: Multiversal Takedown - Season 1 Episode 1",
+      "kinds": [
+        "video"
+      ],
+      "creator": "A-Illusion Creative",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=AnlgtighZYA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by A-Illusion Creative.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Nq_7U8cVYeo",
+      "title": "Detention Pt 3",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Josh Rother",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Nq_7U8cVYeo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Josh Rother.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-VzR8TXvHrkM",
+      "title": "HarryxDraconia - After Dark",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Twinturboh6",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=VzR8TXvHrkM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Twinturboh6.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-N8eXshx44Kg",
+      "title": "[Muses某猫]Do you dare to swear? #malfoid #Malfoy #MalfoyGirl #HarryPotter #HarryPotterFanart",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Beyond4AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=N8eXshx44Kg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Beyond4AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-WRlYTACFh7k",
+      "title": "Malfoid: Harry's Sacrifice",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Arkwrite AI studio",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=WRlYTACFh7k",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Arkwrite AI studio.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-BYXn_p05NWs",
+      "title": "❤️ Harry Potter & Draconia Malfoy | The Goblet of Fire 🪄🐍 EP.15",
+      "kinds": [
+        "video"
+      ],
+      "creator": "VINITSHOT-009",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=BYXn_p05NWs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by VINITSHOT-009.",
       "tags": [
         "video",
         "youtube"
