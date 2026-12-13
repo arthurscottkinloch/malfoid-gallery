@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-13",
-  "count": 4464,
+  "count": 4475,
   "greylisted_count": 712,
   "works": [
     {
@@ -133830,6 +133830,259 @@
       "language": "English",
       "added": "2026-12-13",
       "summary": "A Malfoid video on YouTube by Nova AI Storyverse.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-PFiqN5c4uAA",
+      "title": "Malfoy Called Harry Handsome... ON PURPOSE?! 😳💚",
+      "kinds": [
+        "video"
+      ],
+      "creator": "V Arise",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=PFiqN5c4uAA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by V Arise.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Sf0iZrnQbhY",
+      "title": "Malfoy Tried to Win Harry a Gift",
+      "kinds": [
+        "video"
+      ],
+      "creator": "V Arise",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Sf0iZrnQbhY",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by V Arise.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-px1KL_Jn4fo",
+      "title": "Malfoy Threw a Snowball at Harry... For THIS",
+      "kinds": [
+        "video"
+      ],
+      "creator": "V Arise",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=px1KL_Jn4fo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by V Arise.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-wgxx8QFzu7s",
+      "title": "She Saw Everything — Draconia's Second Year ✨",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Lord Of Happyness",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=wgxx8QFzu7s",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Lord Of Happyness.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-eb1a2piuN7E",
+      "title": "She Saw Everything 👀 Part 0: The Flying Car",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Lord Of Happyness",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=eb1a2piuN7E",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Lord Of Happyness.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-iq1INENjs7Y",
+      "title": "Ginny 👀 Made Draconia Malfoy Jealous!✨#harrypotter",
+      "kinds": [
+        "video"
+      ],
+      "creator": "AQ STORIES",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=iq1INENjs7Y",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by AQ STORIES.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-DhRzYSKTshU",
+      "title": "DRACONIA MALFOY — Somewhere in the Silence 🖤",
+      "kinds": [
+        "video"
+      ],
+      "creator": "TAIROOM",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=DhRzYSKTshU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by TAIROOM.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-jZlneAZVBas",
+      "title": "SOMEWHERE IN THE SILENCE 🖤 / Draconia Malfoy / A Love That Never Faded#reels #shorts #dracomalfoy",
+      "kinds": [
+        "video"
+      ],
+      "creator": "TAIROOM",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=jZlneAZVBas",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by TAIROOM.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-mHyo-yOldYs",
+      "title": "Shall We Take Revenge? Part 7#FakeDating #EnemiesToLovers #slowburnromance #harrypotter #malfoidedit",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Nick",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=mHyo-yOldYs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Nick.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-L9kWjCoLdLM",
+      "title": "Draco Waited at the Door #harrypotter #malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Hogwarts • Comics & Mysteries",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=L9kWjCoLdLM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Hogwarts • Comics & Mysteries.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-pD30GUi2WV8",
+      "title": "The Music Cut Out Mid-Waltz #harrypotter #malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Hogwarts • Comics & Mysteries",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=pD30GUi2WV8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-13",
+      "summary": "A Malfoid video on YouTube by Hogwarts • Comics & Mysteries.",
       "tags": [
         "video",
         "youtube"
