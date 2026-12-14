@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-13",
-  "count": 4475,
+  "latest_added": "2026-12-14",
+  "count": 4478,
   "greylisted_count": 712,
   "works": [
     {
@@ -35941,6 +35941,11 @@
         {
           "url": "https://www.youtube.com/watch?v=YvH7W_bil4s",
           "label": "TEIFF EP 6 – Just Kisses, Potter! | Harry × Draconia Malfoy",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_65Rxjsmuq4",
+          "label": "TEIFF EP 7 [2/2] - A Love Left in Pieces 💔 | Harry × Draconia Malfoy",
           "also": []
         }
       ],
@@ -134088,6 +134093,75 @@
       "language": "English",
       "added": "2026-12-13",
       "summary": "A Malfoid video on YouTube by Hogwarts • Comics & Mysteries.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Swwchb1r9LI",
+      "title": "Chapter 40 P1 | The Villainess Malfoy [Podfic]",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Restricted Shelf",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Swwchb1r9LI",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "Malfoid video on YouTube by The Restricted Shelf.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-VUbmx3FrcbM",
+      "title": "Chapter 40 P2 | The Villainess Malfoy [Podfic]",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Restricted Shelf",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=VUbmx3FrcbM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "Malfoid video on YouTube by The Restricted Shelf.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-ooz0sjy76U4",
+      "title": "Dracilla Malfoy - Beyond the Spell -Sunday Bonus #malfoid #malfoy #harrypotter #enemiestolovers #ai",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Astor Street Media",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=ooz0sjy76U4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "Malfoid video on YouTube by Astor Street Media.",
       "tags": [
         "video",
         "youtube"

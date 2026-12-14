@@ -9836,6 +9836,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=MllyhvuZ4bc", label: "TEIFF EP 2 - A Growing Connection | Harry × Draconia Malfoy", also: ["https://malfoid.duckdns.org/video/Hidden%20Potter/2026-12-01%20TEIFF%20EP%202%20-%20A%20Growing%20Connection%20%EF%BD%9C%20Harry%20%C3%97%20Draconia%20Malfoy.mp4"]}
       - {url: "https://www.youtube.com/watch?v=JlCImS1jGo0", label: "THE ENEMY I FELL FOR – EPISODE 1 | Harry × Draconia Malfoy", also: ["https://malfoid.duckdns.org/video/Hidden%20Potter/2026-11-29%20THE%20ENEMY%20I%20FELL%20FOR%20%E2%80%93%20EPISODE%201%20%EF%BD%9C%20Harry%20%C3%97%20Draconia%20Malfoy.mp4"]}
       - {url: "https://www.youtube.com/watch?v=YvH7W_bil4s", label: "TEIFF EP 6 – Just Kisses, Potter! | Harry × Draconia Malfoy"}
+      - {url: "https://www.youtube.com/watch?v=_65Rxjsmuq4", label: "TEIFF EP 7 [2/2] - A Love Left in Pieces 💔 | Harry × Draconia Malfoy"}
     tags: [video, youtube]
   - id: "video-yt-ADinza7It2M"
     title: "Draconia Malfoy and the Secret Her Family Buried | Harry Potter Anime | SCAR & SILVER Ep. 2"
@@ -44808,4 +44809,37 @@ works:
     language: "English"
     added: 2026-12-13
     summary: "A Malfoid video on YouTube by Hogwarts • Comics & Mysteries."
+    tags: ["video", "youtube"]
+  - id: "video-yt-Swwchb1r9LI"
+    title: "Chapter 40 P1 | The Villainess Malfoy [Podfic]"
+    first_name: ""
+    kind: video
+    creator: "The Restricted Shelf"
+    url: "https://www.youtube.com/watch?v=Swwchb1r9LI"
+    embed: "https://www.youtube.com/watch?v=Swwchb1r9LI"
+    language: "English"
+    added: 2026-12-14
+    summary: "Malfoid video on YouTube by The Restricted Shelf."
+    tags: ["video", "youtube"]
+  - id: "video-yt-VUbmx3FrcbM"
+    title: "Chapter 40 P2 | The Villainess Malfoy [Podfic]"
+    first_name: ""
+    kind: video
+    creator: "The Restricted Shelf"
+    url: "https://www.youtube.com/watch?v=VUbmx3FrcbM"
+    embed: "https://www.youtube.com/watch?v=VUbmx3FrcbM"
+    language: "English"
+    added: 2026-12-14
+    summary: "Malfoid video on YouTube by The Restricted Shelf."
+    tags: ["video", "youtube"]
+  - id: "video-yt-ooz0sjy76U4"
+    title: "Dracilla Malfoy - Beyond the Spell -Sunday Bonus #malfoid #malfoy #harrypotter #enemiestolovers #ai"
+    first_name: ""
+    kind: video
+    creator: "Astor Street Media"
+    url: "https://www.youtube.com/watch?v=ooz0sjy76U4"
+    embed: "https://www.youtube.com/watch?v=ooz0sjy76U4"
+    language: "English"
+    added: 2026-12-14
+    summary: "Malfoid video on YouTube by Astor Street Media."
     tags: ["video", "youtube"]
