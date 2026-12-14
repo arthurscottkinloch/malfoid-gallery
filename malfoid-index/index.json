@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-14",
-  "count": 4478,
+  "count": 4491,
   "greylisted_count": 712,
   "works": [
     {
@@ -134162,6 +134162,305 @@
       "language": "English",
       "added": "2026-12-14",
       "summary": "Malfoid video on YouTube by Astor Street Media.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-9NTjlthb4h4",
+      "title": "Malfoid - The Bet",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Skyron_AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=9NTjlthb4h4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by Skyron_AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-5WtrzjF8Jiw",
+      "title": "We can do better | Xmas special | Draconia Malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "bobsbot",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=5WtrzjF8Jiw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by bobsbot.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-wCUlr4BWYFk",
+      "title": "Malfoid : Make Potter Fall for Me 💘 | EP.01 The 7-Day Bet",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Neo Movies",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=wCUlr4BWYFk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by Neo Movies.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-NAUuQfsrwNo",
+      "title": "LOVE TRIANGLE | 💔 Draconia Malfoy.✨",
+      "kinds": [
+        "video"
+      ],
+      "creator": "ShortCNeha",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=NAUuQfsrwNo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by ShortCNeha.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-49mj8G2eDY4",
+      "title": "Deku in Harry Potter | Dating Female Draco's Best Friend! | 500 Special | MHA Texting Story",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Ghost Texting",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=49mj8G2eDY4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by Ghost Texting.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-vIZew5kEV-o",
+      "title": "The Mistletoe Only Traps People Who Secretly Love Each Other… It Trapped Us",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Inkiness",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=vIZew5kEV-o",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by Inkiness.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-W350jYU1nXc",
+      "title": "Draconia Malfoid - THE MUSICAL (Emerald & Silver)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Sky Brandl73",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=W350jYU1nXc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by Sky Brandl73.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-0PJfevR4PMg",
+      "title": "Taught to Hate - Episode 1 | Malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Forgotten Chapter",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=0PJfevR4PMg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by The Forgotten Chapter.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-WXRlSXqXnM8",
+      "title": "Malfoy Insulted Hermione… And Harry Lost Control 😳 I Harry & Malfoy",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Last Anamoly",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=WXRlSXqXnM8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by The Last Anamoly.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-vgVKU8uSeL0",
+      "title": "Vexie Volt - My Sweetest Enemy | Draconia Malfoy | Harry Potter",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Vexie Volt",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=vgVKU8uSeL0",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by Vexie Volt.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-GXUyjcAj-24",
+      "title": "Draconia Gets Jealous... But She Always Forgives Harry! ❤️😂 | A Love Story",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Skeletor",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=GXUyjcAj-24",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by Skeletor.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-jcGzHnCH640",
+      "title": "Harry Potter is getting jealous of Miss Malfoy male friend #harrypotter #malfoy #malfoid #romantic",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DramaAI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=jcGzHnCH640",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by DramaAI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-q_q24-2HBHY",
+      "title": "Malfoy Gets Locked in a Broom Closet With Potter #shorts #short #malfoy",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Oriam AI Studio",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=q_q24-2HBHY",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by Oriam AI Studio.",
       "tags": [
         "video",
         "youtube"
