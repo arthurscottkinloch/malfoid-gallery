@@ -2594,6 +2594,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=a3ma8EnlDl4", label: "Somehow I'm The Only Guy At Wizarding School: Year 3 (Malfoid Inspired) Anime opening", also: ["https://malfoid.duckdns.org/video/That%20One%20Belgian%20%28thatonebelgian%29/2026-10-14%20Somehow%20I%27m%20The%20Only%20Guy%20At%20Wizarding%20School%EF%BC%9A%20Year%203%20%28Malfoid%20Inspired%29%20Anime%20opening.mp4"]}
       - {url: "https://www.youtube.com/watch?v=267irSL4nDM", label: "Somehow I'm The Only Guy At Wizarding School: Year Two (Malfoid Inspired)", also: ["https://malfoid.duckdns.org/video/That%20One%20Belgian%20%28thatonebelgian%29/2026-10-08%20Somehow%20I%27m%20The%20Only%20Guy%20At%20Wizarding%20School%EF%BC%9A%20Year%20Two%20%28Malfoid%20Inspired%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=FPxL2u9EuVY", label: "Somehow I'm the only guy at wizarding school: Year One (Malfoid Romcom)", also: ["https://malfoid.duckdns.org/video/That%20One%20Belgian%20%28thatonebelgian%29/2026-10-04%20Somehow%20I%27m%20the%20only%20guy%20at%20wizarding%20school%EF%BC%9A%20Year%20One%20%28Malfoid%20Romcom%29.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=Ot79sLa6URY", label: "Somehow I'm The Only Guy At Wizarding School: Year 7 (Malfoid final)"}
     tags: [music-video, anime, ai-generated, subtitled]
   - id: "creator-thatonebelgian"
     thumb: "https://i.ytimg.com/vi/PtRWLuY_f18/hqdefault.jpg"
@@ -44985,4 +44986,26 @@ works:
     language: "English"
     added: 2026-12-14
     summary: "A Malfoid video on YouTube by Oriam AI Studio."
+    tags: ["video", "youtube"]
+  - id: "video-yt-A2Wdf1vCHSM"
+    title: "Malfoid | A Familiar Name | Episode 3"
+    first_name: ""
+    kind: video
+    creator: "TheClaymoreSword"
+    url: "https://www.youtube.com/watch?v=A2Wdf1vCHSM"
+    embed: "https://www.youtube.com/watch?v=A2Wdf1vCHSM"
+    language: "English"
+    added: 2026-12-14
+    summary: "A Malfoid video on YouTube by TheClaymoreSword."
+    tags: ["video", "youtube"]
+  - id: "video-yt-iDxQ9Glpujk"
+    title: "Draconia Ep - 48"
+    first_name: ""
+    kind: video
+    creator: "Galo Gonzalez"
+    url: "https://www.youtube.com/watch?v=iDxQ9Glpujk"
+    embed: "https://www.youtube.com/watch?v=iDxQ9Glpujk"
+    language: "English"
+    added: 2026-12-14
+    summary: "A Malfoid video on YouTube by Galo Gonzalez."
     tags: ["video", "youtube"]

@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-14",
-  "count": 4491,
+  "count": 4493,
   "greylisted_count": 712,
   "works": [
     {
@@ -8089,6 +8089,11 @@
           "also": [
             "https://malfoid.duckdns.org/video/That%20One%20Belgian%20%28thatonebelgian%29/2026-10-04%20Somehow%20I%27m%20the%20only%20guy%20at%20wizarding%20school%EF%BC%9A%20Year%20One%20%28Malfoid%20Romcom%29.mp4"
           ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ot79sLa6URY",
+          "label": "Somehow I'm The Only Guy At Wizarding School: Year 7 (Malfoid final)",
+          "also": []
         }
       ],
       "items": [],
@@ -134461,6 +134466,52 @@
       "language": "English",
       "added": "2026-12-14",
       "summary": "A Malfoid video on YouTube by Oriam AI Studio.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-A2Wdf1vCHSM",
+      "title": "Malfoid | A Familiar Name | Episode 3",
+      "kinds": [
+        "video"
+      ],
+      "creator": "TheClaymoreSword",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=A2Wdf1vCHSM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by TheClaymoreSword.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-iDxQ9Glpujk",
+      "title": "Draconia Ep - 48",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=iDxQ9Glpujk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-14",
+      "summary": "A Malfoid video on YouTube by Galo Gonzalez.",
       "tags": [
         "video",
         "youtube"
