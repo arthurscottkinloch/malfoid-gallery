@@ -587,7 +587,7 @@ entries:
     input: "input/2026-11-06-advent-14.yaml"
     image: "images/2026-11-06-advent-14.jpg"
     planned: 2026-12-14
-    posted:
+    posted: {date: 2026-12-14, x: "https://x.com/rhedak1/status/2132230969461719262"}
   - id: "2026-11-06-advent-15"
     title: "Advent day 15: building snowman"
     created: 2026-11-06
@@ -769,7 +769,7 @@ entries:
     input: "input/2026-12-01-31days-14.yaml"
     image: "images/2026-12-01-31days-14.jpg"
     planned: 2026-12-14
-    posted:
+    posted: {date: 2026-12-14, x: "https://x.com/rhedak1/status/2132258905992642842"}
   - id: "2026-12-01-31days-15"
     title: "Day 15: Ridiculous gingerbread castle"
     created: 2026-12-01
