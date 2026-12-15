@@ -45009,3 +45009,58 @@ works:
     added: 2026-12-14
     summary: "A Malfoid video on YouTube by Galo Gonzalez."
     tags: ["video", "youtube"]
+  - id: "video-yt-X0PWxl9WHc4"
+    title: "Draconia Ep - 49"
+    first_name: ""
+    kind: video
+    creator: "Galo Gonzalez"
+    url: "https://www.youtube.com/watch?v=X0PWxl9WHc4"
+    embed: "https://www.youtube.com/watch?v=X0PWxl9WHc4"
+    language: "English"
+    added: 2026-12-15
+    summary: "A Malfoid video on YouTube by Galo Gonzalez."
+    tags: ["video", "youtube"]
+  - id: "video-yt-x01WR1bKXAs"
+    title: "Draconia Ep - 52"
+    first_name: ""
+    kind: video
+    creator: "Raw AI Legends"
+    url: "https://www.youtube.com/watch?v=x01WR1bKXAs"
+    embed: "https://www.youtube.com/watch?v=x01WR1bKXAs"
+    language: "English"
+    added: 2026-12-15
+    summary: "A Malfoid video on YouTube by Raw AI Legends."
+    tags: ["video", "youtube"]
+  - id: "video-yt-eYGDUfNKZO8"
+    title: "Dracilla Malfoy: Beyond the Spell Episode 2-1 #malfoid #malfoy #harrypotter #enemiestolovers #ai"
+    first_name: ""
+    kind: video
+    creator: "Astor Street Media"
+    url: "https://www.youtube.com/watch?v=eYGDUfNKZO8"
+    embed: "https://www.youtube.com/watch?v=eYGDUfNKZO8"
+    language: "English"
+    added: 2026-12-15
+    summary: "A Malfoid video on YouTube by Astor Street Media."
+    tags: ["video", "youtube"]
+  - id: "video-yt-2E6IO-j78ao"
+    title: "A Princess Needs A Prince Part 9"
+    first_name: ""
+    kind: video
+    creator: "Steampunk Papercut"
+    url: "https://www.youtube.com/watch?v=2E6IO-j78ao"
+    embed: "https://www.youtube.com/watch?v=2E6IO-j78ao"
+    language: "English"
+    added: 2026-12-15
+    summary: "A Malfoid video on YouTube by Steampunk Papercut."
+    tags: ["video", "youtube"]
+  - id: "video-yt-c0M9l6B3trE"
+    title: "...You've got nerve. (TS Malfoy)"
+    first_name: ""
+    kind: video
+    creator: "Blink Studio"
+    url: "https://www.youtube.com/watch?v=c0M9l6B3trE"
+    embed: "https://www.youtube.com/watch?v=c0M9l6B3trE"
+    language: "English"
+    added: 2026-12-15
+    summary: "A Malfoid video on YouTube by Blink Studio."
+    tags: ["video", "youtube"]

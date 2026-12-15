@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-14",
-  "count": 4493,
+  "latest_added": "2026-12-15",
+  "count": 4498,
   "greylisted_count": 712,
   "works": [
     {
@@ -134512,6 +134512,121 @@
       "language": "English",
       "added": "2026-12-14",
       "summary": "A Malfoid video on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-X0PWxl9WHc4",
+      "title": "Draconia Ep - 49",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=X0PWxl9WHc4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-15",
+      "summary": "A Malfoid video on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-x01WR1bKXAs",
+      "title": "Draconia Ep - 52",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Raw AI Legends",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=x01WR1bKXAs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-15",
+      "summary": "A Malfoid video on YouTube by Raw AI Legends.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-eYGDUfNKZO8",
+      "title": "Dracilla Malfoy: Beyond the Spell Episode 2-1 #malfoid #malfoy #harrypotter #enemiestolovers #ai",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Astor Street Media",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=eYGDUfNKZO8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-15",
+      "summary": "A Malfoid video on YouTube by Astor Street Media.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-2E6IO-j78ao",
+      "title": "A Princess Needs A Prince Part 9",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Steampunk Papercut",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=2E6IO-j78ao",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-15",
+      "summary": "A Malfoid video on YouTube by Steampunk Papercut.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-c0M9l6B3trE",
+      "title": "...You've got nerve. (TS Malfoy)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Blink Studio",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=c0M9l6B3trE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-15",
+      "summary": "A Malfoid video on YouTube by Blink Studio.",
       "tags": [
         "video",
         "youtube"
