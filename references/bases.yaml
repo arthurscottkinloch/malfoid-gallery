@@ -1,0 +1,36 @@
+# Base Malfoid characters: the character reference (image 1) for Grok Imagine.
+# Used by scripts/ideas.py --base <id> or --base random. Without --base the output is unchanged
+# and uses the outfit's usual Draconia reference (ideas/outfits.yaml `bases`).
+# default: the base used when --base is not given.
+# reference: the image used as the generation reference (image 1): Draconia's full-body reference, or
+#   for the platinum bases the front-view crop (left third) of the turnaround sheet.
+# sheet: the full turnaround sheet (front, side, back), kept for reference; not used for generation.
+# identity: replaces "same face, hair, braid and art style" in the prompt (default base: unchanged).
+# hair: short hair description.
+# outfit_socks_shoes: replaces "black knee-high socks and polished black loafers" in uniform outfit text.
+# adult: every base is an adult woman (SFW rules, see README).
+default: draconia
+bases:
+  - id: draconia
+    name: "Draconia (current base)"
+    reference: "references/draconia-uniform-fullbody.jpg"
+    hair: "long straight pale-blonde hair with a side braid over her left shoulder"
+    identity: "same face, hair, braid and art style"
+    outfit_socks_shoes: "black knee-high socks and polished black loafers"
+    weight: 1
+  - id: platinum-open
+    name: "Platinum Malfoid, open hair (webcomic)"
+    reference: "references/malfoid-platinum-open-hair-front.png"
+    sheet: "references/malfoid-platinum-open-hair.png"
+    hair: "long straight platinum-blonde hair worn open, with two thin braids framing her face"
+    identity: "same face, platinum-blonde hair worn long and open with two thin side braids, and art style"
+    outfit_socks_shoes: "white knee-high socks and black Mary Jane shoes"
+    weight: 1
+  - id: platinum-ponytail
+    name: "Platinum Malfoid, ponytail with ribbon (webcomic)"
+    reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+    sheet: "references/malfoid-platinum-ponytail-ribbon.png"
+    hair: "platinum-blonde hair in a high ponytail tied with a dark green ribbon, with two thin side braids"
+    identity: "same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style"
+    outfit_socks_shoes: "white knee-high socks and black Mary Jane shoes"
+    weight: 1

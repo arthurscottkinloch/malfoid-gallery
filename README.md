@@ -54,6 +54,14 @@ references/           base reference images of Draconia
                           on post a22d4f44 -> post f0a396f0); faint pink fringe at the robe hem and loafer soles
   draconia-vest-fullbody-transparent.png     RGBA, transparent version of draconia-vest-fullbody.jpg (Grok Imagine Remove Background
                           on post 918f66cf -> post 23617d71); faint pink fringe at the loafer soles
+  malfoid-platinum-open-hair.png        base Malfoid from the webcomic: platinum-blonde hair worn open, two thin side braids
+                          (turnaround sheet: front, side, back)
+  malfoid-platinum-ponytail-ribbon.png  base Malfoid from the webcomic: platinum-blonde high ponytail with a dark green
+                          ribbon, two thin side braids (turnaround sheet: front, side, back)
+  malfoid-platinum-open-hair-front.png  front view only (left third of the turnaround sheet), the generation reference
+  malfoid-platinum-ponytail-ribbon-front.png  front view only (left third of the turnaround sheet), the generation reference
+  bases.yaml              the base Malfoids (draconia, platinum-open, platinum-ponytail) with reference, hair
+                          description and prompt wording, for scripts/ideas.py --base
   poses/                  mannequin pose references from Shisei (CC0), shisei-<P###|U###>-<view>.webp,
                           900x1200; LICENSE-images and NOTICE from Shisei alongside
 images/               generated images, the original Grok Imagine JPGs, unchanged
@@ -150,6 +158,8 @@ python3 scripts/ideas.py --season winter --theme christmas --tsundere
 python3 scripts/ideas.py --outfit gown           # or --setting library, --coverage summer
 python3 scripts/ideas.py --pose shisei-P012 --view diag   # a given pose / view (front, diag, side)
 python3 scripts/ideas.py --style rough-doodle    # force an art style (ids in ideas/styles.yaml)
+python3 scripts/ideas.py --base random --seed 7  # also pick a base Malfoid at random (seeded, reproducible)
+python3 scripts/ideas.py --base platinum-open    # use one base Malfoid (ids in references/bases.yaml)
 python3 scripts/ideas.py --seed 7 --yaml > /tmp/idea.yaml
 # make the image in Grok Imagine from the base post (image 1) + pose_ref (image 2) + prompt, download it, then:
 python3 scripts/add_entry.py --idea /tmp/idea.yaml --image ~/Downloads/result.jpg \
@@ -181,6 +191,14 @@ robe-less uniform edits from the vest base post, and the gown and formal dresses
 | `ideas/emotions.yaml` | expressions, most of them tsundere |
 | `ideas/skin.yaml` | coverage levels: modest, casual, summer, swimwear |
 | `ideas/styles.yaml` | art styles with weights: `anime` (default, ~80%) and alternates (rough doodle, watercolor, 90s cel, picture book, pencil sketch) |
+
+Base Malfoids: `references/bases.yaml` lists three base characters: `draconia` (the current base), `platinum-open`
+and `platinum-ponytail` (platinum-blonde webcomic designs, turnaround sheets in `references/`). `--base <id>` uses
+that base and `--base random` picks one with its own seeded random stream (`base-<seed>`), so the seed's other picks
+stay the same. A non-default base swaps the prompt's "same face, hair, braid and art style" for that base's hair
+description, uses its front-view crop as image 1 (`base_post: null`, since the new bases have no Grok base post),
+and changes uniform socks and shoes to white knee-high socks and black Mary Janes. The output records
+`base_character`. Without `--base` the output is exactly as before, using Draconia.
 
 ### Art style lever
 

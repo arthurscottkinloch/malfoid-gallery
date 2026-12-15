@@ -13,6 +13,8 @@ image from Shisei (references/poses/, CC0) whose path is printed as pose_ref.
   python3 scripts/ideas.py --pose shisei-P012 --view diag
   python3 scripts/ideas.py --style rough-doodle      # force an art style (default: anime ~80%)
   python3 scripts/ideas.py --seed 7 --yaml > /tmp/idea.yaml
+  python3 scripts/ideas.py --base random --seed 7      # also pick a base Malfoid (references/bases.yaml)
+  python3 scripts/ideas.py --base platinum-ponytail  # use one base Malfoid
   python3 scripts/add_entry.py --idea /tmp/idea.yaml --image result.jpg --result-post URL
 
 SFW is enforced here, not just in the data: see check_sfw() and the README.
@@ -158,14 +160,55 @@ def pose_text(p, s):
     return t
 
 
-def build_prompt(d, o, s, p, view, e, season, theme, style=None):
+DEFAULT_SOCKS_SHOES = "black knee-high socks and polished black loafers"
+
+
+def load_bases():
+    b = miniyaml.load(os.path.join(ROOT, "references", "bases.yaml"))
+    ids = [x["id"] for x in b["bases"]]
+    if b.get("default") not in ids:
+        raise SystemExit("references/bases.yaml: default base not listed")
+    for x in b["bases"]:
+        check_sfw(" ".join(str(x.get(k, "")) for k in ("id", "name", "hair", "identity")),
+                  f"references/bases.yaml:{x['id']}")
+        if not os.path.isfile(os.path.join(ROOT, x["reference"])):
+            raise SystemExit(f"base {x['id']}: missing image {x['reference']}")
+    return b
+
+
+def pick_base(seed, a):
+    """Base Malfoid from its own RNG stream (seeded "base-<seed>"), so the other picks of a seed don't change.
+    Returns None when --base is not given (output stays exactly as before bases existed)."""
+    if not getattr(a, "base", None):
+        return None
+    b = load_bases()
+    by_id = {x["id"]: x for x in b["bases"]}
+    if a.base == "random":
+        rng = random.Random(f"base-{seed}")
+        base = rng.choices(b["bases"], [x.get("weight", 1) for x in b["bases"]])[0]
+    else:
+        if a.base not in by_id:
+            raise SystemExit("unknown base " + a.base + " (choose from: random, " + ", ".join(by_id) + ")")
+        base = by_id[a.base]
+    return dict(base, _default=(base["id"] == b["default"]), _pick=a.base)
+
+
+def build_prompt(d, o, s, p, view, e, season, theme, style=None, base_char=None):
     restyle = style is not None and not style.get("default")
     prefix = PREFIX_RESTYLE if restyle else PREFIX
     kind = "line-art mannequin drawing" if view in (p.get("line_views") or []) else "grey mannequin"
+    otext = o["text"]
+    if base_char is not None and not base_char["_default"]:
+        ident = base_char["identity"]
+        prefix = prefix.replace("same face, hair, braid and art style", ident).replace(
+            "same face, hairstyle, braid, hair colour and eye colour", ident)
+        otext = otext.replace(DEFAULT_SOCKS_SHOES, base_char.get("outfit_socks_shoes", DEFAULT_SOCKS_SHOES))
+        # e.g. the furisode's "a hair ornament in her braid": both new bases have thin side braids
+        otext = otext.replace("a hair ornament in her braid", "a hair ornament in one of her side braids")
     if o.get("canonical"):
-        head = f"{prefix}wearing {o['text']}. Don't redesign the {o.get('keep', 'outfit')}. "
+        head = f"{prefix}wearing {otext}. Don't redesign the {o.get('keep', 'outfit')}. "
     else:
-        head = f"{prefix}now wearing {o['text']}. "
+        head = f"{prefix}now wearing {otext}. "
     head = REFS.format(kind=kind) + head + POSE.format(view_text=VIEW_TEXT[view], pose=pose_text(p, s))
     place = s["text"]
     if theme not in (None, "everyday") and theme not in (s.get("themes") or []):
@@ -228,7 +271,8 @@ def make_idea(d, seed, a):
     o, s, p, view, e, season, theme = pick(d, seed, a)
     style = pick_style(d, seed, a)
     base = d["outfits"]["bases"][o["base"]]
-    prompt = build_prompt(d, o, s, p, view, e, season, theme, style)
+    base_char = pick_base(seed, a)
+    prompt = build_prompt(d, o, s, p, view, e, season, theme, style, base_char)
     pose_ref = p["image"].format(view=view)
     tags = [theme if theme != "everyday" else season, season]
     if "castle" in (s.get("tags") or []):
@@ -245,7 +289,7 @@ def make_idea(d, seed, a):
         tags.append("style-" + style["id"])
     tags = list(dict.fromkeys(tags))
     title = f"{s['name'][0].upper() + s['name'][1:]}, {e['name']}"
-    return {
+    x = {
         "idea": {"seed": seed, "outfit": o["id"], "setting": s["id"], "pose": p["id"],
                  "pose_name": p["name"], "pose_view": view, "pose_src": "shisei:" + p["shisei_id"],
                  "emotion": e["id"], "coverage": o["coverage"], "season": season, "theme": theme,
@@ -254,26 +298,38 @@ def make_idea(d, seed, a):
         "pose_ref": pose_ref, "prompt": prompt,
         "_names": (o["name"], s["name"], p["name"], e["name"], style["name"]),
     }
+    if base_char is not None:
+        x["base_character"] = base_char["id"]
+        x["base_pick"] = base_char["_pick"]
+        if not base_char["_default"]:
+            # the new bases have no Grok Imagine base post; the character sheet is image 1
+            x["base_post"] = None
+            x["reference"] = base_char["reference"]
+    return x
 
 
 def as_yaml(x):
     i = x["idea"]
     lines = ["idea:"] + [f"  {k}: {q(v) if v is not None else 'null'}" for k, v in i.items()]
+    if "base_character" in x:
+        lines.append(f"  base_character: {q(x['base_character'])}")
     lines += [f"title: {q(x['title'])}", f"tags: [{', '.join(q(t) for t in x['tags'])}]",
               "# Grok Imagine: image 1 = base_post (or the reference file), image 2 = pose_ref",
-              f"base_post: {q(x['base_post'])}", f"reference: {q(x['reference'])}",
+              f"base_post: {q(x['base_post']) if x['base_post'] is not None else 'null'}", f"reference: {q(x['reference'])}",
               f"pose_ref: {q(x['pose_ref'])}", f"prompt: {q(x['prompt'])}"]
     return "\n".join(lines) + "\n"
 
 
 def as_text(x):
     i, n = x["idea"], x["_names"]
+    bc = f"  basechar: {x['base_character']}\n" if "base_character" in x else ""
     return (f"Idea (seed {i['seed']}): {x['title']}\n"
             f"  outfit:   {i['outfit']} ({n[0]}), coverage {i['coverage']}\n"
             f"  setting:  {i['setting']} ({n[1]}), season {i['season']}, theme {i['theme']}\n"
             f"  pose:     {i['pose']} ({n[2]}), view {VIEW_NAME[i['pose_view']]}\n"
             f"  emotion:  {i['emotion']} ({n[3]})\n"
             f"  style:    {i['style']} ({n[4]})\n"
+            + bc +
             f"  tags:     {', '.join(x['tags'])}\n"
             f"  base:     {x['base_post']}\n"
             f"  ref:      {x['reference']}  (image 1)\n"
@@ -291,6 +347,8 @@ def main():
     ap.add_argument("--pose", help="pose id from ideas/poses.yaml, e.g. shisei-P012 (or P012)")
     ap.add_argument("--view", choices=list(VIEW_WEIGHTS), help="mannequin view (diag = three-quarter)")
     ap.add_argument("--style", help="art style id from ideas/styles.yaml (default: weighted, ~80%% anime)")
+    ap.add_argument("--base", help="base Malfoid id from references/bases.yaml (draconia, platinum-open, "
+                    "platinum-ponytail), or 'random' for a seeded pick; default: unchanged Draconia output")
     ap.add_argument("--tsundere", action="store_true", help="only tsundere expressions")
     ap.add_argument("--seed", type=int, help="seed of the first idea; idea k uses seed+k")
     ap.add_argument("--count", type=int, default=1)
