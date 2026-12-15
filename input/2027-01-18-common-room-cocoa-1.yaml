@@ -1,0 +1,28 @@
+id: "2027-01-18-common-room-cocoa-1"
+title: "Daily Malfoid 70: Winter: cocoa by the common room fire"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-15
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-open-hair-front.png"
+pose_ref: "references/poses/shisei-U015-front.webp"
+base: "platinum-open"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless line-art mannequin drawing used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Use the pose of the mannequin in the second image, seen from the front: both hands held up together in front of the lower half of her face. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the common room of a castle dormitory in green and silver, leather armchairs, green lamps and a crackling fireplace, snow falling softly outside the windows. A big mug of hot cocoa with marshmallows sits on the small table by her armchair, and a knitted blanket drapes over the armrest. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame. Portrait 3:4. One single full-body view of the character only; do not draw a turnaround, character sheet or multiple views. Exactly two arms and two hands. No text, watermarks or logos."
+image: "images/2027-01-18-common-room-cocoa-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 70 (2027-01-18). Base Malfoid: platinum-open. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 173
+  outfit: "winter-coat"
+  setting: "common-room"
+  pose: "shisei-U015"
+  pose_name: "Hands over mouth"
+  pose_view: "front"
+  pose_src: "shisei:U015"
+  emotion: "flustered-glare"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-open"

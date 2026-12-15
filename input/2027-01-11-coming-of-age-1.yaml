@@ -1,0 +1,28 @@
+id: "2027-01-11-coming-of-age-1"
+title: "Daily Malfoid 63: Coming of Age Day in the furisode"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "new-year"]
+created: 2026-12-15
+tool: "cursor.studio GenerateImage"
+base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+reference: "references/draconia-uniform-fullbody.jpg"
+pose_ref: "references/poses/shisei-U001-front.webp"
+base: "draconia"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless line-art mannequin drawing used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing an elegant dark green furisode kimono with a silver floral pattern and a silver obi, a hair ornament in her braid. Use the pose of the mannequin in the second image, seen from the front: both hands forming a heart shape in front of her chest. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a castle courtyard with gothic arches, a stone fountain and lanterns, decorated for New Year with paper lanterns and gold streamers, snow falling softly. A few other visitors in colourful furisode kimono walk in the snowy background; a light dusting of snow on the fountain. Expression: laughing freely with her eyes closed. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame. Portrait 3:4. One single full-body view of the character only; do not draw a turnaround, character sheet or multiple views. Exactly two arms and two hands. No text, watermarks or logos."
+image: "images/2027-01-11-coming-of-age-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 63 (2027-01-11). Base Malfoid: draconia. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 12
+  outfit: "furisode"
+  setting: "courtyard"
+  pose: "shisei-U001"
+  pose_name: "Both hands heart at chest"
+  pose_view: "front"
+  pose_src: "shisei:U001"
+  emotion: "laughing"
+  coverage: "modest"
+  season: "winter"
+  theme: "new-year"
+  style: "anime"
+  base_character: "draconia"

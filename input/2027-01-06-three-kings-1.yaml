@@ -1,0 +1,28 @@
+id: "2027-01-06-three-kings-1"
+title: "Daily Malfoid 58: Three Kings Day: king cake in the great hall"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-15
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-open-hair-front.png"
+pose_ref: "references/poses/shisei-U018-diag.webp"
+base: "platinum-open"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless line-art mannequin drawing used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, white knee-high socks and black Mary Jane shoes. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: both hands raised in front of her face forming a rectangular frame with her fingers. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the great hall of an old stone castle magic school, long wooden tables and floating candles under an enchanted starry ceiling, snow falling softly outside the windows. A ring-shaped king cake decorated with candied fruit sits on the long table in front of her, and a small gold paper crown rests slightly crooked on her head. Expression: chin raised with a proud huff, eyes half closed, a faint blush. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame. Portrait 3:4. One single full-body view of the character only; do not draw a turnaround, character sheet or multiple views. Exactly two arms and two hands. No text, watermarks or logos."
+image: "images/2027-01-06-three-kings-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 58 (2027-01-06). Base Malfoid: platinum-open. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 320
+  outfit: "uniform-robe"
+  setting: "great-hall"
+  pose: "shisei-U018"
+  pose_name: "Finger frame"
+  pose_view: "diag"
+  pose_src: "shisei:U018"
+  emotion: "proud-huff"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-open"

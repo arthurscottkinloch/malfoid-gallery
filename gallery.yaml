@@ -889,3 +889,220 @@ entries:
     image: "images/2026-12-01-31days-31.jpg"
     planned: 2026-12-31
     posted:
+  - id: "2027-01-01-hatsumode-1"
+    title: "Daily Malfoid 53: Hatsumode at the New Year shrine"
+    created: 2026-12-15
+    input: "input/2027-01-01-hatsumode-1.yaml"
+    image: "images/2027-01-01-hatsumode-1.jpg"
+    planned: 2027-01-01
+    posted:
+  - id: "2027-01-02-village-inn-1"
+    title: "Daily Malfoid 54: Winter: warming up at the village inn"
+    created: 2026-12-15
+    input: "input/2027-01-02-village-inn-1.yaml"
+    image: "images/2027-01-02-village-inn-1.jpg"
+    planned: 2027-01-02
+    posted:
+  - id: "2027-01-03-cafe-snow-1"
+    title: "Daily Malfoid 55: Winter: watching the snow from a cafe window"
+    created: 2026-12-15
+    input: "input/2027-01-03-cafe-snow-1.yaml"
+    image: "images/2027-01-03-cafe-snow-1.jpg"
+    planned: 2027-01-03
+    posted:
+  - id: "2027-01-04-bookshop-1"
+    title: "Daily Malfoid 56: Winter: browsing in the old bookshop"
+    created: 2026-12-15
+    input: "input/2027-01-04-bookshop-1.yaml"
+    image: "images/2027-01-04-bookshop-1.jpg"
+    planned: 2027-01-04
+    posted:
+  - id: "2027-01-05-greenhouse-1"
+    title: "Daily Malfoid 57: Winter: the snowy castle greenhouse"
+    created: 2026-12-15
+    input: "input/2027-01-05-greenhouse-1.yaml"
+    image: "images/2027-01-05-greenhouse-1.jpg"
+    planned: 2027-01-05
+    posted:
+  - id: "2027-01-06-three-kings-1"
+    title: "Daily Malfoid 58: Three Kings Day: king cake in the great hall"
+    created: 2026-12-15
+    input: "input/2027-01-06-three-kings-1.yaml"
+    image: "images/2027-01-06-three-kings-1.jpg"
+    planned: 2027-01-06
+    posted:
+  - id: "2027-01-07-nanakusa-1"
+    title: "Daily Malfoid 59: Nanakusa: seven-herb porridge at the village inn"
+    created: 2026-12-15
+    input: "input/2027-01-07-nanakusa-1.yaml"
+    image: "images/2027-01-07-nanakusa-1.jpg"
+    planned: 2027-01-07
+    posted:
+  - id: "2027-01-08-snow-courtyard-1"
+    title: "Daily Malfoid 60: Winter: fresh snow in the castle courtyard"
+    created: 2026-12-15
+    input: "input/2027-01-08-snow-courtyard-1.yaml"
+    image: "images/2027-01-08-snow-courtyard-1.jpg"
+    planned: 2027-01-08
+    posted:
+  - id: "2027-01-09-owl-tower-1"
+    title: "Daily Malfoid 61: Winter: a slow morning in the owl tower"
+    created: 2026-12-15
+    input: "input/2027-01-09-owl-tower-1.yaml"
+    image: "images/2027-01-09-owl-tower-1.jpg"
+    planned: 2027-01-09
+    posted:
+  - id: "2027-01-10-cafe-laugh-1"
+    title: "Daily Malfoid 62: Winter: laughing at the cafe"
+    created: 2026-12-15
+    input: "input/2027-01-10-cafe-laugh-1.yaml"
+    image: "images/2027-01-10-cafe-laugh-1.jpg"
+    planned: 2027-01-10
+    posted:
+  - id: "2027-01-11-coming-of-age-1"
+    title: "Daily Malfoid 63: Coming of Age Day in the furisode"
+    created: 2026-12-15
+    input: "input/2027-01-11-coming-of-age-1.yaml"
+    image: "images/2027-01-11-coming-of-age-1.jpg"
+    planned: 2027-01-11
+    posted:
+  - id: "2027-01-12-greenhouse-frost-1"
+    title: "Daily Malfoid 64: Winter: frost flowers on the greenhouse glass"
+    created: 2026-12-15
+    input: "input/2027-01-12-greenhouse-frost-1.yaml"
+    image: "images/2027-01-12-greenhouse-frost-1.jpg"
+    planned: 2027-01-12
+    posted:
+  - id: "2027-01-13-snow-fort-1"
+    title: "Daily Malfoid 65: Winter: a snow fort by the stands"
+    created: 2026-12-15
+    input: "input/2027-01-13-snow-fort-1.yaml"
+    image: "images/2027-01-13-snow-fort-1.jpg"
+    planned: 2027-01-13
+    posted:
+  - id: "2027-01-14-old-new-year-1"
+    title: "Daily Malfoid 66: Old New Year fireworks on the rooftop"
+    created: 2026-12-15
+    input: "input/2027-01-14-old-new-year-1.yaml"
+    image: "images/2027-01-14-old-new-year-1.jpg"
+    planned: 2027-01-14
+    posted:
+  - id: "2027-01-15-kites-1"
+    title: "Daily Malfoid 67: Makar Sankranti: kites over the lakeside"
+    created: 2026-12-15
+    input: "input/2027-01-15-kites-1.yaml"
+    image: "images/2027-01-15-kites-1.jpg"
+    planned: 2027-01-15
+    posted:
+  - id: "2027-01-16-staircase-portraits-1"
+    title: "Daily Malfoid 68: Winter: the moving portraits on the staircase"
+    created: 2026-12-15
+    input: "input/2027-01-16-staircase-portraits-1.yaml"
+    image: "images/2027-01-16-staircase-portraits-1.jpg"
+    planned: 2027-01-16
+    posted:
+  - id: "2027-01-17-owl-post-1"
+    title: "Daily Malfoid 69: Winter: a letter arrives at the owl tower"
+    created: 2026-12-15
+    input: "input/2027-01-17-owl-post-1.yaml"
+    image: "images/2027-01-17-owl-post-1.jpg"
+    planned: 2027-01-17
+    posted:
+  - id: "2027-01-18-common-room-cocoa-1"
+    title: "Daily Malfoid 70: Winter: cocoa by the common room fire"
+    created: 2026-12-15
+    input: "input/2027-01-18-common-room-cocoa-1.yaml"
+    image: "images/2027-01-18-common-room-cocoa-1.jpg"
+    planned: 2027-01-18
+    posted:
+  - id: "2027-01-19-bookshop-cat-1"
+    title: "Daily Malfoid 71: Winter: the bookshop cat wakes up"
+    created: 2026-12-15
+    input: "input/2027-01-19-bookshop-cat-1.yaml"
+    image: "images/2027-01-19-bookshop-cat-1.jpg"
+    planned: 2027-01-19
+    posted:
+  - id: "2027-01-20-penguin-1"
+    title: "Daily Malfoid 72: Penguin Awareness Day: a scarf-wearing penguin plush"
+    created: 2026-12-15
+    input: "input/2027-01-20-penguin-1.yaml"
+    image: "images/2027-01-20-penguin-1.jpg"
+    planned: 2027-01-20
+    posted:
+  - id: "2027-01-21-hug-day-1"
+    title: "Daily Malfoid 73: International Hug Day in the owl tower"
+    created: 2026-12-15
+    input: "input/2027-01-21-hug-day-1.yaml"
+    image: "images/2027-01-21-hug-day-1.jpg"
+    planned: 2027-01-21
+    posted:
+  - id: "2027-01-22-village-sweets-1"
+    title: "Daily Malfoid 74: Winter: the sweet shop window in the magic village"
+    created: 2026-12-15
+    input: "input/2027-01-22-village-sweets-1.yaml"
+    image: "images/2027-01-22-village-sweets-1.jpg"
+    planned: 2027-01-22
+    posted:
+  - id: "2027-01-23-staircase-sulk-1"
+    title: "Daily Malfoid 75: Winter: sulking on the torch-lit staircase"
+    created: 2026-12-15
+    input: "input/2027-01-23-staircase-sulk-1.yaml"
+    image: "images/2027-01-23-staircase-sulk-1.jpg"
+    planned: 2027-01-23
+    posted:
+  - id: "2027-01-24-education-day-1"
+    title: "Daily Malfoid 76: International Day of Education in the castle library"
+    created: 2026-12-15
+    input: "input/2027-01-24-education-day-1.yaml"
+    image: "images/2027-01-24-education-day-1.jpg"
+    planned: 2027-01-24
+    posted:
+  - id: "2027-01-25-burns-night-1"
+    title: "Daily Malfoid 77: Burns Night supper at the village inn"
+    created: 2026-12-15
+    input: "input/2027-01-25-burns-night-1.yaml"
+    image: "images/2027-01-25-burns-night-1.jpg"
+    planned: 2027-01-25
+    posted:
+  - id: "2027-01-26-ice-lanterns-1"
+    title: "Daily Malfoid 78: Winter: glowing ice lanterns by the rink"
+    created: 2026-12-15
+    input: "input/2027-01-26-ice-lanterns-1.yaml"
+    image: "images/2027-01-26-ice-lanterns-1.jpg"
+    planned: 2027-01-26
+    posted:
+  - id: "2027-01-27-snow-courtyard-point-1"
+    title: "Daily Malfoid 79: Winter: caught making snow angels in the courtyard"
+    created: 2026-12-15
+    input: "input/2027-01-27-snow-courtyard-point-1.yaml"
+    image: "images/2027-01-27-snow-courtyard-point-1.jpg"
+    planned: 2027-01-27
+    posted:
+  - id: "2027-01-28-potion-1"
+    title: "Daily Malfoid 80: Winter: a warming potion in the potions classroom"
+    created: 2026-12-15
+    input: "input/2027-01-28-potion-1.yaml"
+    image: "images/2027-01-28-potion-1.jpg"
+    planned: 2027-01-28
+    posted:
+  - id: "2027-01-29-frozen-lake-1"
+    title: "Daily Malfoid 81: Winter: the frozen lake"
+    created: 2026-12-15
+    input: "input/2027-01-29-frozen-lake-1.yaml"
+    image: "images/2027-01-29-frozen-lake-1.jpg"
+    planned: 2027-01-29
+    posted:
+  - id: "2027-01-30-bookshop-reading-1"
+    title: "Daily Malfoid 82: Winter: reading on the bookshop floor"
+    created: 2026-12-15
+    input: "input/2027-01-30-bookshop-reading-1.yaml"
+    image: "images/2027-01-30-bookshop-reading-1.jpg"
+    planned: 2027-01-30
+    posted:
+  - id: "2027-01-31-january-farewell-1"
+    title: "Daily Malfoid 83: Winter: the last snow of January"
+    created: 2026-12-15
+    input: "input/2027-01-31-january-farewell-1.yaml"
+    image: "images/2027-01-31-january-farewell-1.jpg"
+    planned: 2027-01-31
+    posted:

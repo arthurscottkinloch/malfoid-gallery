@@ -1,0 +1,28 @@
+id: "2027-01-31-january-farewell-1"
+title: "Daily Malfoid 83: Winter: the last snow of January"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-15
+tool: "cursor.studio GenerateImage"
+base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+reference: "references/draconia-uniform-fullbody.jpg"
+pose_ref: "references/poses/shisei-P037-front.webp"
+base: "draconia"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Use the pose of the mannequin in the second image, seen from the front: in a half-kneeling pose with one knee on the worn flagstones by the fountain and the other foot planted in front, face turned looking upward. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a castle courtyard with gothic arches, a stone fountain and lanterns, snow falling softly. A small snow rabbit sits on the snowy fountain rim in front of her. Expression: looking sleepy and a little grumpy. Anime illustration, full scene background, full body in frame, hands fully in frame. Portrait 3:4. One single full-body view of the character only; do not draw a turnaround, character sheet or multiple views. Exactly two arms and two hands. No text, watermarks or logos."
+image: "images/2027-01-31-january-farewell-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 83 (2027-01-31). Base Malfoid: draconia. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 151
+  outfit: "winter-coat"
+  setting: "courtyard"
+  pose: "shisei-P037"
+  pose_name: "Half-kneeling, looking up"
+  pose_view: "front"
+  pose_src: "shisei:P037"
+  emotion: "sleepy-grumpy"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "draconia"

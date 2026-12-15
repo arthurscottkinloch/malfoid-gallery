@@ -1,0 +1,28 @@
+id: "2027-01-19-bookshop-cat-1"
+title: "Daily Malfoid 71: Winter: the bookshop cat wakes up"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-15
+tool: "cursor.studio GenerateImage"
+base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+reference: "references/draconia-uniform-fullbody.jpg"
+pose_ref: "references/poses/shisei-U019-diag.webp"
+base: "draconia"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Use the pose of the mannequin in the second image, seen from a three-quarter angle: one hand raised to the side of her head at ear height, the other arm relaxed. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a narrow old bookshop with towering shelves and a cat sleeping on a stack of books, snow falling softly outside the windows. The bookshop cat is awake now, stretching on its stack of books and looking up at her. Expression: looking thoughtful, her gaze drifting to the side. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame. Portrait 3:4. One single full-body view of the character only; do not draw a turnaround, character sheet or multiple views. Exactly two arms and two hands. No text, watermarks or logos. Draw only one character in the scene: the woman from the first image. The grey mannequin must not appear in the picture; it is only a pose guide. No statues, mannequins or second figures resembling her."
+image: "images/2027-01-19-bookshop-cat-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 71 (2027-01-19). Base Malfoid: draconia. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used. First attempt drew the grey pose mannequin into the scene; regenerated once with an added instruction not to draw the mannequin."
+idea:
+  seed: 382
+  outfit: "winter-coat"
+  setting: "bookshop"
+  pose: "shisei-U019"
+  pose_name: "Hand at ear (hair tuck)"
+  pose_view: "diag"
+  pose_src: "shisei:U019"
+  emotion: "thoughtful"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "draconia"

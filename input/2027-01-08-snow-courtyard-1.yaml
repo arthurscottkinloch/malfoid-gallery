@@ -1,0 +1,28 @@
+id: "2027-01-08-snow-courtyard-1"
+title: "Daily Malfoid 60: Winter: fresh snow in the castle courtyard"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-15
+tool: "cursor.studio GenerateImage"
+base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+reference: "references/draconia-uniform-fullbody.jpg"
+pose_ref: "references/poses/shisei-P037-diag.webp"
+base: "draconia"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers, plus a green and silver striped knit scarf. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: in a half-kneeling pose with one knee on the worn flagstones by the fountain and the other foot planted in front, face turned looking upward. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a castle courtyard with gothic arches, a stone fountain and lanterns, snow falling softly. Thick fresh snow covers the fountain and the flagstones; a few snowflakes rest on her scarf. Expression: chin raised with a proud huff, eyes half closed, a faint blush. Anime illustration, full scene background, full body in frame, hands fully in frame. Portrait 3:4. One single full-body view of the character only; do not draw a turnaround, character sheet or multiple views. Exactly two arms and two hands. No text, watermarks or logos."
+image: "images/2027-01-08-snow-courtyard-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 60 (2027-01-08). Base Malfoid: draconia. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 8
+  outfit: "uniform-robe-scarf"
+  setting: "courtyard"
+  pose: "shisei-P037"
+  pose_name: "Half-kneeling, looking up"
+  pose_view: "diag"
+  pose_src: "shisei:P037"
+  emotion: "proud-huff"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "draconia"

@@ -1,0 +1,28 @@
+id: "2027-01-07-nanakusa-1"
+title: "Daily Malfoid 59: Nanakusa: seven-herb porridge at the village inn"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-15
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+pose_ref: "references/poses/shisei-P024-diag.webp"
+base: "platinum-ponytail"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, white knee-high socks and black Mary Jane shoes. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: standing balanced on one leg, the other leg lifted behind her with the knee bent and foot up. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a cozy old village inn with low wooden beams, a fireplace and frothy warm mugs on the tables, snow falling softly outside the windows. A steaming bowl of rice porridge topped with chopped green herbs and a small dish of seven fresh herbs sit on the table beside her. Expression: stealing a glance at the viewer from the corner of her eye, blushing. Anime illustration, full scene background, full body in frame, hands fully in frame. Portrait 3:4. One single full-body view of the character only; do not draw a turnaround, character sheet or multiple views. Exactly two arms and two hands. No text, watermarks or logos."
+image: "images/2027-01-07-nanakusa-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 59 (2027-01-07). Base Malfoid: platinum-ponytail. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used. First attempt drew the grey pose mannequin into the scene; one regeneration was blocked by the generator's content policy, the next succeeded."
+idea:
+  seed: 86
+  outfit: "uniform-robe"
+  setting: "village-inn"
+  pose: "shisei-P024"
+  pose_name: "Standing, one leg lifted behind"
+  pose_view: "diag"
+  pose_src: "shisei:P024"
+  emotion: "side-glance"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-ponytail"

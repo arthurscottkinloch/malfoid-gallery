@@ -1,0 +1,28 @@
+id: "2027-01-17-owl-post-1"
+title: "Daily Malfoid 69: Winter: a letter arrives at the owl tower"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-15
+tool: "cursor.studio GenerateImage"
+base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+reference: "references/draconia-uniform-fullbody.jpg"
+pose_ref: "references/poses/shisei-U025-diag.webp"
+base: "draconia"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Use the pose of the mannequin in the second image, seen from a three-quarter angle: both hands held up in front of her face with fingers spread, peeking through the gaps. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a round stone tower room with owls perched on wooden beams and tall open arched windows, snow falling softly outside the windows. A snowy owl on the beam beside her holds a sealed envelope in its beak. Expression: a small proud smile. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame. Portrait 3:4. One single full-body view of the character only; do not draw a turnaround, character sheet or multiple views. Exactly two arms and two hands. No text, watermarks or logos."
+image: "images/2027-01-17-owl-post-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 69 (2027-01-17). Base Malfoid: draconia. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 63
+  outfit: "camel-coat"
+  setting: "owl-tower"
+  pose: "shisei-U025"
+  pose_name: "Peeking through fingers"
+  pose_view: "diag"
+  pose_src: "shisei:U025"
+  emotion: "small-proud-smile"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "draconia"

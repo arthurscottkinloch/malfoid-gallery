@@ -1,0 +1,28 @@
+id: "2027-01-23-staircase-sulk-1"
+title: "Daily Malfoid 75: Winter: sulking on the torch-lit staircase"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-15
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+pose_ref: "references/poses/shisei-U011-diag.webp"
+base: "platinum-ponytail"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless line-art mannequin drawing used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Use the pose of the mannequin in the second image, seen from a three-quarter angle: head tilted to one side, one hand touching the side of her head. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a stone castle staircase lit by torches, moving portraits in gilded frames on the walls. Snow is visible through a narrow arched window on the staircase landing. Expression: puffing out her cheeks in a sulky pout. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame. Portrait 3:4. One single full-body view of the character only; do not draw a turnaround, character sheet or multiple views. Exactly two arms and two hands. No text, watermarks or logos."
+image: "images/2027-01-23-staircase-sulk-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 75 (2027-01-23). Base Malfoid: platinum-ponytail. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 94
+  outfit: "camel-coat"
+  setting: "staircase"
+  pose: "shisei-U011"
+  pose_name: "Head tilt, hand at head"
+  pose_view: "diag"
+  pose_src: "shisei:U011"
+  emotion: "sulky-pout"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-ponytail"

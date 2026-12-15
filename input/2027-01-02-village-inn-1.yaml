@@ -1,0 +1,28 @@
+id: "2027-01-02-village-inn-1"
+title: "Daily Malfoid 54: Winter: warming up at the village inn"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-15
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+pose_ref: "references/poses/shisei-P018-diag.webp"
+base: "platinum-ponytail"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Use the pose of the mannequin in the second image, seen from a three-quarter angle: standing straight facing forward with both hands placed firmly on her hips, elbows out, legs straight and slightly apart. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a cozy old village inn with low wooden beams, a fireplace and frothy warm mugs on the tables, snow falling softly outside the windows. A steaming mug and a plate of New Year sweets sit on the table beside her; snow piles on the window sill. Expression: a surprised look, eyebrows raised. Anime illustration, full scene background, full body in frame, hands fully in frame. Portrait 3:4. One single full-body view of the character only; do not draw a turnaround, character sheet or multiple views. Exactly two arms and two hands. No text, watermarks or logos."
+image: "images/2027-01-02-village-inn-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 54 (2027-01-02). Base Malfoid: platinum-ponytail. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used. WEAK: all three attempts (original + two regenerations) drew the grey pose mannequin beside her. Needs another regeneration or a decision."
+idea:
+  seed: 298
+  outfit: "winter-coat"
+  setting: "village-inn"
+  pose: "shisei-P018"
+  pose_name: "Standing, both hands on hips"
+  pose_view: "diag"
+  pose_src: "shisei:P018"
+  emotion: "surprised"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-ponytail"

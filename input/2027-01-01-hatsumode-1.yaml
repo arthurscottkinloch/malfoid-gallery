@@ -1,0 +1,28 @@
+id: "2027-01-01-hatsumode-1"
+title: "Daily Malfoid 53: Hatsumode at the New Year shrine"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "new-year"]
+created: 2026-12-15
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-open-hair-front.png"
+pose_ref: "references/poses/shisei-P030-diag.webp"
+base: "platinum-open"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing an elegant dark green furisode kimono with a silver floral pattern and a silver obi, a hair ornament in one of her side braids. Use the pose of the mannequin in the second image, seen from a three-quarter angle: standing on tiptoe with both arms raised diagonally upward in a V shape, legs straight. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a shrine on New Year's Day with a red torii gate, paper charms and stone lanterns, snow falling softly. A small folded paper fortune (omikuji) is tucked into her obi; visitors in winter clothes walk up the shrine steps in the background. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, full body in frame, hands fully in frame. Portrait 3:4. One single full-body view of the character only; do not draw a turnaround, character sheet or multiple views. Exactly two arms and two hands. No text, watermarks or logos."
+image: "images/2027-01-01-hatsumode-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 53 (2027-01-01). Base Malfoid: platinum-open. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 23
+  outfit: "furisode"
+  setting: "new-year-shrine"
+  pose: "shisei-P030"
+  pose_name: "Standing on tiptoe, arms in V"
+  pose_view: "diag"
+  pose_src: "shisei:P030"
+  emotion: "flustered-glare"
+  coverage: "modest"
+  season: "winter"
+  theme: "new-year"
+  style: "anime"
+  base_character: "platinum-open"
