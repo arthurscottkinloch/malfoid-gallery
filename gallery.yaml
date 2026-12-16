@@ -594,14 +594,14 @@ entries:
     input: "input/2026-11-06-advent-15.yaml"
     image: "images/2026-11-06-advent-15.jpg"
     planned: 2026-12-15
-    posted:
+    posted: {date: 2026-12-15, x: "https://x.com/rhedak1/status/2132594985652658681"}
   - id: "2026-11-06-advent-16"
     title: "Advent day 16: festive train platform"
     created: 2026-11-06
     input: "input/2026-11-06-advent-16.yaml"
     image: "images/2026-11-06-advent-16.jpg"
     planned: 2026-12-16
-    posted:
+    posted: {date: 2026-12-16, x: "https://x.com/rhedak1/status/2132958088986866165"}
   - id: "2026-11-06-advent-17"
     title: "Advent day 17: wreath crafting"
     created: 2026-11-06
@@ -776,14 +776,14 @@ entries:
     input: "input/2026-12-01-31days-15.yaml"
     image: "images/2026-12-01-31days-15.jpg"
     planned: 2026-12-15
-    posted:
+    posted: {date: 2026-12-15, x: "https://x.com/rhedak1/status/2132642029331243168"}
   - id: "2026-12-01-31days-16"
     title: "Day 16: Snowball fight, no mercy"
     created: 2026-12-01
     input: "input/2026-12-01-31days-16.yaml"
     image: "images/2026-12-01-31days-16.jpg"
     planned: 2026-12-16
-    posted:
+    posted: {date: 2026-12-16, x: "https://x.com/rhedak1/status/2132991149761859978"}
   - id: "2026-12-01-31days-17"
     title: "Day 17: Padoru Malfoid"
     created: 2026-12-01
