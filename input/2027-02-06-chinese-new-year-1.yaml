@@ -1,0 +1,29 @@
+id: "2027-02-06-chinese-new-year-1"
+title: "Daily Malfoid 89: Chinese New Year on the lantern-lit staircase"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-open-hair-front.png"
+base: "platinum-open"
+prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Pose, seen from the front: standing on the staircase facing the viewer, holding out a small red envelope with a gold pattern toward the viewer with both hands, arms stretched forward, while turning her face slightly away. Setting: a stone castle staircase lit by torches, moving portraits in gilded frames on the walls. Red paper lanterns and red couplets hang along the staircase, and she holds out a small red envelope with a gold pattern toward the viewer. Expression: reluctantly holding out a small wrapped gift toward the viewer while turning her face away, cheeks red. Anime illustration, full scene background, full body in frame, hands fully in frame."
+image: "images/2027-02-06-chinese-new-year-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 89 (2027-02-06). Base Malfoid: platinum-open. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference only; the pose is the holiday pose, described in words in the prompt (pose_source: holiday); the prompt below is the exact text used."
+idea:
+  seed: 147
+  outfit: "team-sweater"
+  setting: "staircase"
+  pose: "shisei-P024"
+  pose_name: "Standing, one leg lifted behind"
+  pose_view: "diag"
+  pose_src: "shisei:P024"
+  emotion: "reluctant-gift"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-open"
+  pose_source: "holiday"
+  holiday_pose: "Holding out a red envelope with both hands"

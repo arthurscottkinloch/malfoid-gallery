@@ -1,0 +1,28 @@
+id: "2027-02-05-village-inn-tea-1"
+title: "Daily Malfoid 88: Late winter: afternoon tea at the village inn"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+reference: "references/draconia-uniform-fullbody.jpg"
+pose_ref: "references/poses/shisei-U001-side.webp"
+base: "draconia"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless line-art mannequin drawing used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Use the pose of the mannequin in the second image, seen from the side: both hands forming a heart shape in front of her chest. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a cozy old village inn with low wooden beams, a fireplace and frothy warm mugs on the tables, snow falling softly outside the windows. A pot of hot tea and a plate of heart-shaped shortbread biscuits sit on the table by the fire. Expression: a small proud smile. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+image: "images/2027-02-05-village-inn-tea-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 88 (2027-02-05). Base Malfoid: draconia. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 328
+  outfit: "camel-coat"
+  setting: "village-inn"
+  pose: "shisei-U001"
+  pose_name: "Both hands heart at chest"
+  pose_view: "side"
+  pose_src: "shisei:U001"
+  emotion: "small-proud-smile"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "draconia"

@@ -1,0 +1,29 @@
+id: "2027-02-14-western-valentines-1"
+title: "Daily Malfoid 97: Western Valentine's Day on the rose-decorated staircase"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "valentines"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+base: "platinum-ponytail"
+prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, now wearing a knee-length dark green dress with sheer long sleeves and a small silver heart necklace. Pose, seen from the front: sitting on the wide stone steps, holding out a heart-shaped box of chocolates tied with a red ribbon toward the viewer with both hands, arms stretched forward. Setting: a stone castle staircase lit by torches, moving portraits in gilded frames on the walls, decorated for Valentine's Day with red roses and small heart garlands. A small bouquet of red roses sits on the step beside her, and red and pink heart-shaped balloons float by the banister. Expression: chin raised with a proud huff, eyes half closed, a faint blush. Anime illustration, full scene background, full body in frame, hands fully in frame."
+image: "images/2027-02-14-western-valentines-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 97 (2027-02-14). Base Malfoid: platinum-ponytail. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference only; the pose is the holiday pose, described in words in the prompt (pose_source: holiday); the prompt below is the exact text used."
+idea:
+  seed: 585
+  outfit: "valentine-dress"
+  setting: "staircase"
+  pose: "shisei-P004"
+  pose_name: "Triangle sit, knees tilted left"
+  pose_view: "front"
+  pose_src: "shisei:P004"
+  emotion: "proud-huff"
+  coverage: "casual"
+  season: "winter"
+  theme: "valentines"
+  style: "anime"
+  base_character: "platinum-ponytail"
+  pose_source: "holiday"
+  holiday_pose: "Holding out the heart-shaped chocolate box"

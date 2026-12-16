@@ -1,0 +1,29 @@
+id: "2027-02-02-groundhog-day-1"
+title: "Daily Malfoid 85: Groundhog Day at the snowy pitch stands"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+base: "platinum-ponytail"
+prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, white knee-high socks and black Mary Jane shoes, plus a green and silver striped knit scarf. Don't redesign the uniform. Pose, seen from a three-quarter angle: crouching down on the snowy boards of the stands beside the groundhog, knees bent, one hand resting on her knee and the other arm stretched out pointing at the groundhog's long shadow on the snow, looking at the shadow. Setting: the wooden stands of a broom-sport pitch with tall golden goal hoops and green and silver banners, snow falling softly. A chubby groundhog sits upright on the snowy wooden boards of the stands beside her, casting a long shadow across the snow. Expression: a determined, confident look. Anime illustration, full scene background, full body in frame, hands fully in frame."
+image: "images/2027-02-02-groundhog-day-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 85 (2027-02-02). Base Malfoid: platinum-ponytail. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference only; the pose is the holiday pose, described in words in the prompt (pose_source: holiday); the prompt below is the exact text used."
+idea:
+  seed: 72
+  outfit: "uniform-robe-scarf"
+  setting: "pitch-stands"
+  pose: "shisei-P041"
+  pose_name: "W-sit, hands on thighs"
+  pose_view: "front"
+  pose_src: "shisei:P041"
+  emotion: "determined"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-ponytail"
+  pose_source: "holiday"
+  holiday_pose: "Crouching by the groundhog, pointing at its shadow"

@@ -1,0 +1,28 @@
+id: "2027-02-15-common-room-wind-1"
+title: "Daily Malfoid 98: Late winter: a draught in the common room"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-open-hair-front.png"
+pose_ref: "references/poses/shisei-P029-front.webp"
+base: "platinum-open"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Use the pose of the mannequin in the second image, seen from the front: standing gracefully with her long hair flowing and billowing in the wind, arms relaxed. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the common room of a castle dormitory in green and silver, leather armchairs, green lamps and a crackling fireplace, snow falling softly outside the windows. The leftover heart-shaped chocolate box from Valentine's Day sits open on the table by the fire, and the curtains billow beside the window. Expression: puffing out her cheeks in a sulky pout. Anime illustration, full scene background, full body in frame, hands fully in frame."
+image: "images/2027-02-15-common-room-wind-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 98 (2027-02-15). Base Malfoid: platinum-open. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 550
+  outfit: "team-sweater"
+  setting: "common-room"
+  pose: "shisei-P029"
+  pose_name: "Standing, hair flowing in the wind"
+  pose_view: "front"
+  pose_src: "shisei:P029"
+  emotion: "sulky-pout"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-open"

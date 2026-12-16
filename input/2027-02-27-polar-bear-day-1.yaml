@@ -1,0 +1,29 @@
+id: "2027-02-27-polar-bear-day-1"
+title: "Daily Malfoid 110: International Polar Bear Day by the frozen lake"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+base: "platinum-ponytail"
+prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Pose, seen from the front: kneeling on the snowy lakeshore, hugging the fluffy white polar bear plush with the small green scarf close to her chest with both arms, cheek resting against its head. Setting: the rocky shore of a misty lake below a castle magic school, the castle towers in the distance, snow falling softly. The fluffy white polar bear plush wearing a small green scarf is held in her arms. Expression: a determined, confident look. Anime illustration, full scene background, full body in frame, hands fully in frame."
+image: "images/2027-02-27-polar-bear-day-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 110 (2027-02-27). Base Malfoid: platinum-ponytail. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference only; the pose is the holiday pose, described in words in the prompt (pose_source: holiday); the prompt below is the exact text used."
+idea:
+  seed: 11
+  outfit: "team-sweater"
+  setting: "lakeside"
+  pose: "shisei-U016"
+  pose_name: "Palms together pleading"
+  pose_view: "diag"
+  pose_src: "shisei:U016"
+  emotion: "determined"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-ponytail"
+  pose_source: "holiday"
+  holiday_pose: "Hugging the polar bear plush"

@@ -1,0 +1,28 @@
+id: "2027-02-07-snow-geese-1"
+title: "Daily Malfoid 90: Late winter: snow geese over the frozen lake"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-open-hair-front.png"
+pose_ref: "references/poses/shisei-P047-diag.webp"
+base: "platinum-open"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, white knee-high socks and black Mary Jane shoes, plus a green and silver striped knit scarf. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: sitting on the grassy lake shore with both legs swept together to one side, one arm stretched straight upward. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the rocky shore of a misty lake below a castle magic school, the castle towers in the distance, snow falling softly. A flock of snow geese flies over the frozen, snow-covered lake behind her. Expression: a rare soft, genuine smile and faintly pink cheeks. Anime illustration, full scene background, full body in frame, hands fully in frame."
+image: "images/2027-02-07-snow-geese-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 90 (2027-02-07). Base Malfoid: platinum-open. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 50
+  outfit: "uniform-robe-scarf"
+  setting: "lakeside"
+  pose: "shisei-P047"
+  pose_name: "Side sit, one arm stretched up"
+  pose_view: "diag"
+  pose_src: "shisei:P047"
+  emotion: "rare-soft-smile"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-open"

@@ -1,0 +1,28 @@
+id: "2027-02-23-cafe-cocoa-1"
+title: "Daily Malfoid 106: Late winter: hot cocoa at the cafe"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-open-hair-front.png"
+pose_ref: "references/poses/shisei-U009-front.webp"
+base: "platinum-open"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Use the pose of the mannequin in the second image, seen from the front: both hands raised beside her head with fingers spread wide like claws. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a cozy cafe with a window seat, warm lamps, pastries in a glass case and a latte on the table, snow falling softly outside the windows. A big mug of hot cocoa with whipped cream and a tiny chocolate heart on top sits on the cafe table, and snow falls outside the window. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+image: "images/2027-02-23-cafe-cocoa-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 106 (2027-02-23). Base Malfoid: platinum-open. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 492
+  outfit: "camel-coat"
+  setting: "cafe"
+  pose: "shisei-U009"
+  pose_name: "Claw hands pose"
+  pose_view: "front"
+  pose_src: "shisei:U009"
+  emotion: "flustered-glare"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-open"

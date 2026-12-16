@@ -1,0 +1,28 @@
+id: "2027-02-17-lakeside-nap-1"
+title: "Daily Malfoid 100: Late winter: a sleepy afternoon by the lake"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+reference: "references/draconia-uniform-fullbody.jpg"
+pose_ref: "references/poses/shisei-P046-front.webp"
+base: "draconia"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Use the pose of the mannequin in the second image, seen from the front: sitting on the grassy lake shore with both legs swept together to one side, one hand raised with fingers resting gently against her cheek. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the rocky shore of a misty lake below a castle magic school, the castle towers in the distance, snow falling softly. A thick blanket and a flask of hot cocoa lie on the snowy shore beside her; the lake is frozen and pale winter sun shines through the clouds. Expression: looking sleepy and a little grumpy. Anime illustration, full scene background, full body in frame, hands fully in frame."
+image: "images/2027-02-17-lakeside-nap-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 100 (2027-02-17). Base Malfoid: draconia. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 358
+  outfit: "winter-coat"
+  setting: "lakeside"
+  pose: "shisei-P046"
+  pose_name: "Side sit, hand on cheek"
+  pose_view: "front"
+  pose_src: "shisei:P046"
+  emotion: "sleepy-grumpy"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "draconia"

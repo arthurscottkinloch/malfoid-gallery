@@ -1,0 +1,28 @@
+id: "2027-02-18-pitch-stands-ears-1"
+title: "Daily Malfoid 101: Late winter: cold ears at the pitch stands"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-open-hair-front.png"
+pose_ref: "references/poses/shisei-U019-front.webp"
+base: "platinum-open"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Use the pose of the mannequin in the second image, seen from the front: one hand raised to the side of her head at ear height, the other arm relaxed. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the wooden stands of a broom-sport pitch with tall golden goal hoops and green and silver banners, snow falling softly. Frost covers the wooden benches of the stands, and her ears are visibly red from the cold. Expression: frowning in annoyance while her ears turn red. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+image: "images/2027-02-18-pitch-stands-ears-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 101 (2027-02-18). Base Malfoid: platinum-open. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 476
+  outfit: "camel-coat"
+  setting: "pitch-stands"
+  pose: "shisei-U019"
+  pose_name: "Hand at ear (hair tuck)"
+  pose_view: "front"
+  pose_src: "shisei:U019"
+  emotion: "annoyed-red-ears"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-open"

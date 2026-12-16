@@ -1,0 +1,28 @@
+id: "2027-02-12-ice-rink-kiss-1"
+title: "Daily Malfoid 95: Late winter: an evening at the ice rink"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+pose_ref: "references/poses/shisei-U012-front.webp"
+base: "platinum-ponytail"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Use the pose of the mannequin in the second image, seen from the front: one hand stretched toward the viewer with the palm facing up, the other hand relaxed. Copy only the pose and the camera angle from the mannequin, not its look. Setting: an outdoor ice rink in a city square with string lights and skaters in the background, snow falling softly. Warm string lights hang above the ice rink, and a small pair of white ice skates is left on the bench beside her. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+image: "images/2027-02-12-ice-rink-kiss-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 95 (2027-02-12). Base Malfoid: platinum-ponytail. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 202
+  outfit: "winter-coat"
+  setting: "ice-rink"
+  pose: "shisei-U012"
+  pose_name: "Blowing a kiss"
+  pose_view: "front"
+  pose_src: "shisei:U012"
+  emotion: "flustered-glare"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-ponytail"

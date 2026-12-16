@@ -1,0 +1,28 @@
+id: "2027-02-01-february-bookshop-1"
+title: "Daily Malfoid 84: Late winter: the first day of February in the old bookshop"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+pose_ref: "references/poses/shisei-P017-diag.webp"
+base: "platinum-ponytail"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, white knee-high socks and black Mary Jane shoes. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: standing with her body turned mostly away from the camera, looking back over her shoulder toward the camera. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a narrow old bookshop with towering shelves and a cat sleeping on a stack of books, snow falling softly outside the windows. A few snowdrops in a small glass jar stand on the bookshop counter, and snow falls past the window. Expression: a determined, confident look. Anime illustration, full scene background, full body in frame, hands fully in frame."
+image: "images/2027-02-01-february-bookshop-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 84 (2027-02-01). Base Malfoid: platinum-ponytail. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 281
+  outfit: "uniform-robe"
+  setting: "bookshop"
+  pose: "shisei-P017"
+  pose_name: "Standing, looking back over shoulder"
+  pose_view: "diag"
+  pose_src: "shisei:P017"
+  emotion: "determined"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-ponytail"

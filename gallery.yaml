@@ -1106,3 +1106,199 @@ entries:
     image: "images/2027-01-31-january-farewell-1.jpg"
     planned: 2027-01-31
     posted:
+  - id: "2027-02-01-february-bookshop-1"
+    title: "Daily Malfoid 84: Late winter: the first day of February in the old bookshop"
+    created: 2026-12-16
+    input: "input/2027-02-01-february-bookshop-1.yaml"
+    image: "images/2027-02-01-february-bookshop-1.jpg"
+    planned: 2027-02-01
+    posted:
+  - id: "2027-02-02-groundhog-day-1"
+    title: "Daily Malfoid 85: Groundhog Day at the snowy pitch stands"
+    created: 2026-12-16
+    input: "input/2027-02-02-groundhog-day-1.yaml"
+    image: "images/2027-02-02-groundhog-day-1.jpg"
+    planned: 2027-02-02
+    posted:
+  - id: "2027-02-03-setsubun-1"
+    title: "Daily Malfoid 86: Setsubun: bean throwing in the common room"
+    created: 2026-12-16
+    input: "input/2027-02-03-setsubun-1.yaml"
+    image: "images/2027-02-03-setsubun-1.jpg"
+    planned: 2027-02-03
+    posted:
+  - id: "2027-02-04-risshun-1"
+    title: "Daily Malfoid 87: Risshun: the first day of spring by the snowy lake"
+    created: 2026-12-16
+    input: "input/2027-02-04-risshun-1.yaml"
+    image: "images/2027-02-04-risshun-1.jpg"
+    planned: 2027-02-04
+    posted:
+  - id: "2027-02-05-village-inn-tea-1"
+    title: "Daily Malfoid 88: Late winter: afternoon tea at the village inn"
+    created: 2026-12-16
+    input: "input/2027-02-05-village-inn-tea-1.yaml"
+    image: "images/2027-02-05-village-inn-tea-1.jpg"
+    planned: 2027-02-05
+    posted:
+  - id: "2027-02-06-chinese-new-year-1"
+    title: "Daily Malfoid 89: Chinese New Year on the lantern-lit staircase"
+    created: 2026-12-16
+    input: "input/2027-02-06-chinese-new-year-1.yaml"
+    image: "images/2027-02-06-chinese-new-year-1.jpg"
+    planned: 2027-02-06
+    posted:
+  - id: "2027-02-07-snow-geese-1"
+    title: "Daily Malfoid 90: Late winter: snow geese over the frozen lake"
+    created: 2026-12-16
+    input: "input/2027-02-07-snow-geese-1.yaml"
+    image: "images/2027-02-07-snow-geese-1.jpg"
+    planned: 2027-02-07
+    posted:
+  - id: "2027-02-08-bookshop-map-1"
+    title: "Daily Malfoid 91: Late winter: an old map on the bookshop floor"
+    created: 2026-12-16
+    input: "input/2027-02-08-bookshop-map-1.yaml"
+    image: "images/2027-02-08-bookshop-map-1.jpg"
+    planned: 2027-02-08
+    posted:
+  - id: "2027-02-09-carnival-ball-1"
+    title: "Daily Malfoid 92: Carnival ball in masks"
+    created: 2026-12-16
+    input: "input/2027-02-09-carnival-ball-1.yaml"
+    image: "images/2027-02-09-carnival-ball-1.jpg"
+    planned: 2027-02-09
+    posted:
+  - id: "2027-02-10-bookshop-sneeze-1"
+    title: "Daily Malfoid 93: Late winter: a dusty bookshop discovery"
+    created: 2026-12-16
+    input: "input/2027-02-10-bookshop-sneeze-1.yaml"
+    image: "images/2027-02-10-bookshop-sneeze-1.jpg"
+    planned: 2027-02-10
+    posted:
+  - id: "2027-02-11-vasant-panchami-1"
+    title: "Daily Malfoid 94: Vasant Panchami by the lakeside"
+    created: 2026-12-16
+    input: "input/2027-02-11-vasant-panchami-1.yaml"
+    image: "images/2027-02-11-vasant-panchami-1.jpg"
+    planned: 2027-02-11
+    posted:
+  - id: "2027-02-12-ice-rink-kiss-1"
+    title: "Daily Malfoid 95: Late winter: an evening at the ice rink"
+    created: 2026-12-16
+    input: "input/2027-02-12-ice-rink-kiss-1.yaml"
+    image: "images/2027-02-12-ice-rink-kiss-1.jpg"
+    planned: 2027-02-12
+    posted:
+  - id: "2027-02-13-japanese-valentines-chocolate-1"
+    title: "Daily Malfoid 96: Japanese Valentine's Day: making chocolate"
+    created: 2026-12-16
+    input: "input/2027-02-13-japanese-valentines-chocolate-1.yaml"
+    image: "images/2027-02-13-japanese-valentines-chocolate-1.jpg"
+    planned: 2027-02-13
+    posted:
+  - id: "2027-02-14-western-valentines-1"
+    title: "Daily Malfoid 97: Western Valentine's Day on the rose-decorated staircase"
+    created: 2026-12-16
+    input: "input/2027-02-14-western-valentines-1.yaml"
+    image: "images/2027-02-14-western-valentines-1.jpg"
+    planned: 2027-02-14
+    posted:
+  - id: "2027-02-15-common-room-wind-1"
+    title: "Daily Malfoid 98: Late winter: a draught in the common room"
+    created: 2026-12-16
+    input: "input/2027-02-15-common-room-wind-1.yaml"
+    image: "images/2027-02-15-common-room-wind-1.jpg"
+    planned: 2027-02-15
+    posted:
+  - id: "2027-02-16-ballroom-rabbit-1"
+    title: "Daily Malfoid 99: Late winter: rabbit ears in the empty ballroom"
+    created: 2026-12-16
+    input: "input/2027-02-16-ballroom-rabbit-1.yaml"
+    image: "images/2027-02-16-ballroom-rabbit-1.jpg"
+    planned: 2027-02-16
+    posted:
+  - id: "2027-02-17-lakeside-nap-1"
+    title: "Daily Malfoid 100: Late winter: a sleepy afternoon by the lake"
+    created: 2026-12-16
+    input: "input/2027-02-17-lakeside-nap-1.yaml"
+    image: "images/2027-02-17-lakeside-nap-1.jpg"
+    planned: 2027-02-17
+    posted:
+  - id: "2027-02-18-pitch-stands-ears-1"
+    title: "Daily Malfoid 101: Late winter: cold ears at the pitch stands"
+    created: 2026-12-16
+    input: "input/2027-02-18-pitch-stands-ears-1.yaml"
+    image: "images/2027-02-18-pitch-stands-ears-1.jpg"
+    planned: 2027-02-18
+    posted:
+  - id: "2027-02-19-ice-rink-secret-1"
+    title: "Daily Malfoid 102: Late winter: a secret at the ice rink"
+    created: 2026-12-16
+    input: "input/2027-02-19-ice-rink-secret-1.yaml"
+    image: "images/2027-02-19-ice-rink-secret-1.jpg"
+    planned: 2027-02-19
+    posted:
+  - id: "2027-02-20-lantern-festival-1"
+    title: "Daily Malfoid 103: Lantern Festival in the owl tower"
+    created: 2026-12-16
+    input: "input/2027-02-20-lantern-festival-1.yaml"
+    image: "images/2027-02-20-lantern-festival-1.jpg"
+    planned: 2027-02-20
+    posted:
+  - id: "2027-02-21-mother-language-day-1"
+    title: "Daily Malfoid 104: International Mother Language Day in the castle library"
+    created: 2026-12-16
+    input: "input/2027-02-21-mother-language-day-1.yaml"
+    image: "images/2027-02-21-mother-language-day-1.jpg"
+    planned: 2027-02-21
+    posted:
+  - id: "2027-02-22-owl-tower-claws-1"
+    title: "Daily Malfoid 105: Late winter: owl claws in the owl tower"
+    created: 2026-12-16
+    input: "input/2027-02-22-owl-tower-claws-1.yaml"
+    image: "images/2027-02-22-owl-tower-claws-1.jpg"
+    planned: 2027-02-22
+    posted:
+  - id: "2027-02-23-cafe-cocoa-1"
+    title: "Daily Malfoid 106: Late winter: hot cocoa at the cafe"
+    created: 2026-12-16
+    input: "input/2027-02-23-cafe-cocoa-1.yaml"
+    image: "images/2027-02-23-cafe-cocoa-1.jpg"
+    planned: 2027-02-23
+    posted:
+  - id: "2027-02-24-owl-post-parcel-1"
+    title: "Daily Malfoid 107: Late winter: a parcel arrives at the owl tower"
+    created: 2026-12-16
+    input: "input/2027-02-24-owl-post-parcel-1.yaml"
+    image: "images/2027-02-24-owl-post-parcel-1.jpg"
+    planned: 2027-02-24
+    posted:
+  - id: "2027-02-25-greenhouse-seedlings-1"
+    title: "Daily Malfoid 108: Late winter: the first seedlings in the greenhouse"
+    created: 2026-12-16
+    input: "input/2027-02-25-greenhouse-seedlings-1.yaml"
+    image: "images/2027-02-25-greenhouse-seedlings-1.jpg"
+    planned: 2027-02-25
+    posted:
+  - id: "2027-02-26-courtyard-thaw-1"
+    title: "Daily Malfoid 109: Late winter: the first thaw in the courtyard"
+    created: 2026-12-16
+    input: "input/2027-02-26-courtyard-thaw-1.yaml"
+    image: "images/2027-02-26-courtyard-thaw-1.jpg"
+    planned: 2027-02-26
+    posted:
+  - id: "2027-02-27-polar-bear-day-1"
+    title: "Daily Malfoid 110: International Polar Bear Day by the frozen lake"
+    created: 2026-12-16
+    input: "input/2027-02-27-polar-bear-day-1.yaml"
+    image: "images/2027-02-27-polar-bear-day-1.jpg"
+    planned: 2027-02-27
+    posted:
+  - id: "2027-02-28-february-farewell-1"
+    title: "Daily Malfoid 111: Late winter: the last day of February in the great hall"
+    created: 2026-12-16
+    input: "input/2027-02-28-february-farewell-1.yaml"
+    image: "images/2027-02-28-february-farewell-1.jpg"
+    planned: 2027-02-28
+    posted:

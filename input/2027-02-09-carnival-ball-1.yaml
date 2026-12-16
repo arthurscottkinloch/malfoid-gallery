@@ -1,0 +1,29 @@
+id: "2027-02-09-carnival-ball-1"
+title: "Daily Malfoid 92: Carnival ball in masks"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+base: "platinum-ponytail"
+prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, now wearing a long-sleeved black velvet evening dress with a silver serpent-shaped brooch. Pose, seen from a three-quarter angle: dancing at the carnival ball, weight on one leg with the other foot pointed to the side, one arm raised gracefully above her head and the other hand holding a large silver and green feathered fan out to the side, colourful confetti falling around her. Setting: an elegant ballroom with crystal chandeliers, tall mirrors and a marble floor. She wears a silver and green feathered carnival mask over her eyes, and colourful confetti and paper streamers lie on the marble floor. Expression: smirking smugly with one eyebrow raised, but her cheeks are faintly pink. Anime illustration, full scene background, full body in frame, hands fully in frame."
+image: "images/2027-02-09-carnival-ball-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 92 (2027-02-09). Base Malfoid: platinum-ponytail. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference only; the pose is the holiday pose, described in words in the prompt (pose_source: holiday); the prompt below is the exact text used."
+idea:
+  seed: 207
+  outfit: "velvet-evening-dress"
+  setting: "ballroom"
+  pose: "shisei-P017"
+  pose_name: "Standing, looking back over shoulder"
+  pose_view: "front"
+  pose_src: "shisei:P017"
+  emotion: "smug-pink"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-ponytail"
+  pose_source: "holiday"
+  holiday_pose: "Carnival dance with a feathered fan"

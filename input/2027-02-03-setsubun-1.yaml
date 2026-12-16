@@ -1,0 +1,29 @@
+id: "2027-02-03-setsubun-1"
+title: "Daily Malfoid 86: Setsubun: bean throwing in the common room"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+base: "platinum-ponytail"
+prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, white knee-high socks and black Mary Jane shoes, plus a green and silver striped knit scarf. Don't redesign the uniform. Pose, seen from a three-quarter angle: standing in a wide stance in the middle of throwing roasted soybeans (mamemaki): one arm swung forward and outward with the hand open, scattering a handful of roasted soybeans through the air, the other hand holding a small wooden box (masu) of roasted soybeans at her side. Setting: the common room of a castle dormitory in green and silver, leather armchairs, green lamps and a crackling fireplace, snow falling softly outside the windows. Roasted soybeans fly through the air from her throwing hand and a few lie scattered on the rug, and a red paper oni mask hangs on the wall. Expression: puffing out her cheeks in a sulky pout. Anime illustration, full scene background, full body in frame, hands fully in frame."
+image: "images/2027-02-03-setsubun-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 86 (2027-02-03). Base Malfoid: platinum-ponytail. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference only; the pose is the holiday pose, described in words in the prompt (pose_source: holiday); the prompt below is the exact text used."
+idea:
+  seed: 368
+  outfit: "uniform-robe-scarf"
+  setting: "common-room"
+  pose: "shisei-U003"
+  pose_name: "Finger heart by cheek"
+  pose_view: "front"
+  pose_src: "shisei:U003"
+  emotion: "sulky-pout"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-ponytail"
+  pose_source: "holiday"
+  holiday_pose: "Throwing roasted beans (mamemaki)"

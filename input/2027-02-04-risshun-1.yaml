@@ -1,0 +1,29 @@
+id: "2027-02-04-risshun-1"
+title: "Daily Malfoid 87: Risshun: the first day of spring by the snowy lake"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-open-hair-front.png"
+base: "platinum-open"
+prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Pose, seen from a three-quarter angle: standing by the snowy lakeshore, reaching up with one hand to gently touch a small pink plum bud on a low branch, her other hand lightly holding the branch, looking up at the buds. Setting: the rocky shore of a misty lake below a castle magic school, the castle towers in the distance, snow falling softly. A few plum blossom branches with small pink buds lean over the snowy lakeshore, the first sign of spring. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, full body in frame, hands fully in frame."
+image: "images/2027-02-04-risshun-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 87 (2027-02-04). Base Malfoid: platinum-open. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference only; the pose is the holiday pose, described in words in the prompt (pose_source: holiday); the prompt below is the exact text used."
+idea:
+  seed: 308
+  outfit: "winter-coat"
+  setting: "lakeside"
+  pose: "shisei-U004"
+  pose_name: "Double peace under chin"
+  pose_view: "front"
+  pose_src: "shisei:U004"
+  emotion: "flustered-glare"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-open"
+  pose_source: "holiday"
+  holiday_pose: "Reaching up to touch the plum buds"

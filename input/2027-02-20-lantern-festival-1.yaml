@@ -1,0 +1,29 @@
+id: "2027-02-20-lantern-festival-1"
+title: "Daily Malfoid 103: Lantern Festival in the owl tower"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-open-hair-front.png"
+base: "platinum-open"
+prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Pose, seen from a three-quarter angle: standing in the owl tower, holding up a glowing round red paper lantern by its handle with one raised hand, looking up at it, her other hand holding a small bowl of sweet rice dumplings (tangyuan). Setting: a round stone tower room with owls perched on wooden beams and tall open arched windows, snow falling softly outside the windows. Round red lanterns hang from the beams of the owl tower around her. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, full body in frame, hands fully in frame."
+image: "images/2027-02-20-lantern-festival-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 103 (2027-02-20). Base Malfoid: platinum-open. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference only; the pose is the holiday pose, described in words in the prompt (pose_source: holiday); the prompt below is the exact text used."
+idea:
+  seed: 70
+  outfit: "camel-coat"
+  setting: "owl-tower"
+  pose: "shisei-P075"
+  pose_name: "Sitting, upper body twisted"
+  pose_view: "front"
+  pose_src: "shisei:P075"
+  emotion: "flustered-glare"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-open"
+  pose_source: "holiday"
+  holiday_pose: "Holding up a red lantern"

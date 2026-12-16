@@ -1,0 +1,28 @@
+id: "2027-02-22-owl-tower-claws-1"
+title: "Daily Malfoid 105: Late winter: owl claws in the owl tower"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+reference: "references/draconia-uniform-fullbody.jpg"
+pose_ref: "references/poses/shisei-U009-front.webp"
+base: "draconia"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from the front: both hands raised beside her head with fingers spread wide like claws. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a round stone tower room with owls perched on wooden beams and tall open arched windows, snow falling softly outside the windows. A large snowy owl perches on the beam above her, fluffing its feathers against the cold. Expression: a determined, confident look. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+image: "images/2027-02-22-owl-tower-claws-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 105 (2027-02-22). Base Malfoid: draconia. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 174
+  outfit: "uniform-robe"
+  setting: "owl-tower"
+  pose: "shisei-U009"
+  pose_name: "Claw hands pose"
+  pose_view: "front"
+  pose_src: "shisei:U009"
+  emotion: "determined"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "draconia"

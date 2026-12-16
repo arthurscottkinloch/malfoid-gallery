@@ -1,0 +1,28 @@
+id: "2027-02-28-february-farewell-1"
+title: "Daily Malfoid 111: Late winter: the last day of February in the great hall"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+pose_ref: "references/poses/shisei-U001-diag.webp"
+base: "platinum-ponytail"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless line-art mannequin drawing used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Use the pose of the mannequin in the second image, seen from a three-quarter angle: both hands forming a heart shape in front of her chest. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the great hall of an old stone castle magic school, long wooden tables and floating candles under an enchanted starry ceiling, snow falling softly outside the windows. Tall windows show the last snow of February outside, and a few early spring flowers stand in a vase on the long table. Expression: puffing out her cheeks in a sulky pout. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+image: "images/2027-02-28-february-farewell-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 111 (2027-02-28). Base Malfoid: platinum-ponytail. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 205
+  outfit: "team-sweater"
+  setting: "great-hall"
+  pose: "shisei-U001"
+  pose_name: "Both hands heart at chest"
+  pose_view: "diag"
+  pose_src: "shisei:U001"
+  emotion: "sulky-pout"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-ponytail"

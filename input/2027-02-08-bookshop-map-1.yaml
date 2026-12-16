@@ -1,0 +1,28 @@
+id: "2027-02-08-bookshop-map-1"
+title: "Daily Malfoid 91: Late winter: an old map on the bookshop floor"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+pose_ref: "references/poses/shisei-P044-front.webp"
+base: "platinum-ponytail"
+prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, white knee-high socks and black Mary Jane shoes. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from the front: sitting on the bookshop floor between the shelves in a W-sit with legs folded to both sides, leaning back slightly with both hands placed on the ground behind her. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a narrow old bookshop with towering shelves and a cat sleeping on a stack of books, snow falling softly outside the windows. An old illustrated map of snowy mountains is spread out on the floor in front of her, and snow falls outside the window. Expression: looking thoughtful, her gaze drifting to the side. Anime illustration, full scene background, full body in frame, hands fully in frame."
+image: "images/2027-02-08-bookshop-map-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 91 (2027-02-08). Base Malfoid: platinum-ponytail. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference and the pose reference; the prompt below is the exact text used."
+idea:
+  seed: 132
+  outfit: "uniform-robe"
+  setting: "bookshop"
+  pose: "shisei-P044"
+  pose_name: "W-sit, hands on floor behind"
+  pose_view: "front"
+  pose_src: "shisei:P044"
+  emotion: "thoughtful"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-ponytail"

@@ -1,0 +1,29 @@
+id: "2027-02-21-mother-language-day-1"
+title: "Daily Malfoid 104: International Mother Language Day in the castle library"
+theme: "daily-malfoid"
+tags: ["daily-malfoid", "winter", "everyday"]
+created: 2026-12-16
+tool: "cursor.studio GenerateImage"
+base_post: null
+reference: "references/malfoid-platinum-open-hair-front.png"
+base: "platinum-open"
+prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Pose, seen from the front: sitting on the library rug among the open books, holding one open book up in front of her with both hands and reading aloud from it. Setting: a candlelit castle library with tall shelves of old spellbooks and a rolling ladder, snow falling softly outside the windows. Open books in several different languages and scripts are spread on the rug around her, with small bookmarks in each. Expression: laughing while looking at the book. Anime illustration, full scene background, full body in frame, hands fully in frame."
+image: "images/2027-02-21-mother-language-day-1.jpg"
+size: "864x1152"
+notes: "Daily Malfoid 104 (2027-02-21). Base Malfoid: platinum-open. Generated with Grok Bot's built-in generator (cursor.studio GenerateImage) at 3:4 from the base reference only; the pose is the holiday pose, described in words in the prompt (pose_source: holiday); the prompt below is the exact text used."
+idea:
+  seed: 407
+  outfit: "team-sweater"
+  setting: "library"
+  pose: "shisei-U025"
+  pose_name: "Peeking through fingers"
+  pose_view: "front"
+  pose_src: "shisei:U025"
+  emotion: "laughing"
+  coverage: "modest"
+  season: "winter"
+  theme: "everyday"
+  style: "anime"
+  base_character: "platinum-open"
+  pose_source: "holiday"
+  holiday_pose: "Reading aloud from an open book"

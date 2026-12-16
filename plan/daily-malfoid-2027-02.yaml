@@ -1,0 +1,1440 @@
+# Daily Malfoid: February 2027 posting plan (DRAFT, one post a day, 28 posts, Feb 1-28).
+# Status: draft for review. No images generated yet, nothing committed.
+# Each day posts `media`: the image for that day. `id`, `media` and `image` are PROPOSED names
+# (images/<date>-<slug>-1.jpg); the gallery entry is added with add_entry.py once the image exists.
+# Numbering continues the Daily Malfoid series: Jan 31 = Daily Malfoid 83, so Feb 1 = Daily Malfoid 84,
+# Feb 28 = Daily Malfoid 111. One series only (no second series).
+# Themes: a world holiday / observance when one fits the day, otherwise a late-winter theme.
+# Feb 13 = Japanese Valentine's Day (Malfoid making chocolate: honmei-choco / giri-choco), as Henrik asked;
+# Feb 14 = Western Valentine's Day.
+# Image ideas: scripts/ideas.py --season winter --style anime --theme everyday (or valentines for Feb 13, 14),
+# with the seed recorded per day, so outfit, setting, pose/view and emotion are the generator's random picks.
+# Seeds were drawn with random.Random(20270216) from 1-600, skipping the January seeds and seeds already used
+# this month; holiday days only take a seed whose setting suits the holiday (see scene_add), and no setting
+# repeats on two days in a row.
+# Holiday props and small scene details are added as one extra sentence after "Setting: ..." (scene_add);
+# prompt is the final prompt, idea_prompt is the unchanged generator output.
+# Holiday poses (revision after Henrik's request): on every day with a `holiday:` field the pose is chosen to
+# match the holiday's activity (e.g. Feb 3 Setsubun = throwing roasted beans, Feb 13 = stirring the chocolate).
+# None of the references/poses mannequins shows these actions, so those days describe the pose in words and use
+# only the character reference ("One reference image...", as in the Jan 2 and Jan 13 fixes); pose_ref is null.
+# In the generation block: pose_source: holiday, holiday_pose (the new pose), and original_random_pose (the
+# generator's random pick, also still in idea:). Framing is full body so the holiday action and props are visible.
+# Non-holiday winter days keep their random poses and the pose reference.
+# Proportions: prompts follow the January format with no added proportion sentence (Henrik, Dec 16).
+# Hashtags: max 5 per platform; always #DailyMalfoid, #malfoid (no original-character tags).
+# AI disclosure: every caption set carries an AI tag (#AIart; Rednote #AI绘画); turn on the AI label where offered.
+# Rednote: every day has a `rednote` block (Chinese title max ~20 chars, body, tags); tick the AI-generated
+# content declaration (内容由AI生成) when posting. No official franchise tags.
+series: "Daily Malfoid"
+month: "2027-02"
+status: "draft"
+suggested_slot: "20:00 JST (a suggestion; adjust freely)"
+ai_disclosure:
+  x: "#AIart in the hashtags; use any AI/content label X offers when posting"
+  instagram: "#AIart in the hashtags; turn on the AI info label where offered"
+  tiktok: "#AIart / #AIanimation in the hashtags; turn on the AI-generated content label where offered"
+  rednote: "#AI绘画 in the tags; tick the AI-generated content declaration (内容由AI生成) when posting"
+# Base Malfoids: each day uses one of the three base characters in references/bases.yaml.
+# Even split, shuffled: 9 days each plus one extra day. The base that gets the extra day was picked
+# at random (platinum-open), then the list of 28 was shuffled, both with random.Random(20270216)
+# (extra = rng.choice(bases); lst = bases * 9 + [extra]; rng.shuffle(lst); day d gets lst[d-1]).
+# `base:` names it; for the platinum bases the generation reference is that base's front-view crop of its
+# turnaround sheet, base_post is null (no Grok base post), and the prompt's hair description (and uniform
+# socks/shoes) match that base. idea_prompt stays the unchanged Draconia generator output.
+base_seed: 20270216
+base_split: "10/9/9, extra day to platinum-open"
+bases:
+  draconia: "references/draconia-uniform-fullbody.jpg"
+  platinum-open: "references/malfoid-platinum-open-hair-front.png"
+  platinum-ponytail: "references/malfoid-platinum-ponytail-ribbon-front.png"
+days:
+  - date: 2027-02-01
+    n: 84
+    label: "Daily Malfoid 84"
+    id: "2027-02-01-february-bookshop-1"
+    type: image
+    media: "images/2027-02-01-february-bookshop-1.jpg"
+    image: "images/2027-02-01-february-bookshop-1.jpg"
+    theme: "Late winter: the first day of February in the old bookshop"
+    base: "platinum-ponytail"
+    x:
+      caption: "Daily Malfoid 84 📖 First day of February. I looked back to make sure January was really gone. It is. February, you're next."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 84 📖 New month, old bookshop, one glance back over my shoulder. Not checking if anyone followed me. Just checking."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #bookshop"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "first day of february and she's checking that january really left 📖"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "二月第一天的书店📖"
+      body: "Daily Malfoid 84 📖\n二月的第一天，在老书店回头看了一眼\n只是确认一月真的走了……才不是在找你！\nFirst day of February. January is gone. You're next."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 281
+        outfit: "uniform-robe"
+        setting: "bookshop"
+        pose: "shisei-P017"
+        pose_name: "Standing, looking back over shoulder"
+        pose_view: "diag"
+        pose_src: "shisei:P017"
+        emotion: "determined"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+      pose_ref: "references/poses/shisei-P017-diag.webp"
+      scene_add: "A few snowdrops in a small glass jar stand on the bookshop counter, and snow falls past the window."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, white knee-high socks and black Mary Jane shoes. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: standing with her body turned mostly away from the camera, looking back over her shoulder toward the camera. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a narrow old bookshop with towering shelves and a cat sleeping on a stack of books, snow falling softly outside the windows. A few snowdrops in a small glass jar stand on the bookshop counter, and snow falls past the window. Expression: a determined, confident look. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: standing with her body turned mostly away from the camera, looking back over her shoulder toward the camera. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a narrow old bookshop with towering shelves and a cat sleeping on a stack of books, snow falling softly outside the windows. Expression: a determined, confident look. Anime illustration, full scene background, full body in frame, hands fully in frame."
+  - date: 2027-02-02
+    n: 85
+    label: "Daily Malfoid 85"
+    id: "2027-02-02-groundhog-day-1"
+    type: image
+    media: "images/2027-02-02-groundhog-day-1.jpg"
+    image: "images/2027-02-02-groundhog-day-1.jpg"
+    theme: "Groundhog Day at the snowy pitch stands"
+    base: "platinum-ponytail"
+    holiday: "Groundhog Day (US and Canada)"
+    x:
+      caption: "Daily Malfoid 85 🦫 Groundhog Day. The groundhog saw its shadow, so six more weeks of winter. Good. I wasn't done with winter anyway."
+      hashtags: "#DailyMalfoid #malfoid #AIart #groundhogday"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 85 🦫 Crouching in the snowy stands next to the groundhog while it makes its big weather decision. Six more weeks of winter. Fine by me."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #groundhogday"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "groundhog day and she's fine with six more weeks of winter 🦫"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #groundhogday"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "土拨鼠日的天气预报🦫"
+      body: "Daily Malfoid 85 🦫\n土拨鼠日，它看到了自己的影子\n还要再冷六个星期？正好，冬天我还没玩够呢\nSix more weeks of winter. Fine by me."
+      tags: "#AI绘画 #二次元 #傲娇 #土拨鼠日 #DailyMalfoid"
+    generation:
+      tool: "GenerateImage (character reference only, pose described in words)"
+      idea:
+        seed: 72
+        outfit: "uniform-robe-scarf"
+        setting: "pitch-stands"
+        pose: "shisei-P041"
+        pose_name: "W-sit, hands on thighs"
+        pose_view: "front"
+        pose_src: "shisei:P041"
+        emotion: "determined"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+      pose_ref: null
+      pose_source: "holiday"
+      holiday_pose: "Crouching by the groundhog, pointing at its shadow"
+      holiday_pose_ref: null
+      original_random_pose:
+        pose: "shisei-P041"
+        pose_name: "W-sit, hands on thighs"
+        pose_view: "front"
+        pose_ref: "references/poses/shisei-P041-front.webp"
+      scene_add: "A chubby groundhog sits upright on the snowy wooden boards of the stands beside her, casting a long shadow across the snow."
+      prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, white knee-high socks and black Mary Jane shoes, plus a green and silver striped knit scarf. Don't redesign the uniform. Pose, seen from a three-quarter angle: crouching down on the snowy boards of the stands beside the groundhog, knees bent, one hand resting on her knee and the other arm stretched out pointing at the groundhog's long shadow on the snow, looking at the shadow. Setting: the wooden stands of a broom-sport pitch with tall golden goal hoops and green and silver banners, snow falling softly. A chubby groundhog sits upright on the snowy wooden boards of the stands beside her, casting a long shadow across the snow. Expression: a determined, confident look. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers, plus a green and silver striped knit scarf. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from the front: sitting on the wooden boards of the stands in a W-sit with her legs folded out to both sides of her hips, back straight, both hands resting on her thighs. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the wooden stands of a broom-sport pitch with tall golden goal hoops and green and silver banners, snow falling softly. Expression: a determined, confident look. Anime illustration, full scene background, full body in frame, hands fully in frame."
+  - date: 2027-02-03
+    n: 86
+    label: "Daily Malfoid 86"
+    id: "2027-02-03-setsubun-1"
+    type: image
+    media: "images/2027-02-03-setsubun-1.jpg"
+    image: "images/2027-02-03-setsubun-1.jpg"
+    theme: "Setsubun: bean throwing in the common room"
+    base: "platinum-ponytail"
+    holiday: "Setsubun (bean-throwing day before the start of spring, Japan)"
+    x:
+      caption: "Daily Malfoid 86 👹 Setsubun! Out with the demons, in with good luck. I threw the beans. They were aimed at the demons. Not at you."
+      hashtags: "#DailyMalfoid #malfoid #AIart #setsubun"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 86 👹 Bean throwing in the common room, oni mask on the wall, and a big handful of beans thrown for good fortune. Obviously."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #setsubun"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "setsubun bean throwing for good luck, and definitely not at you 👹"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #setsubun"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "节分撒豆驱鬼👹"
+      body: "Daily Malfoid 86 👹\n节分到了，撒豆子赶走鬼怪\n鬼出去，福进来！豆子是扔给鬼的，不是扔给你的！\nOut with the demons, in with good luck."
+      tags: "#AI绘画 #二次元 #傲娇 #节分 #DailyMalfoid"
+    generation:
+      tool: "GenerateImage (character reference only, pose described in words)"
+      idea:
+        seed: 368
+        outfit: "uniform-robe-scarf"
+        setting: "common-room"
+        pose: "shisei-U003"
+        pose_name: "Finger heart by cheek"
+        pose_view: "front"
+        pose_src: "shisei:U003"
+        emotion: "sulky-pout"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+      pose_ref: null
+      pose_source: "holiday"
+      holiday_pose: "Throwing roasted beans (mamemaki)"
+      holiday_pose_ref: null
+      original_random_pose:
+        pose: "shisei-U003"
+        pose_name: "Finger heart by cheek"
+        pose_view: "front"
+        pose_ref: "references/poses/shisei-U003-front.webp"
+      scene_add: "Roasted soybeans fly through the air from her throwing hand and a few lie scattered on the rug, and a red paper oni mask hangs on the wall."
+      prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, white knee-high socks and black Mary Jane shoes, plus a green and silver striped knit scarf. Don't redesign the uniform. Pose, seen from a three-quarter angle: standing in a wide stance in the middle of throwing roasted soybeans (mamemaki): one arm swung forward and outward with the hand open, scattering a handful of roasted soybeans through the air, the other hand holding a small wooden box (masu) of roasted soybeans at her side. Setting: the common room of a castle dormitory in green and silver, leather armchairs, green lamps and a crackling fireplace, snow falling softly outside the windows. Roasted soybeans fly through the air from her throwing hand and a few lie scattered on the rug, and a red paper oni mask hangs on the wall. Expression: puffing out her cheeks in a sulky pout. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers, plus a green and silver striped knit scarf. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from the front: one hand beside her cheek making a small finger heart with thumb and index finger crossed. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the common room of a castle dormitory in green and silver, leather armchairs, green lamps and a crackling fireplace, snow falling softly outside the windows. Expression: puffing out her cheeks in a sulky pout. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+  - date: 2027-02-04
+    n: 87
+    label: "Daily Malfoid 87"
+    id: "2027-02-04-risshun-1"
+    type: image
+    media: "images/2027-02-04-risshun-1.jpg"
+    image: "images/2027-02-04-risshun-1.jpg"
+    theme: "Risshun: the first day of spring by the snowy lake"
+    base: "platinum-open"
+    holiday: "Risshun (first day of spring in the traditional East Asian calendar)"
+    x:
+      caption: "Daily Malfoid 87 🌸 Risshun, the first day of spring. There's still snow everywhere. I was only checking the plum buds. They tried."
+      hashtags: "#DailyMalfoid #malfoid #AIart #risshun"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 87 🌸 First day of spring on the old calendar, snow still on the lake, and a few brave plum buds. Just checking on the plum buds."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #spring"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "first day of spring and it's still snowing, gently checking on the plum buds 🌸"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #spring"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "立春湖边的梅花🌸"
+      body: "Daily Malfoid 87 🌸\n今天立春，是春天的第一天\n可是湖边还全是雪……梅花倒是开了几个花苞\n只是看看梅花的花苞而已！\nFirst day of spring. Still snow. Just checking on the plum buds."
+      tags: "#AI绘画 #二次元 #傲娇 #立春 #DailyMalfoid"
+    generation:
+      tool: "GenerateImage (character reference only, pose described in words)"
+      idea:
+        seed: 308
+        outfit: "winter-coat"
+        setting: "lakeside"
+        pose: "shisei-U004"
+        pose_name: "Double peace under chin"
+        pose_view: "front"
+        pose_src: "shisei:U004"
+        emotion: "flustered-glare"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-open-hair-front.png"
+      pose_ref: null
+      pose_source: "holiday"
+      holiday_pose: "Reaching up to touch the plum buds"
+      holiday_pose_ref: null
+      original_random_pose:
+        pose: "shisei-U004"
+        pose_name: "Double peace under chin"
+        pose_view: "front"
+        pose_ref: "references/poses/shisei-U004-front.webp"
+      scene_add: "A few plum blossom branches with small pink buds lean over the snowy lakeshore, the first sign of spring."
+      prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Pose, seen from a three-quarter angle: standing by the snowy lakeshore, reaching up with one hand to gently touch a small pink plum bud on a low branch, her other hand lightly holding the branch, looking up at the buds. Setting: the rocky shore of a misty lake below a castle magic school, the castle towers in the distance, snow falling softly. A few plum blossom branches with small pink buds lean over the snowy lakeshore, the first sign of spring. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Use the pose of the mannequin in the second image, seen from the front: both hands raised beside her face making peace signs under her chin. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the rocky shore of a misty lake below a castle magic school, the castle towers in the distance, snow falling softly. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+  - date: 2027-02-05
+    n: 88
+    label: "Daily Malfoid 88"
+    id: "2027-02-05-village-inn-tea-1"
+    type: image
+    media: "images/2027-02-05-village-inn-tea-1.jpg"
+    image: "images/2027-02-05-village-inn-tea-1.jpg"
+    theme: "Late winter: afternoon tea at the village inn"
+    base: "draconia"
+    x:
+      caption: "Daily Malfoid 88 🍵 Afternoon tea at the village inn. The heart biscuits came with the tea. I didn't order them. The heart hands are... a coincidence."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 88 🍵 Warm fire, hot tea, heart-shaped biscuits I definitely didn't ask for, and hands making a heart. Coincidence. Total coincidence."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #afternoontea"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "heart biscuits and heart hands, both a coincidence apparently 🍵"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "旅馆下午茶的爱心饼干🍵"
+      body: "Daily Malfoid 88 🍵\n在村里的小旅馆喝下午茶\n饼干居然是爱心形状的，我可没点！\n手比爱心？只是巧合而已\nThe heart hands are a coincidence."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 328
+        outfit: "camel-coat"
+        setting: "village-inn"
+        pose: "shisei-U001"
+        pose_name: "Both hands heart at chest"
+        pose_view: "side"
+        pose_src: "shisei:U001"
+        emotion: "small-proud-smile"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+      reference: "references/draconia-uniform-fullbody.jpg"
+      pose_ref: "references/poses/shisei-U001-side.webp"
+      scene_add: "A pot of hot tea and a plate of heart-shaped shortbread biscuits sit on the table by the fire."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless line-art mannequin drawing used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Use the pose of the mannequin in the second image, seen from the side: both hands forming a heart shape in front of her chest. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a cozy old village inn with low wooden beams, a fireplace and frothy warm mugs on the tables, snow falling softly outside the windows. A pot of hot tea and a plate of heart-shaped shortbread biscuits sit on the table by the fire. Expression: a small proud smile. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless line-art mannequin drawing used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Use the pose of the mannequin in the second image, seen from the side: both hands forming a heart shape in front of her chest. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a cozy old village inn with low wooden beams, a fireplace and frothy warm mugs on the tables, snow falling softly outside the windows. Expression: a small proud smile. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+  - date: 2027-02-06
+    n: 89
+    label: "Daily Malfoid 89"
+    id: "2027-02-06-chinese-new-year-1"
+    type: image
+    media: "images/2027-02-06-chinese-new-year-1.jpg"
+    image: "images/2027-02-06-chinese-new-year-1.jpg"
+    theme: "Chinese New Year on the lantern-lit staircase"
+    base: "platinum-open"
+    holiday: "Chinese New Year / Lunar New Year (Year of the Goat)"
+    x:
+      caption: "Daily Malfoid 89 🧧 Happy Lunar New Year! Year of the Goat. This red envelope is for you. I'm only looking away because... the lanterns are bright."
+      hashtags: "#DailyMalfoid #malfoid #AIart #lunarnewyear"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 89 🧧 Red lanterns on the staircase, a red envelope held out, and a face turned away so nobody sees the blush. Happy New Year!"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #chinesenewyear"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "lunar new year and she reluctantly hands you a red envelope 🧧"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #lunarnewyear"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "春节红包请收下🧧"
+      body: "Daily Malfoid 89 🧧\n农历新年到了，今年是羊年！\n楼梯上挂满了红灯笼\n这个红包给你……我只是觉得灯笼太亮才转过头！\nHappy Lunar New Year! This red envelope is for you."
+      tags: "#AI绘画 #二次元 #傲娇 #春节 #DailyMalfoid"
+    generation:
+      tool: "GenerateImage (character reference only, pose described in words)"
+      idea:
+        seed: 147
+        outfit: "team-sweater"
+        setting: "staircase"
+        pose: "shisei-P024"
+        pose_name: "Standing, one leg lifted behind"
+        pose_view: "diag"
+        pose_src: "shisei:P024"
+        emotion: "reluctant-gift"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-open-hair-front.png"
+      pose_ref: null
+      pose_source: "holiday"
+      holiday_pose: "Holding out a red envelope with both hands"
+      holiday_pose_ref: null
+      original_random_pose:
+        pose: "shisei-P024"
+        pose_name: "Standing, one leg lifted behind"
+        pose_view: "diag"
+        pose_ref: "references/poses/shisei-P024-diag.webp"
+      scene_add: "Red paper lanterns and red couplets hang along the staircase, and she holds out a small red envelope with a gold pattern toward the viewer."
+      prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Pose, seen from the front: standing on the staircase facing the viewer, holding out a small red envelope with a gold pattern toward the viewer with both hands, arms stretched forward, while turning her face slightly away. Setting: a stone castle staircase lit by torches, moving portraits in gilded frames on the walls. Red paper lanterns and red couplets hang along the staircase, and she holds out a small red envelope with a gold pattern toward the viewer. Expression: reluctantly holding out a small wrapped gift toward the viewer while turning her face away, cheeks red. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Use the pose of the mannequin in the second image, seen from a three-quarter angle: standing balanced on one leg, the other leg lifted behind her with the knee bent and foot up. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a stone castle staircase lit by torches, moving portraits in gilded frames on the walls. Expression: reluctantly holding out a small wrapped gift toward the viewer while turning her face away, cheeks red. Anime illustration, full scene background, full body in frame, hands fully in frame."
+  - date: 2027-02-07
+    n: 90
+    label: "Daily Malfoid 90"
+    id: "2027-02-07-snow-geese-1"
+    type: image
+    media: "images/2027-02-07-snow-geese-1.jpg"
+    image: "images/2027-02-07-snow-geese-1.jpg"
+    theme: "Late winter: snow geese over the frozen lake"
+    base: "platinum-open"
+    x:
+      caption: "Daily Malfoid 90 ❄️ Snow geese flying over the frozen lake. I reached up to wave at them. Not at you. They waved back. Probably."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 90 ❄️ Sitting by the frozen lake, one arm up toward the snow geese passing overhead. Waving at birds is allowed. At you? We'll see."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #wintervibes"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "waving at the snow geese, not at you ❄️"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "冻湖上空的雪雁❄️"
+      body: "Daily Malfoid 90 ❄️\n坐在结冰的湖边，看雪雁飞过天空\n举手是跟雪雁打招呼，不是跟你！\n它们好像也回应我了\nWaving at the snow geese. Not at you."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 50
+        outfit: "uniform-robe-scarf"
+        setting: "lakeside"
+        pose: "shisei-P047"
+        pose_name: "Side sit, one arm stretched up"
+        pose_view: "diag"
+        pose_src: "shisei:P047"
+        emotion: "rare-soft-smile"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-open-hair-front.png"
+      pose_ref: "references/poses/shisei-P047-diag.webp"
+      scene_add: "A flock of snow geese flies over the frozen, snow-covered lake behind her."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, white knee-high socks and black Mary Jane shoes, plus a green and silver striped knit scarf. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: sitting on the grassy lake shore with both legs swept together to one side, one arm stretched straight upward. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the rocky shore of a misty lake below a castle magic school, the castle towers in the distance, snow falling softly. A flock of snow geese flies over the frozen, snow-covered lake behind her. Expression: a rare soft, genuine smile and faintly pink cheeks. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers, plus a green and silver striped knit scarf. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: sitting on the grassy lake shore with both legs swept together to one side, one arm stretched straight upward. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the rocky shore of a misty lake below a castle magic school, the castle towers in the distance, snow falling softly. Expression: a rare soft, genuine smile and faintly pink cheeks. Anime illustration, full scene background, full body in frame, hands fully in frame."
+  - date: 2027-02-08
+    n: 91
+    label: "Daily Malfoid 91"
+    id: "2027-02-08-bookshop-map-1"
+    type: image
+    media: "images/2027-02-08-bookshop-map-1.jpg"
+    image: "images/2027-02-08-bookshop-map-1.jpg"
+    theme: "Late winter: an old map on the bookshop floor"
+    base: "platinum-ponytail"
+    x:
+      caption: "Daily Malfoid 91 🗺️ Found an old map in the bookshop and sat down to study it. I'm planning an expedition. You can come. Carry the bags."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 91 🗺️ Snowy day, old bookshop floor, and a very old map of snowy mountains. Expedition planning in progress. Bag carrier wanted."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #bookshop"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "planning a snowy expedition on the bookshop floor 🗺️"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "书店地板上的旧地图🗺️"
+      body: "Daily Malfoid 91 🗺️\n下雪天在老书店翻到一张旧地图\n坐在地板上研究，准备去雪山探险\n你可以一起来，负责拎包\nPlanning an expedition. You can carry the bags."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 132
+        outfit: "uniform-robe"
+        setting: "bookshop"
+        pose: "shisei-P044"
+        pose_name: "W-sit, hands on floor behind"
+        pose_view: "front"
+        pose_src: "shisei:P044"
+        emotion: "thoughtful"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+      pose_ref: "references/poses/shisei-P044-front.webp"
+      scene_add: "An old illustrated map of snowy mountains is spread out on the floor in front of her, and snow falls outside the window."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, white knee-high socks and black Mary Jane shoes. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from the front: sitting on the bookshop floor between the shelves in a W-sit with legs folded to both sides, leaning back slightly with both hands placed on the ground behind her. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a narrow old bookshop with towering shelves and a cat sleeping on a stack of books, snow falling softly outside the windows. An old illustrated map of snowy mountains is spread out on the floor in front of her, and snow falls outside the window. Expression: looking thoughtful, her gaze drifting to the side. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from the front: sitting on the bookshop floor between the shelves in a W-sit with legs folded to both sides, leaning back slightly with both hands placed on the ground behind her. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a narrow old bookshop with towering shelves and a cat sleeping on a stack of books, snow falling softly outside the windows. Expression: looking thoughtful, her gaze drifting to the side. Anime illustration, full scene background, full body in frame, hands fully in frame."
+  - date: 2027-02-09
+    n: 92
+    label: "Daily Malfoid 92"
+    id: "2027-02-09-carnival-ball-1"
+    type: image
+    media: "images/2027-02-09-carnival-ball-1.jpg"
+    image: "images/2027-02-09-carnival-ball-1.jpg"
+    theme: "Carnival ball in masks"
+    base: "platinum-ponytail"
+    holiday: "Carnival / Mardi Gras (Shrove Tuesday; Venice Carnival season)"
+    x:
+      caption: "Daily Malfoid 92 🎭 Carnival! Masks, confetti, a ball. I'm only dancing because it's Carnival. Not for you. The mask doesn't hide that grin."
+      hashtags: "#DailyMalfoid #malfoid #AIart #carnival"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 92 🎭 Carnival ball, feathered mask over my eyes, confetti everywhere, dancing with a feathered fan. I'm not dancing for you. Yes, I saw you watching."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #mardigras"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "carnival ball and she's dancing, totally not for you 🎭"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #carnival"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "狂欢节化装舞会🎭"
+      body: "Daily Malfoid 92 🎭\n狂欢节的化装舞会，彩带和彩纸满天飞\n跳舞只是因为今天是狂欢节……才不是跳给你看的\n面具可藏不住你的笑\nCarnival! I'm only dancing because it's Carnival."
+      tags: "#AI绘画 #二次元 #傲娇 #狂欢节 #DailyMalfoid"
+    generation:
+      tool: "GenerateImage (character reference only, pose described in words)"
+      idea:
+        seed: 207
+        outfit: "velvet-evening-dress"
+        setting: "ballroom"
+        pose: "shisei-P017"
+        pose_name: "Standing, looking back over shoulder"
+        pose_view: "front"
+        pose_src: "shisei:P017"
+        emotion: "smug-pink"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+      pose_ref: null
+      pose_source: "holiday"
+      holiday_pose: "Carnival dance with a feathered fan"
+      holiday_pose_ref: null
+      original_random_pose:
+        pose: "shisei-P017"
+        pose_name: "Standing, looking back over shoulder"
+        pose_view: "front"
+        pose_ref: "references/poses/shisei-P017-front.webp"
+      scene_add: "She wears a silver and green feathered carnival mask over her eyes, and colourful confetti and paper streamers lie on the marble floor."
+      prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, now wearing a long-sleeved black velvet evening dress with a silver serpent-shaped brooch. Pose, seen from a three-quarter angle: dancing at the carnival ball, weight on one leg with the other foot pointed to the side, one arm raised gracefully above her head and the other hand holding a large silver and green feathered fan out to the side, colourful confetti falling around her. Setting: an elegant ballroom with crystal chandeliers, tall mirrors and a marble floor. She wears a silver and green feathered carnival mask over her eyes, and colourful confetti and paper streamers lie on the marble floor. Expression: smirking smugly with one eyebrow raised, but her cheeks are faintly pink. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a long-sleeved black velvet evening dress with a silver serpent-shaped brooch. Use the pose of the mannequin in the second image, seen from the front: standing with her body turned mostly away from the camera, looking back over her shoulder toward the camera. Copy only the pose and the camera angle from the mannequin, not its look. Setting: an elegant ballroom with crystal chandeliers, tall mirrors and a marble floor. Expression: smirking smugly with one eyebrow raised, but her cheeks are faintly pink. Anime illustration, full scene background, full body in frame, hands fully in frame."
+  - date: 2027-02-10
+    n: 93
+    label: "Daily Malfoid 93"
+    id: "2027-02-10-bookshop-sneeze-1"
+    type: image
+    media: "images/2027-02-10-bookshop-sneeze-1.jpg"
+    image: "images/2027-02-10-bookshop-sneeze-1.jpg"
+    theme: "Late winter: a dusty bookshop discovery"
+    base: "platinum-open"
+    x:
+      caption: "Daily Malfoid 93 📚 Found the oldest book in the shop. Then the dust attacked. I'm not blushing, I'm... recovering. The arms were a stretch."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 93 📚 Old bookshop, oldest book, a cloud of dust, and a very dramatic stretch with a turned-away blush. Dust. Only dust."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #bookshop"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "the old bookshop dust attacked and she's totally not blushing 📚"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "旧书店的灰尘攻击📚"
+      body: "Daily Malfoid 93 📚\n在老书店找到了最古老的一本书\n结果被灰尘袭击了！脸红是……在恢复中\n张开手臂只是伸懒腰而已\nNot blushing, just recovering from the dust."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 214
+        outfit: "uniform-robe"
+        setting: "bookshop"
+        pose: "shisei-P073"
+        pose_name: "Standing twist, arms spread wide"
+        pose_view: "diag"
+        pose_src: "shisei:P073"
+        emotion: "pouty-blush-away"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-open-hair-front.png"
+      pose_ref: "references/poses/shisei-P073-diag.webp"
+      scene_add: "A tall stack of old dusty books wobbles on the table beside her, and dust motes sparkle in the light from the window."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, white knee-high socks and black Mary Jane shoes. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: standing with her upper body twisted to the side, both arms spread wide open. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a narrow old bookshop with towering shelves and a cat sleeping on a stack of books, snow falling softly outside the windows. A tall stack of old dusty books wobbles on the table beside her, and dust motes sparkle in the light from the window. Expression: looking away with a pouty blush. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: standing with her upper body twisted to the side, both arms spread wide open. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a narrow old bookshop with towering shelves and a cat sleeping on a stack of books, snow falling softly outside the windows. Expression: looking away with a pouty blush. Anime illustration, full scene background, full body in frame, hands fully in frame."
+  - date: 2027-02-11
+    n: 94
+    label: "Daily Malfoid 94"
+    id: "2027-02-11-vasant-panchami-1"
+    type: image
+    media: "images/2027-02-11-vasant-panchami-1.jpg"
+    image: "images/2027-02-11-vasant-panchami-1.jpg"
+    theme: "Vasant Panchami by the lakeside"
+    base: "draconia"
+    holiday: "Vasant Panchami (spring festival, India)"
+    x:
+      caption: "Daily Malfoid 94 💛 Vasant Panchami, the spring festival. Yellow scarf, marigolds in the snow. These marigolds are an offering for spring. Not for you."
+      hashtags: "#DailyMalfoid #malfoid #AIart #vasantpanchami"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 94 💛 Yellow everywhere for Vasant Panchami, marigolds on the snowy shore, holding out a bunch of marigolds with a soft smile. Spring is on its way."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #springfestival"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "vasant panchami in yellow and offering marigolds with a soft smile 💛"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #spring"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "迎春节的黄色围巾💛"
+      body: "Daily Malfoid 94 💛\n今天是印度的迎春节，迎接春天的节日\n戴上黄色围巾，雪地上撒着金盏花\n捧着金盏花迎接春天，才不是要送给你的\nVasant Panchami. Spring is on its way."
+      tags: "#AI绘画 #二次元 #傲娇 #春天 #DailyMalfoid"
+    generation:
+      tool: "GenerateImage (character reference only, pose described in words)"
+      idea:
+        seed: 321
+        outfit: "camel-coat"
+        setting: "lakeside"
+        pose: "shisei-P017"
+        pose_name: "Standing, looking back over shoulder"
+        pose_view: "front"
+        pose_src: "shisei:P017"
+        emotion: "rare-soft-smile"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+      reference: "references/draconia-uniform-fullbody.jpg"
+      pose_ref: null
+      pose_source: "holiday"
+      holiday_pose: "Offering marigolds in cupped hands"
+      holiday_pose_ref: null
+      original_random_pose:
+        pose: "shisei-P017"
+        pose_name: "Standing, looking back over shoulder"
+        pose_view: "front"
+        pose_ref: "references/poses/shisei-P017-front.webp"
+      scene_add: "She wears a bright yellow scarf over her coat, and yellow marigold flowers are scattered on the snowy lakeshore."
+      prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, hair, braid and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Pose, seen from the front: standing on the snowy lakeshore facing the viewer, holding a bunch of yellow marigold flowers cupped in both hands in front of her chest, as if offering them. Setting: the rocky shore of a misty lake below a castle magic school, the castle towers in the distance, snow falling softly. She wears a bright yellow scarf over her coat, and yellow marigold flowers are scattered on the snowy lakeshore. Expression: a rare soft, genuine smile and faintly pink cheeks. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Use the pose of the mannequin in the second image, seen from the front: standing with her body turned mostly away from the camera, looking back over her shoulder toward the camera. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the rocky shore of a misty lake below a castle magic school, the castle towers in the distance, snow falling softly. Expression: a rare soft, genuine smile and faintly pink cheeks. Anime illustration, full scene background, full body in frame, hands fully in frame."
+  - date: 2027-02-12
+    n: 95
+    label: "Daily Malfoid 95"
+    id: "2027-02-12-ice-rink-kiss-1"
+    type: image
+    media: "images/2027-02-12-ice-rink-kiss-1.jpg"
+    image: "images/2027-02-12-ice-rink-kiss-1.jpg"
+    theme: "Late winter: an evening at the ice rink"
+    base: "platinum-ponytail"
+    x:
+      caption: "Daily Malfoid 95 ⛸️ Evening skate at the rink. That was not a blown kiss. I was blowing snow off my mitten. There's a difference."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 95 ⛸️ String lights over the ice, skates on the bench, and a hand at my lips that was just clearing snow off a mitten. Obviously."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #icerink"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "she was NOT blowing a kiss at the ice rink ⛸️"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "冰场边才不是飞吻⛸️"
+      body: "Daily Malfoid 95 ⛸️\n晚上去冰场滑冰，头顶挂着暖暖的灯串\n才不是在飞吻！只是吹掉手套上的雪\n两者是有区别的\nNot a blown kiss. Just snow off my mitten."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 202
+        outfit: "winter-coat"
+        setting: "ice-rink"
+        pose: "shisei-U012"
+        pose_name: "Blowing a kiss"
+        pose_view: "front"
+        pose_src: "shisei:U012"
+        emotion: "flustered-glare"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+      pose_ref: "references/poses/shisei-U012-front.webp"
+      scene_add: "Warm string lights hang above the ice rink, and a small pair of white ice skates is left on the bench beside her."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Use the pose of the mannequin in the second image, seen from the front: one hand stretched toward the viewer with the palm facing up, the other hand relaxed. Copy only the pose and the camera angle from the mannequin, not its look. Setting: an outdoor ice rink in a city square with string lights and skaters in the background, snow falling softly. Warm string lights hang above the ice rink, and a small pair of white ice skates is left on the bench beside her. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Use the pose of the mannequin in the second image, seen from the front: one hand stretched toward the viewer with the palm facing up, the other hand relaxed. Copy only the pose and the camera angle from the mannequin, not its look. Setting: an outdoor ice rink in a city square with string lights and skaters in the background, snow falling softly. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+  - date: 2027-02-13
+    n: 96
+    label: "Daily Malfoid 96"
+    id: "2027-02-13-japanese-valentines-chocolate-1"
+    type: image
+    media: "images/2027-02-13-japanese-valentines-chocolate-1.jpg"
+    image: "images/2027-02-13-japanese-valentines-chocolate-1.jpg"
+    theme: "Japanese Valentine's Day: making chocolate"
+    base: "draconia"
+    holiday: "Japanese Valentine's Day (homemade chocolate: honmei-choco / giri-choco), placed on Feb 13 as Henrik asked"
+    x:
+      caption: "Daily Malfoid 96 🍫 Tomorrow is Valentine's Day, so today I'm making chocolate. Honmei-choco for someone special, giri-choco for friends. Guess which box is yours. ...Don't guess."
+      hashtags: "#DailyMalfoid #malfoid #AIart #valentinesday"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 96 🍫 Japanese Valentine's Day means homemade chocolate. Melted chocolate, heart moulds, two little ribboned boxes, and me caught stirring the melted chocolate. One box is special. I'm not saying which."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #homemadechocolate"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "making homemade valentine chocolate and she won't say which box is yours 🍫"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #valentinesday"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "情人节前夜亲手做巧克力🍫"
+      body: "Daily Malfoid 96 🍫\n日本的情人节是女生送巧克力的日子\n今天在做手工巧克力，心形模具都准备好了\n本命巧克力给特别的人，义理巧克力给朋友\n哪一盒是你的？……不许猜\nMaking Valentine chocolate. Guess which box is yours."
+      tags: "#AI绘画 #二次元 #傲娇 #情人节 #DailyMalfoid"
+    generation:
+      tool: "GenerateImage (character reference only, pose described in words)"
+      idea:
+        seed: 457
+        outfit: "team-sweater"
+        setting: "valentine-cafe"
+        pose: "shisei-U004"
+        pose_name: "Double peace under chin"
+        pose_view: "diag"
+        pose_src: "shisei:U004"
+        emotion: "caught-off-guard"
+        coverage: "modest"
+        season: "winter"
+        theme: "valentines"
+        style: "anime"
+      base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+      reference: "references/draconia-uniform-fullbody.jpg"
+      pose_ref: null
+      pose_source: "holiday"
+      holiday_pose: "Stirring melted chocolate"
+      holiday_pose_ref: null
+      original_random_pose:
+        pose: "shisei-U004"
+        pose_name: "Double peace under chin"
+        pose_view: "diag"
+        pose_ref: "references/poses/shisei-U004-diag.webp"
+      scene_add: "She is making homemade chocolate: a bowl of melted chocolate, a small whisk and heart-shaped chocolate moulds sit on the cafe table in front of her, and two small gift boxes tied with red ribbon wait beside them, one with a gold ribbon for someone special and one with a plain ribbon for friends."
+      prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, hair, braid and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Pose, seen from a three-quarter angle: standing behind the cafe table, stirring a bowl of melted chocolate with a small whisk in one hand while steadying the bowl with the other hand, looking down at the chocolate. Setting: a small cafe table by the window with chocolates and a single red rose, snow falling softly outside the windows. She is making homemade chocolate: a bowl of melted chocolate, a small whisk and heart-shaped chocolate moulds sit on the cafe table in front of her, and two small gift boxes tied with red ribbon wait beside them, one with a gold ribbon for someone special and one with a plain ribbon for friends. Expression: wide-eyed and red-faced as if caught off guard. Anime illustration, full scene background, full body in frame from head to shoes, the table with the chocolate-making things fully visible, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Use the pose of the mannequin in the second image, seen from a three-quarter angle: both hands raised beside her face making peace signs under her chin. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a small cafe table by the window with chocolates and a single red rose, snow falling softly outside the windows. Expression: wide-eyed and red-faced as if caught off guard. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+  - date: 2027-02-14
+    n: 97
+    label: "Daily Malfoid 97"
+    id: "2027-02-14-western-valentines-1"
+    type: image
+    media: "images/2027-02-14-western-valentines-1.jpg"
+    image: "images/2027-02-14-western-valentines-1.jpg"
+    theme: "Western Valentine's Day on the rose-decorated staircase"
+    base: "platinum-ponytail"
+    holiday: "Valentine's Day (Western)"
+    x:
+      caption: "Daily Malfoid 97 💝 Valentine's Day. Someone left a heart-shaped box and roses on the stairs. I'm just guarding them. If they're for me, fine. If they're for you, also fine."
+      hashtags: "#DailyMalfoid #malfoid #AIart #valentinesday"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 97 💝 Roses, heart balloons and a heart-shaped box of chocolates on the staircase. Proud? No. Happy? ...Maybe a little. Happy Valentine's Day."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #valentines"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "western valentine's day and she's guarding the heart shaped chocolate box 💝"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #valentinesday"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "西方情人节的爱心巧克力💝"
+      body: "Daily Malfoid 97 💝\n今天是西方的情人节\n楼梯上放着系红丝带的心形巧克力礼盒和玫瑰\n我只是在看守它们而已……开心？也许有一点\nHappy Valentine's Day. I'm just guarding the chocolates."
+      tags: "#AI绘画 #二次元 #傲娇 #情人节 #DailyMalfoid"
+    generation:
+      tool: "GenerateImage (character reference only, pose described in words)"
+      idea:
+        seed: 585
+        outfit: "valentine-dress"
+        setting: "staircase"
+        pose: "shisei-P004"
+        pose_name: "Triangle sit, knees tilted left"
+        pose_view: "front"
+        pose_src: "shisei:P004"
+        emotion: "proud-huff"
+        coverage: "casual"
+        season: "winter"
+        theme: "valentines"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+      pose_ref: null
+      pose_source: "holiday"
+      holiday_pose: "Holding out the heart-shaped chocolate box"
+      holiday_pose_ref: null
+      original_random_pose:
+        pose: "shisei-P004"
+        pose_name: "Triangle sit, knees tilted left"
+        pose_view: "front"
+        pose_ref: "references/poses/shisei-P004-front.webp"
+      scene_add: "A small bouquet of red roses sits on the step beside her, and red and pink heart-shaped balloons float by the banister."
+      prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, now wearing a knee-length dark green dress with sheer long sleeves and a small silver heart necklace. Pose, seen from the front: sitting on the wide stone steps, holding out a heart-shaped box of chocolates tied with a red ribbon toward the viewer with both hands, arms stretched forward. Setting: a stone castle staircase lit by torches, moving portraits in gilded frames on the walls, decorated for Valentine's Day with red roses and small heart garlands. A small bouquet of red roses sits on the step beside her, and red and pink heart-shaped balloons float by the banister. Expression: chin raised with a proud huff, eyes half closed, a faint blush. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a knee-length dark green dress with sheer long sleeves and a small silver heart necklace. Use the pose of the mannequin in the second image, seen from the front: sitting on the wide stone steps with her legs folded beneath her in a triangle shape, both knees tilted over to her left side, hands resting in her lap. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a stone castle staircase lit by torches, moving portraits in gilded frames on the walls, decorated for Valentine's Day with red roses and small heart garlands. Expression: chin raised with a proud huff, eyes half closed, a faint blush. Anime illustration, full scene background, full body in frame, hands fully in frame."
+  - date: 2027-02-15
+    n: 98
+    label: "Daily Malfoid 98"
+    id: "2027-02-15-common-room-wind-1"
+    type: image
+    media: "images/2027-02-15-common-room-wind-1.jpg"
+    image: "images/2027-02-15-common-room-wind-1.jpg"
+    theme: "Late winter: a draught in the common room"
+    base: "platinum-open"
+    x:
+      caption: "Daily Malfoid 98 🍫 Day after Valentine's. The window blew open and my hair went everywhere. I'm not sulking. I'm eating leftover chocolate. That's different."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 98 🍫 Leftover Valentine chocolate by the common room fire, a sudden draught, hair everywhere, and a pout that is about the window. Only the window."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #commonroom"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "day after valentine's and the wind ruined her hair 🍫"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "情人节第二天的剩巧克力🍫"
+      body: "Daily Malfoid 98 🍫\n情人节第二天，在公共休息室吃剩下的巧克力\n窗户突然被风吹开，头发全乱了！\n我才没有不高兴，只是在吃巧克力\nNot sulking. Eating leftover chocolate."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 550
+        outfit: "team-sweater"
+        setting: "common-room"
+        pose: "shisei-P029"
+        pose_name: "Standing, hair flowing in the wind"
+        pose_view: "front"
+        pose_src: "shisei:P029"
+        emotion: "sulky-pout"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-open-hair-front.png"
+      pose_ref: "references/poses/shisei-P029-front.webp"
+      scene_add: "The leftover heart-shaped chocolate box from Valentine's Day sits open on the table by the fire, and the curtains billow beside the window."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Use the pose of the mannequin in the second image, seen from the front: standing gracefully with her long hair flowing and billowing in the wind, arms relaxed. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the common room of a castle dormitory in green and silver, leather armchairs, green lamps and a crackling fireplace, snow falling softly outside the windows. The leftover heart-shaped chocolate box from Valentine's Day sits open on the table by the fire, and the curtains billow beside the window. Expression: puffing out her cheeks in a sulky pout. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Use the pose of the mannequin in the second image, seen from the front: standing gracefully with her long hair flowing and billowing in the wind, arms relaxed. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the common room of a castle dormitory in green and silver, leather armchairs, green lamps and a crackling fireplace, snow falling softly outside the windows. Expression: puffing out her cheeks in a sulky pout. Anime illustration, full scene background, full body in frame, hands fully in frame."
+  - date: 2027-02-16
+    n: 99
+    label: "Daily Malfoid 99"
+    id: "2027-02-16-ballroom-rabbit-1"
+    type: image
+    media: "images/2027-02-16-ballroom-rabbit-1.jpg"
+    image: "images/2027-02-16-ballroom-rabbit-1.jpg"
+    theme: "Late winter: rabbit ears in the empty ballroom"
+    base: "draconia"
+    x:
+      caption: "Daily Malfoid 99 🐰 There's a rabbit in the ballroom. I'm showing it we're the same. The pout is because it didn't copy me back. Rude rabbit."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 99 🐰 An empty winter ballroom, a little white rabbit on the floor, and rabbit ears that the rabbit refused to copy. Rude."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #ballroom"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "rabbit ears in the ballroom and the rabbit won't copy her 🐰"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "舞厅里的小白兔🐰"
+      body: "Daily Malfoid 99 🐰\n空荡荡的舞厅里来了一只小白兔\n我比了兔耳朵，表示我们是同类\n它居然不学我，真没礼貌\nThe rabbit didn't copy me. Rude rabbit."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 139
+        outfit: "uniform-robe"
+        setting: "ballroom"
+        pose: "shisei-U007"
+        pose_name: "Rabbit ears pose"
+        pose_view: "diag"
+        pose_src: "shisei:U007"
+        emotion: "sulky-pout"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+      reference: "references/draconia-uniform-fullbody.jpg"
+      pose_ref: "references/poses/shisei-U007-diag.webp"
+      scene_add: "Snow falls past the tall ballroom windows, and a small white rabbit sits on the polished floor near her feet."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless line-art mannequin drawing used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: both hands raised beside her head with two fingers extended up like rabbit ears. Copy only the pose and the camera angle from the mannequin, not its look. Setting: an elegant ballroom with crystal chandeliers, tall mirrors and a marble floor. Snow falls past the tall ballroom windows, and a small white rabbit sits on the polished floor near her feet. Expression: puffing out her cheeks in a sulky pout. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless line-art mannequin drawing used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: both hands raised beside her head with two fingers extended up like rabbit ears. Copy only the pose and the camera angle from the mannequin, not its look. Setting: an elegant ballroom with crystal chandeliers, tall mirrors and a marble floor. Expression: puffing out her cheeks in a sulky pout. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+  - date: 2027-02-17
+    n: 100
+    label: "Daily Malfoid 100"
+    id: "2027-02-17-lakeside-nap-1"
+    type: image
+    media: "images/2027-02-17-lakeside-nap-1.jpg"
+    image: "images/2027-02-17-lakeside-nap-1.jpg"
+    theme: "Late winter: a sleepy afternoon by the lake"
+    base: "draconia"
+    x:
+      caption: "Daily Malfoid 100 ☕ Sat down by the frozen lake for five minutes. Maybe twenty. I'm not sleepy. The lake is sleepy. It's frozen, it's basically napping."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 100 ☕ Blanket, hot cocoa and a sleepy afternoon by the frozen lake. I'm not sleepy. The frozen lake is napping, not me."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #wintervibes"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "sleepy afternoon by the frozen lake, she's not sleepy, the lake is ☕"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "冻湖边的慵懒午后☕"
+      body: "Daily Malfoid 100 ☕\n在结冰的湖边坐下休息五分钟……也许是二十分钟\n我才不困！是湖很困，它都冻住了，等于在打盹\nI'm not sleepy. The lake is sleepy."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 358
+        outfit: "winter-coat"
+        setting: "lakeside"
+        pose: "shisei-P046"
+        pose_name: "Side sit, hand on cheek"
+        pose_view: "front"
+        pose_src: "shisei:P046"
+        emotion: "sleepy-grumpy"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+      reference: "references/draconia-uniform-fullbody.jpg"
+      pose_ref: "references/poses/shisei-P046-front.webp"
+      scene_add: "A thick blanket and a flask of hot cocoa lie on the snowy shore beside her; the lake is frozen and pale winter sun shines through the clouds."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Use the pose of the mannequin in the second image, seen from the front: sitting on the grassy lake shore with both legs swept together to one side, one hand raised with fingers resting gently against her cheek. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the rocky shore of a misty lake below a castle magic school, the castle towers in the distance, snow falling softly. A thick blanket and a flask of hot cocoa lie on the snowy shore beside her; the lake is frozen and pale winter sun shines through the clouds. Expression: looking sleepy and a little grumpy. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Use the pose of the mannequin in the second image, seen from the front: sitting on the grassy lake shore with both legs swept together to one side, one hand raised with fingers resting gently against her cheek. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the rocky shore of a misty lake below a castle magic school, the castle towers in the distance, snow falling softly. Expression: looking sleepy and a little grumpy. Anime illustration, full scene background, full body in frame, hands fully in frame."
+  - date: 2027-02-18
+    n: 101
+    label: "Daily Malfoid 101"
+    id: "2027-02-18-pitch-stands-ears-1"
+    type: image
+    media: "images/2027-02-18-pitch-stands-ears-1.jpg"
+    image: "images/2027-02-18-pitch-stands-ears-1.jpg"
+    theme: "Late winter: cold ears at the pitch stands"
+    base: "platinum-open"
+    x:
+      caption: "Daily Malfoid 101 🥶 It's cold at the stands. My ears are red because of the cold. Not because someone said something nice. The cold. Write that down."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 101 🥶 Frost on the benches, a freezing wind at the pitch, and red ears that are entirely the weather's fault. Entirely."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #wintervibes"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "red ears at the snowy pitch, definitely just the cold 🥶"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "球场看台冻红的耳朵🥶"
+      body: "Daily Malfoid 101 🥶\n球场看台好冷，长椅上都结霜了\n耳朵红是因为冷！不是因为有人说了好听的话\n是冷的，记下来\nRed ears because of the cold. Write that down."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 476
+        outfit: "camel-coat"
+        setting: "pitch-stands"
+        pose: "shisei-U019"
+        pose_name: "Hand at ear (hair tuck)"
+        pose_view: "front"
+        pose_src: "shisei:U019"
+        emotion: "annoyed-red-ears"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-open-hair-front.png"
+      pose_ref: "references/poses/shisei-U019-front.webp"
+      scene_add: "Frost covers the wooden benches of the stands, and her ears are visibly red from the cold."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Use the pose of the mannequin in the second image, seen from the front: one hand raised to the side of her head at ear height, the other arm relaxed. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the wooden stands of a broom-sport pitch with tall golden goal hoops and green and silver banners, snow falling softly. Frost covers the wooden benches of the stands, and her ears are visibly red from the cold. Expression: frowning in annoyance while her ears turn red. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Use the pose of the mannequin in the second image, seen from the front: one hand raised to the side of her head at ear height, the other arm relaxed. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the wooden stands of a broom-sport pitch with tall golden goal hoops and green and silver banners, snow falling softly. Expression: frowning in annoyance while her ears turn red. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+  - date: 2027-02-19
+    n: 102
+    label: "Daily Malfoid 102"
+    id: "2027-02-19-ice-rink-secret-1"
+    type: image
+    media: "images/2027-02-19-ice-rink-secret-1.jpg"
+    image: "images/2027-02-19-ice-rink-secret-1.jpg"
+    theme: "Late winter: a secret at the ice rink"
+    base: "draconia"
+    x:
+      caption: "Daily Malfoid 102 🤫 Shh. I saw who built the snow animals by the rink. I'm not telling. Okay, it was me. But quietly."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 102 🤫 Snow animal sculptures by the ice rink and one girl telling everyone to keep quiet about the sculptor. It was her."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #icesculptures"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "shh, she made the snow animals by the rink 🤫"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "冰场边的雪雕小动物🤫"
+      body: "Daily Malfoid 102 🤫\n冰场边出现了一排小动物雪雕\n嘘——我知道是谁做的，但不告诉你\n好吧，是我做的，小声点\nShh. Okay, I made the snow animals."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 591
+        outfit: "winter-coat"
+        setting: "ice-rink"
+        pose: "shisei-U023"
+        pose_name: "Hand at face, arm out"
+        pose_view: "diag"
+        pose_src: "shisei:U023"
+        emotion: "pouty-blush-away"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+      reference: "references/draconia-uniform-fullbody.jpg"
+      pose_ref: "references/poses/shisei-U023-diag.webp"
+      scene_add: "Small snow sculptures of animals line the edge of the rink, and snowflakes sparkle in the air."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Use the pose of the mannequin in the second image, seen from a three-quarter angle: one hand raised in front of her face, the other arm stretched out to the side. Copy only the pose and the camera angle from the mannequin, not its look. Setting: an outdoor ice rink in a city square with string lights and skaters in the background, snow falling softly. Small snow sculptures of animals line the edge of the rink, and snowflakes sparkle in the air. Expression: looking away with a pouty blush. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a dark green wool winter coat with white faux-fur trim, white earmuffs, knit mittens and boots. Use the pose of the mannequin in the second image, seen from a three-quarter angle: one hand raised in front of her face, the other arm stretched out to the side. Copy only the pose and the camera angle from the mannequin, not its look. Setting: an outdoor ice rink in a city square with string lights and skaters in the background, snow falling softly. Expression: looking away with a pouty blush. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+  - date: 2027-02-20
+    n: 103
+    label: "Daily Malfoid 103"
+    id: "2027-02-20-lantern-festival-1"
+    type: image
+    media: "images/2027-02-20-lantern-festival-1.jpg"
+    image: "images/2027-02-20-lantern-festival-1.jpg"
+    theme: "Lantern Festival in the owl tower"
+    base: "platinum-open"
+    holiday: "Lantern Festival (Yuanxiao, 15th day of Chinese New Year)"
+    x:
+      caption: "Daily Malfoid 103 🏮 Lantern Festival, the last day of the New Year season. Red lanterns in the owl tower, sweet rice dumplings. I wasn't glaring. The lanterns are just very bright."
+      hashtags: "#DailyMalfoid #malfoid #AIart #lanternfestival"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 103 🏮 Lantern Festival night, red lanterns overhead, a bowl of tangyuan, and a flustered glare that is definitely about the brightness."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #lanternfestival"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "lantern festival in the owl tower and she's not glaring, it's just bright 🏮"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #lanternfestival"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "元宵节的猫头鹰塔🏮"
+      body: "Daily Malfoid 103 🏮\n元宵节，新年的最后一天\n猫头鹰塔里挂满了红灯笼，还有一碗汤圆\n我才没有瞪人，只是灯笼太亮了\nLantern Festival. The lanterns are just very bright."
+      tags: "#AI绘画 #二次元 #傲娇 #元宵节 #DailyMalfoid"
+    generation:
+      tool: "GenerateImage (character reference only, pose described in words)"
+      idea:
+        seed: 70
+        outfit: "camel-coat"
+        setting: "owl-tower"
+        pose: "shisei-P075"
+        pose_name: "Sitting, upper body twisted"
+        pose_view: "front"
+        pose_src: "shisei:P075"
+        emotion: "flustered-glare"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-open-hair-front.png"
+      pose_ref: null
+      pose_source: "holiday"
+      holiday_pose: "Holding up a red lantern"
+      holiday_pose_ref: null
+      original_random_pose:
+        pose: "shisei-P075"
+        pose_name: "Sitting, upper body twisted"
+        pose_view: "front"
+        pose_ref: "references/poses/shisei-P075-front.webp"
+      scene_add: "Round red lanterns hang from the beams of the owl tower around her."
+      prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Pose, seen from a three-quarter angle: standing in the owl tower, holding up a glowing round red paper lantern by its handle with one raised hand, looking up at it, her other hand holding a small bowl of sweet rice dumplings (tangyuan). Setting: a round stone tower room with owls perched on wooden beams and tall open arched windows, snow falling softly outside the windows. Round red lanterns hang from the beams of the owl tower around her. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Use the pose of the mannequin in the second image, seen from the front: sitting on the straw-strewn stone floor with legs extended forward, her upper body twisted to the side, one hand placed on the ground behind her for support. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a round stone tower room with owls perched on wooden beams and tall open arched windows, snow falling softly outside the windows. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, full body in frame, hands fully in frame."
+  - date: 2027-02-21
+    n: 104
+    label: "Daily Malfoid 104"
+    id: "2027-02-21-mother-language-day-1"
+    type: image
+    media: "images/2027-02-21-mother-language-day-1.jpg"
+    image: "images/2027-02-21-mother-language-day-1.jpg"
+    theme: "International Mother Language Day in the castle library"
+    base: "platinum-open"
+    holiday: "International Mother Language Day (UNESCO)"
+    x:
+      caption: "Daily Malfoid 104 📚 International Mother Language Day. I'm reading the same spell in four languages. I'm reading it out loud, and I mispronounced one. You heard nothing."
+      hashtags: "#DailyMalfoid #malfoid #AIart #motherlanguageday"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 104 📚 Books in many languages on the library rug, one spell read four ways, reading aloud from the book, and laughing at my own mistake."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #languages"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "mother language day and she mispronounced the spell 📚"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #motherlanguageday"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "国际母语日读咒语📚"
+      body: "Daily Malfoid 104 📚\n今天是国际母语日\n我用四种语言读同一个咒语\n结果有一个念错了，一边读一边笑自己念错了\n你什么都没听到！\nI mispronounced one. You heard nothing."
+      tags: "#AI绘画 #二次元 #傲娇 #读书 #DailyMalfoid"
+    generation:
+      tool: "GenerateImage (character reference only, pose described in words)"
+      idea:
+        seed: 407
+        outfit: "team-sweater"
+        setting: "library"
+        pose: "shisei-U025"
+        pose_name: "Peeking through fingers"
+        pose_view: "front"
+        pose_src: "shisei:U025"
+        emotion: "laughing"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-open-hair-front.png"
+      pose_ref: null
+      pose_source: "holiday"
+      holiday_pose: "Reading aloud from an open book"
+      holiday_pose_ref: null
+      original_random_pose:
+        pose: "shisei-U025"
+        pose_name: "Peeking through fingers"
+        pose_view: "front"
+        pose_ref: "references/poses/shisei-U025-front.webp"
+      scene_add: "Open books in several different languages and scripts are spread on the rug around her, with small bookmarks in each."
+      prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Pose, seen from the front: sitting on the library rug among the open books, holding one open book up in front of her with both hands and reading aloud from it. Setting: a candlelit castle library with tall shelves of old spellbooks and a rolling ladder, snow falling softly outside the windows. Open books in several different languages and scripts are spread on the rug around her, with small bookmarks in each. Expression: laughing while looking at the book. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Use the pose of the mannequin in the second image, seen from the front: both hands held up in front of her face with fingers spread, peeking through the gaps. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a candlelit castle library with tall shelves of old spellbooks and a rolling ladder, snow falling softly outside the windows. Expression: laughing freely with her eyes closed. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+  - date: 2027-02-22
+    n: 105
+    label: "Daily Malfoid 105"
+    id: "2027-02-22-owl-tower-claws-1"
+    type: image
+    media: "images/2027-02-22-owl-tower-claws-1.jpg"
+    image: "images/2027-02-22-owl-tower-claws-1.jpg"
+    theme: "Late winter: owl claws in the owl tower"
+    base: "draconia"
+    x:
+      caption: "Daily Malfoid 105 🦉 The owl showed me its claws, so I showed mine. We're friends now. Don't laugh. It's a very serious friendship."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 105 🦉 Snowy owl in the tower, claws out on both sides, and a very serious new friendship. No laughing."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #owls"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "making claw hands with the snowy owl, it's a serious friendship 🦉"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "和雪鸮比赛爪子🦉"
+      body: "Daily Malfoid 105 🦉\n猫头鹰塔里的雪鸮对我亮出了爪子\n于是我也亮出爪子回应\n我们现在是朋友了，不许笑！\nThe owl showed its claws, so I showed mine."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 174
+        outfit: "uniform-robe"
+        setting: "owl-tower"
+        pose: "shisei-U009"
+        pose_name: "Claw hands pose"
+        pose_view: "front"
+        pose_src: "shisei:U009"
+        emotion: "determined"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+      reference: "references/draconia-uniform-fullbody.jpg"
+      pose_ref: "references/poses/shisei-U009-front.webp"
+      scene_add: "A large snowy owl perches on the beam above her, fluffing its feathers against the cold."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from the front: both hands raised beside her head with fingers spread wide like claws. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a round stone tower room with owls perched on wooden beams and tall open arched windows, snow falling softly outside the windows. A large snowy owl perches on the beam above her, fluffing its feathers against the cold. Expression: a determined, confident look. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from the front: both hands raised beside her head with fingers spread wide like claws. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a round stone tower room with owls perched on wooden beams and tall open arched windows, snow falling softly outside the windows. Expression: a determined, confident look. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+  - date: 2027-02-23
+    n: 106
+    label: "Daily Malfoid 106"
+    id: "2027-02-23-cafe-cocoa-1"
+    type: image
+    media: "images/2027-02-23-cafe-cocoa-1.jpg"
+    image: "images/2027-02-23-cafe-cocoa-1.jpg"
+    theme: "Late winter: hot cocoa at the cafe"
+    base: "platinum-open"
+    x:
+      caption: "Daily Malfoid 106 ☕ Hot cocoa at the cafe. The chocolate heart on the cream was the cafe's idea. The claw hands are because it's hot. Very hot."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 106 ☕ Cocoa with whipped cream, a tiny chocolate heart on top, snow outside, and claw hands because the mug is hot. Just hot."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #cafe"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "the chocolate heart on her cocoa was the cafe's idea ☕"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "咖啡店的热可可☕"
+      body: "Daily Malfoid 106 ☕\n在咖啡店点了一杯热可可，奶油上还有巧克力爱心\n爱心是店家放的，跟我没关系！\n张牙舞爪是因为太烫了\nThe claw hands are because it's hot."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 492
+        outfit: "camel-coat"
+        setting: "cafe"
+        pose: "shisei-U009"
+        pose_name: "Claw hands pose"
+        pose_view: "front"
+        pose_src: "shisei:U009"
+        emotion: "flustered-glare"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-open-hair-front.png"
+      pose_ref: "references/poses/shisei-U009-front.webp"
+      scene_add: "A big mug of hot cocoa with whipped cream and a tiny chocolate heart on top sits on the cafe table, and snow falls outside the window."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Use the pose of the mannequin in the second image, seen from the front: both hands raised beside her head with fingers spread wide like claws. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a cozy cafe with a window seat, warm lamps, pastries in a glass case and a latte on the table, snow falling softly outside the windows. A big mug of hot cocoa with whipped cream and a tiny chocolate heart on top sits on the cafe table, and snow falls outside the window. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a long camel coat, a green scarf, a dark skirt and brown boots. Use the pose of the mannequin in the second image, seen from the front: both hands raised beside her head with fingers spread wide like claws. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a cozy cafe with a window seat, warm lamps, pastries in a glass case and a latte on the table, snow falling softly outside the windows. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+  - date: 2027-02-24
+    n: 107
+    label: "Daily Malfoid 107"
+    id: "2027-02-24-owl-post-parcel-1"
+    type: image
+    media: "images/2027-02-24-owl-post-parcel-1.jpg"
+    image: "images/2027-02-24-owl-post-parcel-1.jpg"
+    theme: "Late winter: a parcel arrives at the owl tower"
+    base: "draconia"
+    x:
+      caption: "Daily Malfoid 107 📦 A parcel arrived at the owl tower. I'm poking my cheek because I'm thinking about what's inside. Not excited. Thinking."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 107 📦 Delivery owl, a little brown paper parcel, and a sulky poke at my cheek while I pretend not to be curious. What's inside?"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #owlpost"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "a mystery parcel at the owl tower and she's totally not excited 📦"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "猫头鹰塔收到包裹📦"
+      body: "Daily Malfoid 107 📦\n送信的猫头鹰送来了一个小包裹\n戳脸只是在想里面是什么，才没有很期待！\nNot excited. Thinking."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 599
+        outfit: "uniform-robe"
+        setting: "owl-tower"
+        pose: "shisei-U014"
+        pose_name: "Finger poking cheek"
+        pose_view: "diag"
+        pose_src: "shisei:U014"
+        emotion: "sulky-pout"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+      reference: "references/draconia-uniform-fullbody.jpg"
+      pose_ref: "references/poses/shisei-U014-diag.webp"
+      scene_add: "A small parcel wrapped in brown paper and tied with string has just been dropped on the ledge by a delivery owl."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: one index finger poking her own cheek, head tilted to one side. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a round stone tower room with owls perched on wooden beams and tall open arched windows, snow falling softly outside the windows. A small parcel wrapped in brown paper and tied with string has just been dropped on the ledge by a delivery owl. Expression: puffing out her cheeks in a sulky pout. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from a three-quarter angle: one index finger poking her own cheek, head tilted to one side. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a round stone tower room with owls perched on wooden beams and tall open arched windows, snow falling softly outside the windows. Expression: puffing out her cheeks in a sulky pout. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+  - date: 2027-02-25
+    n: 108
+    label: "Daily Malfoid 108"
+    id: "2027-02-25-greenhouse-seedlings-1"
+    type: image
+    media: "images/2027-02-25-greenhouse-seedlings-1.jpg"
+    image: "images/2027-02-25-greenhouse-seedlings-1.jpg"
+    theme: "Late winter: the first seedlings in the greenhouse"
+    base: "platinum-open"
+    x:
+      caption: "Daily Malfoid 108 🌱 The greenhouse seedlings finally sprouted. I'm doing claws because I'm protecting them. From you. They are very small."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 108 🌱 Snow on the greenhouse roof, tiny green seedlings inside, and a fierce claw-handed guard. Nobody touches the seedlings."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #greenhouse"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "guarding the tiny greenhouse seedlings with claw hands 🌱"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "温室小苗发芽了🌱"
+      body: "Daily Malfoid 108 🌱\n温室里的小苗终于发芽了\n外面还在下雪，里面已经有了绿色\n我张牙舞爪是在保护它们，不许碰！\nProtecting the seedlings. From you."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 589
+        outfit: "cream-sweater-plaid"
+        setting: "greenhouse"
+        pose: "shisei-U009"
+        pose_name: "Claw hands pose"
+        pose_view: "diag"
+        pose_src: "shisei:U009"
+        emotion: "flustered-glare"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-open-hair-front.png"
+      pose_ref: "references/poses/shisei-U009-diag.webp"
+      scene_add: "Rows of tiny green seedlings sprout in pots on the greenhouse benches, and snow still lies on the glass roof."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair worn long and open with two thin side braids, and art style, now wearing a cozy cream knit sweater with a green scarf and a dark plaid skirt with black tights. Use the pose of the mannequin in the second image, seen from a three-quarter angle: both hands raised beside her head with fingers spread wide like claws. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a glass castle greenhouse full of strange magical plants, hanging vines and clay pots, snow falling softly outside the windows. Rows of tiny green seedlings sprout in pots on the greenhouse benches, and snow still lies on the glass roof. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a cozy cream knit sweater with a green scarf and a dark plaid skirt with black tights. Use the pose of the mannequin in the second image, seen from a three-quarter angle: both hands raised beside her head with fingers spread wide like claws. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a glass castle greenhouse full of strange magical plants, hanging vines and clay pots, snow falling softly outside the windows. Expression: glaring at the viewer with a flustered blush. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+  - date: 2027-02-26
+    n: 109
+    label: "Daily Malfoid 109"
+    id: "2027-02-26-courtyard-thaw-1"
+    type: image
+    media: "images/2027-02-26-courtyard-thaw-1.jpg"
+    image: "images/2027-02-26-courtyard-thaw-1.jpg"
+    theme: "Late winter: the first thaw in the courtyard"
+    base: "draconia"
+    x:
+      caption: "Daily Malfoid 109 💧 The snow in the courtyard is melting. I'm spreading my arms to measure how much is left. A lot. Winter isn't over, and neither am I."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 109 💧 First thaw in the courtyard, dripping icicles, patches of wet stone, and arms spread wide to measure the remaining snow."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #snowmelt"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "measuring the melting snow in the courtyard with her arms 💧"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "庭院的雪开始融化💧"
+      body: "Daily Malfoid 109 💧\n庭院里的雪开始融化了，冰柱滴着水\n张开手臂量一量还剩多少雪\n还很多！冬天还没结束\nWinter isn't over, and neither am I."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 474
+        outfit: "uniform-robe-scarf"
+        setting: "courtyard"
+        pose: "shisei-P073"
+        pose_name: "Standing twist, arms spread wide"
+        pose_view: "front"
+        pose_src: "shisei:P073"
+        emotion: "thoughtful"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: "https://grok.com/imagine/post/a22d4f44-ee90-468f-be10-7f3f6094b544"
+      reference: "references/draconia-uniform-fullbody.jpg"
+      pose_ref: "references/poses/shisei-P073-front.webp"
+      scene_add: "The snow in the courtyard is starting to melt, with patches of wet flagstones showing and icicles dripping from the fountain."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers, plus a green and silver striped knit scarf. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from the front: standing with her upper body twisted to the side, both arms spread wide open. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a castle courtyard with gothic arches, a stone fountain and lanterns, snow falling softly. The snow in the courtyard is starting to melt, with patches of wet flagstones showing and icicles dripping from the fountain. Expression: looking thoughtful, her gaze drifting to the side. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless grey mannequin used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, wearing the same black robe with green lining, white shirt, green and silver striped tie, grey vest, grey pleated skirt, black knee-high socks and polished black loafers, plus a green and silver striped knit scarf. Don't redesign the uniform. Use the pose of the mannequin in the second image, seen from the front: standing with her upper body twisted to the side, both arms spread wide open. Copy only the pose and the camera angle from the mannequin, not its look. Setting: a castle courtyard with gothic arches, a stone fountain and lanterns, snow falling softly. Expression: looking thoughtful, her gaze drifting to the side. Anime illustration, full scene background, full body in frame, hands fully in frame."
+  - date: 2027-02-27
+    n: 110
+    label: "Daily Malfoid 110"
+    id: "2027-02-27-polar-bear-day-1"
+    type: image
+    media: "images/2027-02-27-polar-bear-day-1.jpg"
+    image: "images/2027-02-27-polar-bear-day-1.jpg"
+    theme: "International Polar Bear Day by the frozen lake"
+    base: "platinum-ponytail"
+    holiday: "International Polar Bear Day"
+    x:
+      caption: "Daily Malfoid 110 🐻‍❄️ International Polar Bear Day. I brought my polar bear plush to the frozen lake. I'm hugging it for the picture. It refuses to smile. Typical."
+      hashtags: "#DailyMalfoid #malfoid #AIart #polarbearday"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 110 🐻‍❄️ Polar Bear Day by the frozen lake, my plush in its little scarf, and me hugging it for the picture. It refuses to smile. Typical."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #polarbear"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "polar bear day and she's hugging the plush that refuses to smile 🐻‍❄️"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #polarbearday"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "国际北极熊日的玩偶🐻‍❄️"
+      body: "Daily Malfoid 110 🐻‍❄️\n今天是国际北极熊日\n带着戴小围巾的北极熊玩偶来到结冰的湖边\n抱着它拍照……它就是不肯笑\nHugging my polar bear plush for the picture."
+      tags: "#AI绘画 #二次元 #傲娇 #北极熊 #DailyMalfoid"
+    generation:
+      tool: "GenerateImage (character reference only, pose described in words)"
+      idea:
+        seed: 11
+        outfit: "team-sweater"
+        setting: "lakeside"
+        pose: "shisei-U016"
+        pose_name: "Palms together pleading"
+        pose_view: "diag"
+        pose_src: "shisei:U016"
+        emotion: "determined"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+      pose_ref: null
+      pose_source: "holiday"
+      holiday_pose: "Hugging the polar bear plush"
+      holiday_pose_ref: null
+      original_random_pose:
+        pose: "shisei-U016"
+        pose_name: "Palms together pleading"
+        pose_view: "diag"
+        pose_ref: "references/poses/shisei-U016-diag.webp"
+      scene_add: "The fluffy white polar bear plush wearing a small green scarf is held in her arms."
+      prompt: "One reference image: it shows the character. Draw the same woman as in the reference image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Pose, seen from the front: kneeling on the snowy lakeshore, hugging the fluffy white polar bear plush with the small green scarf close to her chest with both arms, cheek resting against its head. Setting: the rocky shore of a misty lake below a castle magic school, the castle towers in the distance, snow falling softly. The fluffy white polar bear plush wearing a small green scarf is held in her arms. Expression: a determined, confident look. Anime illustration, full scene background, full body in frame, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless line-art mannequin drawing used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Use the pose of the mannequin in the second image, seen from a three-quarter angle: both palms pressed together in front of her chest in a pleading gesture, head tilted. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the rocky shore of a misty lake below a castle magic school, the castle towers in the distance, snow falling softly. Expression: a determined, confident look. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+  - date: 2027-02-28
+    n: 111
+    label: "Daily Malfoid 111"
+    id: "2027-02-28-february-farewell-1"
+    type: image
+    media: "images/2027-02-28-february-farewell-1.jpg"
+    image: "images/2027-02-28-february-farewell-1.jpg"
+    theme: "Late winter: the last day of February in the great hall"
+    base: "platinum-ponytail"
+    x:
+      caption: "Daily Malfoid 111 🌷 Last day of February. I made a heart with my hands to say goodbye. To February. Not to you. Well... maybe a little to you."
+      hashtags: "#DailyMalfoid #malfoid #AIart #winter"
+    instagram:
+      format: "feed post"
+      caption: "Daily Malfoid 111 🌷 Last day of February in the great hall, early spring flowers on the table, and a heart made with both hands. Goodbye, February."
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #endofthemonth"
+    tiktok:
+      post: "photo post (optional, skip if busy)"
+      caption: "last day of february and a heart that is maybe a little for you 🌷"
+      hashtags: "#DailyMalfoid #malfoid #tsundere #AIart #winteraesthetic"
+    rednote:
+      post: "image note (图文笔记)"
+      title: "二月最后一天的爱心🌷"
+      body: "Daily Malfoid 111 🌷\n二月的最后一天，大厅桌上摆着早春的花\n用手比了个爱心，是跟二月说再见\n不是对你……好吧，也许有一点点\nLast day of February. Maybe a little to you."
+      tags: "#AI绘画 #二次元 #傲娇 #冬天 #DailyMalfoid"
+    generation:
+      tool: "Grok Imagine (character + pose reference)"
+      idea:
+        seed: 205
+        outfit: "team-sweater"
+        setting: "great-hall"
+        pose: "shisei-U001"
+        pose_name: "Both hands heart at chest"
+        pose_view: "diag"
+        pose_src: "shisei:U001"
+        emotion: "sulky-pout"
+        coverage: "modest"
+        season: "winter"
+        theme: "everyday"
+        style: "anime"
+      base_post: null
+      reference: "references/malfoid-platinum-ponytail-ribbon-front.png"
+      pose_ref: "references/poses/shisei-U001-diag.webp"
+      scene_add: "Tall windows show the last snow of February outside, and a few early spring flowers stand in a vase on the long table."
+      prompt: "Two reference images: the first image shows the character, the second image is a faceless line-art mannequin drawing used only as a pose reference. Draw the same woman as in the first image, same face, platinum-blonde hair in a high ponytail tied with a dark green ribbon and two thin side braids, and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Use the pose of the mannequin in the second image, seen from a three-quarter angle: both hands forming a heart shape in front of her chest. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the great hall of an old stone castle magic school, long wooden tables and floating candles under an enchanted starry ceiling, snow falling softly outside the windows. Tall windows show the last snow of February outside, and a few early spring flowers stand in a vase on the long table. Expression: puffing out her cheeks in a sulky pout. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+      idea_prompt: "Two reference images: the first image shows the character, the second image is a faceless line-art mannequin drawing used only as a pose reference. Draw the same woman as in the first image, same face, hair, braid and art style, now wearing a green and silver team sweater, a striped scarf, a dark skirt with tights and fingerless gloves. Use the pose of the mannequin in the second image, seen from a three-quarter angle: both hands forming a heart shape in front of her chest. Copy only the pose and the camera angle from the mannequin, not its look. Setting: the great hall of an old stone castle magic school, long wooden tables and floating candles under an enchanted starry ceiling, snow falling softly outside the windows. Expression: puffing out her cheeks in a sulky pout. Anime illustration, full scene background, waist-up portrait framing, hands fully in frame."
+
+# Draft only: images, input/<id>.yaml files and gallery.yaml entries are added after the images are generated and approved.
