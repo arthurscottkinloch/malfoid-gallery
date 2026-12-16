@@ -7958,3 +7958,47 @@ works:
     added: 2026-12-11
     summary: "Malfoid video on YouTube by Café y Novelas Ligeras. Not listed: language is Spanish, not English."
     tags: ["video", "youtube"]
+  - id: "video-yt-lGHLJoGweFc"
+    title: "Malfoid - Livre audio Français - Tome 2 - chapitre 18"
+    first_name: ""
+    kind: video
+    creator: "Tropalion"
+    url: "https://www.youtube.com/watch?v=lGHLJoGweFc"
+    embed: "https://www.youtube.com/watch?v=lGHLJoGweFc"
+    language: "French"
+    added: 2026-12-16
+    summary: "Malfoid video on YouTube by Tropalion. Not listed: language is French, not English."
+    tags: ["video", "youtube"]
+  - id: "video-yt-kXMhgUwLFAQ"
+    title: "Malfoid - Livre audio Français - Tome 2 - chapitre 19"
+    first_name: ""
+    kind: video
+    creator: "Tropalion"
+    url: "https://www.youtube.com/watch?v=kXMhgUwLFAQ"
+    embed: "https://www.youtube.com/watch?v=kXMhgUwLFAQ"
+    language: "French"
+    added: 2026-12-16
+    summary: "Malfoid video on YouTube by Tropalion. Not listed: language is French, not English."
+    tags: ["video", "youtube"]
+  - id: "video-yt-jn3hUO9PCEU"
+    title: "Malfoid - Los Ecos de un Pasado Olvidado - Episodio 2 - Subs Español Latino"
+    first_name: ""
+    kind: video
+    creator: "Draconia Malfoy Latino"
+    url: "https://www.youtube.com/watch?v=jn3hUO9PCEU"
+    embed: "https://www.youtube.com/watch?v=jn3hUO9PCEU"
+    language: "Spanish"
+    added: 2026-12-16
+    summary: "Malfoid video on YouTube by Draconia Malfoy Latino. Not listed: language is Spanish, not English."
+    tags: ["video", "youtube"]
+  - id: "video-yt-hPyLlLKPsQ8"
+    title: "PHẦN 1 thế giới phép thuật ta muốn khám phá thế giới phép thuật cừng cô malfoy"
+    first_name: ""
+    kind: video
+    creator: "🦊FOXEN AUDIO🦊"
+    url: "https://www.youtube.com/watch?v=hPyLlLKPsQ8"
+    embed: "https://www.youtube.com/watch?v=hPyLlLKPsQ8"
+    language: "Vietnamese"
+    added: 2026-12-16
+    summary: "Malfoid video on YouTube by 🦊FOXEN AUDIO🦊. Not listed: language is Vietnamese, not English."
+    tags: ["video", "youtube"]

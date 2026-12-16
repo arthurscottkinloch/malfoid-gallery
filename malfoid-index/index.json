@@ -1,9 +1,9 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-15",
-  "count": 4525,
-  "greylisted_count": 712,
+  "latest_added": "2026-12-16",
+  "count": 4558,
+  "greylisted_count": 716,
   "works": [
     {
       "id": "webcomic-malfoid-girl-who-yearned",
@@ -135259,6 +135259,673 @@
       "greylisted": false
     },
     {
+      "id": "video-yt-u-AEYNq4zy4",
+      "title": "Dracilla Malfoy: Beyond the Spell Episode 2-2 #malfoid #malfoy #harrypotter #enemiestolovers #ai",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Astor Street Media",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=u-AEYNq4zy4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by Astor Street Media.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-FYxY8G20jTc",
+      "title": "Chapter 42 P1 | The Villainess Malfoy [Podfic]",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Restricted Shelf",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=FYxY8G20jTc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by The Restricted Shelf.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-qnQf1NSPI2c",
+      "title": "Chapter 42 P2 | The Villainess Malfoy [Podfic]",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Restricted Shelf",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=qnQf1NSPI2c",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by The Restricted Shelf.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-xQlktGn---A",
+      "title": "The Warrior’s Son is a Mage - Ep 7",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Raw AI Legends",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=xQlktGn---A",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by Raw AI Legends.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-XYUSrx1JgHg",
+      "title": "Draconia Ep -  53",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Raw AI Legends",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=XYUSrx1JgHg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by Raw AI Legends.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-zUuL2u13FVI",
+      "title": "Harry Potter: Obsessive Female Draco Malfoy(Malfoid)_Animated Series",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Hollow XD",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=zUuL2u13FVI",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by Hollow XD.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-VdseGyUvZwI",
+      "title": "Beyond The Canvas - A Malfoid Cinematic Journey",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Maik",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=VdseGyUvZwI",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by Maik.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-l7-SZ_JLAFg",
+      "title": "Lyra Malfoy - Wrong Side of the Hall (Official Video)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "call me ai wizard",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=l7-SZ_JLAFg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by call me ai wizard.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Yk4WMgUPl6s",
+      "title": "Laughable Devotion- Dark Lady Voldermort duels Harry Potter and Draconia Malfoy - song",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Mestre Weeaboo",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Yk4WMgUPl6s",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by Mestre Weeaboo.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-k9nWdBYdhfI",
+      "title": "At Fourteen | The Year Draconia and Harry Grew Closer | Malfoy Draconia Foyege HP AU | TEEN CHAPTER",
+      "kinds": [
+        "video"
+      ],
+      "creator": "MSF:2049",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=k9nWdBYdhfI",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by MSF:2049.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-9XDmOQdFDMA",
+      "title": "At Ten | The First Year we Met | Draconia Malfoy Foyege HP AU | TEEN CHAPTER",
+      "kinds": [
+        "video"
+      ],
+      "creator": "MSF:2049",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=9XDmOQdFDMA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by MSF:2049.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-tTfEUCeK-T4",
+      "title": "SECTUMSEMPRA: The Bathroom Scene | Draconia Malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Next Realm Studios",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=tTfEUCeK-T4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by Next Realm Studios.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-0XW4E05bbBM",
+      "title": "The Confession Harry Potter Was Never Supposed to Hear… | Draconia (Malfoid)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Hidden Chapter",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=0XW4E05bbBM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by Hidden Chapter.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-5AgMnuc8Pvc",
+      "title": "Malfoid & Harry ❤️ THE DEATHLY HALLOWS RING",
+      "kinds": [
+        "video"
+      ],
+      "creator": "anime studio",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=5AgMnuc8Pvc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by anime studio.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-M8pYh27F8fo",
+      "title": "A Family Secret | Harry & Draconia — An AI Short Film",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Astronaut",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=M8pYh27F8fo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by Astronaut.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-1AjzJ2uCW0c",
+      "title": "Draconia Malfoid | The Last Train She Almost Missed | Animated Love Story",
+      "kinds": [
+        "video"
+      ],
+      "creator": "IRON HORIZON FILMS",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=1AjzJ2uCW0c",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by IRON HORIZON FILMS.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-iGO6jUJEXwU",
+      "title": "1. FEM DRACO OFFERED TO BUY MCGONAGALL IRELAND TO GET HER DAUGHTER OUT OF HUFFLEPUFF?! 😱🐍⚡",
+      "kinds": [
+        "video"
+      ],
+      "creator": "MINDA DUBS",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=iGO6jUJEXwU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by MINDA DUBS.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-U1za7MjxzhQ",
+      "title": "Harry Smells Lady Malfoy in Amortentia! | Lady Malfoy: A Magical Love Story EP06",
+      "kinds": [
+        "video"
+      ],
+      "creator": "EpicVerse傳奇影域",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=U1za7MjxzhQ",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by EpicVerse傳奇影域.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-xBK-AtnmwPo",
+      "title": "Why Is It Always You Who Saves Me, Potter? |  Lady Malfoy: A Magical Love Story EP05",
+      "kinds": [
+        "video"
+      ],
+      "creator": "EpicVerse傳奇影域",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=xBK-AtnmwPo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by EpicVerse傳奇影域.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-zCESC2u2Jqw",
+      "title": "Malfoy's Cat Ears: Too Proud to Admit She Wants Head Pats! | Lady Malfoy: A Magical Love Story EP08",
+      "kinds": [
+        "video"
+      ],
+      "creator": "EpicVerse傳奇影域",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=zCESC2u2Jqw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by EpicVerse傳奇影域.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-RUt_fQgu9XA",
+      "title": "This Time, We Won't Have to Wait Another Ten Years… | Lady Malfoy: A Magical Love Story EP03",
+      "kinds": [
+        "video"
+      ],
+      "creator": "EpicVerse傳奇影域",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=RUt_fQgu9XA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by EpicVerse傳奇影域.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-BKSky_bxx_s",
+      "title": "Harry & Lady Malfoy: Remember Me… | A Heartbreaking Harry Potter Love Story",
+      "kinds": [
+        "video"
+      ],
+      "creator": "EpicVerse傳奇影域",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=BKSky_bxx_s",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by EpicVerse傳奇影域.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-HxNxz-cSVds",
+      "title": "Tonight, You're Mine, Potter! | Lady Malfoy: A Magical Love Story EP04",
+      "kinds": [
+        "video"
+      ],
+      "creator": "EpicVerse傳奇影域",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=HxNxz-cSVds",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by EpicVerse傳奇影域.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-pYOj2CH0bG4",
+      "title": "Draconia Malfoy: A Star Wars Tale | Chapter II – Shadows of Destiny | Harry & Draconia | AI Fan Film",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Himura509AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=pYOj2CH0bG4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by Himura509AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-DBpwObPopc4",
+      "title": "“Should I Call You Draconia Potter Now?” 💍❤️ | Harry & Draconia Finally Get Married | AI Fan Film",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Himura509AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=DBpwObPopc4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by Himura509AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-gD8qZD-1Vrw",
+      "title": "Mafloid and Harry Potter Trip to France",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Malfoid Software",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=gD8qZD-1Vrw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by Malfoid Software.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-wEPUd2v0dnk",
+      "title": "Umbridge Walked Straight Into the Pub — How Did Blaise Hide Harry & Draconia? | Episode 32",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Malfoyverse",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=wEPUd2v0dnk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by The Malfoyverse.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-uLE4Pqg9qhE",
+      "title": "B-Sides 001 | She Split the Sky With One Slash | Draconia Malfoy | Short Scene",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Malfoyverse",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=uLE4Pqg9qhE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by The Malfoyverse.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-ligm7gXUF9g",
+      "title": "Still in Here",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Zandran",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=ligm7gXUF9g",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-16",
+      "summary": "A Malfoid video on YouTube by Zandran.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
       "id": "creator-ma-sinofpridez",
       "title": "-ה (PRIDE)",
       "kinds": [
@@ -154143,6 +154810,98 @@
       "language": "Spanish",
       "added": "2026-12-11",
       "summary": "Malfoid video on YouTube by Café y Novelas Ligeras. Not listed: language is Spanish, not English.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": true
+    },
+    {
+      "id": "video-yt-lGHLJoGweFc",
+      "title": "Malfoid - Livre audio Français - Tome 2 - chapitre 18",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Tropalion",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=lGHLJoGweFc",
+      "also": [],
+      "language": "French",
+      "added": "2026-12-16",
+      "summary": "Malfoid video on YouTube by Tropalion. Not listed: language is French, not English.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": true
+    },
+    {
+      "id": "video-yt-kXMhgUwLFAQ",
+      "title": "Malfoid - Livre audio Français - Tome 2 - chapitre 19",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Tropalion",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=kXMhgUwLFAQ",
+      "also": [],
+      "language": "French",
+      "added": "2026-12-16",
+      "summary": "Malfoid video on YouTube by Tropalion. Not listed: language is French, not English.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": true
+    },
+    {
+      "id": "video-yt-jn3hUO9PCEU",
+      "title": "Malfoid - Los Ecos de un Pasado Olvidado - Episodio 2 - Subs Español Latino",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Draconia Malfoy Latino",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=jn3hUO9PCEU",
+      "also": [],
+      "language": "Spanish",
+      "added": "2026-12-16",
+      "summary": "Malfoid video on YouTube by Draconia Malfoy Latino. Not listed: language is Spanish, not English.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": true
+    },
+    {
+      "id": "video-yt-hPyLlLKPsQ8",
+      "title": "PHẦN 1 thế giới phép thuật ta muốn khám phá thế giới phép thuật cừng cô malfoy",
+      "kinds": [
+        "video"
+      ],
+      "creator": "🦊FOXEN AUDIO🦊",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=hPyLlLKPsQ8",
+      "also": [],
+      "language": "Vietnamese",
+      "added": "2026-12-16",
+      "summary": "Malfoid video on YouTube by 🦊FOXEN AUDIO🦊. Not listed: language is Vietnamese, not English.",
       "tags": [
         "video",
         "youtube"
