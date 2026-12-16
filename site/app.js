@@ -114,8 +114,29 @@
     if (state.tag && skip !== "tag" && e.tags.indexOf(state.tag) < 0) return false;
     return true;
   }
+  // Today's date in Japan time (the Daily Malfoid series is dated JST), as YYYY-MM-DD.
+  function todayJst() {
+    return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit" })
+      .format(new Date());
+  }
   function sortList(list) {
     var s = state.sort;
+    if (s === "newest") {
+      // Daily Malfoid: today and past days first (newest day on top), then everything else as before,
+      // then future days at the very back (nearest day first).
+      var today = todayJst();
+      var group = function (e) {
+        var d = e.daily && e.daily.date;
+        return !d ? 1 : d <= today ? 0 : 2;
+      };
+      return list.slice().sort(function (a, b) {
+        var ga = group(a), gb = group(b);
+        if (ga !== gb) return ga - gb;
+        if (ga === 0) return (b.daily.date > a.daily.date ? 1 : b.daily.date < a.daily.date ? -1 : 0) || b.order - a.order;
+        if (ga === 2) return (a.daily.date > b.daily.date ? 1 : a.daily.date < b.daily.date ? -1 : 0) || a.order - b.order;
+        return (b.created > a.created ? 1 : b.created < a.created ? -1 : 0) || b.order - a.order;
+      });
+    }
     return list.slice().sort(function (a, b) {
       if (s === "oldest") return a.order - b.order;
       if (s === "plan") {
