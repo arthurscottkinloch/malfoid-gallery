@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-16",
-  "count": 4558,
+  "latest_added": "2026-12-17",
+  "count": 4561,
   "greylisted_count": 716,
   "works": [
     {
@@ -136201,6 +136201,75 @@
       "language": "English",
       "added": "2026-12-16",
       "summary": "A Malfoid video on YouTube by Zandran.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-BF-4QxHw5Yk",
+      "title": "Dracilla Malfoy: Beyond the Spell Episode 2-3 #malfoid #malfoy #harrypotter #enemiestolovers #aifilm",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Astor Street Media",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=BF-4QxHw5Yk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by Astor Street Media.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-VjbJB8mjiPo",
+      "title": "The Warrior’s Son is a Mage - Ep 8",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Raw AI Legends",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=VjbJB8mjiPo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by Raw AI Legends.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-M_omrYPm69Q",
+      "title": "MALFOID FINALLY SNAPPED AT POTTAH!!  | Malfoid & Pottah 💚 | EP 34",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Shishir",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=M_omrYPm69Q",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by Shishir.",
       "tags": [
         "video",
         "youtube"
