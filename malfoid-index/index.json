@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-17",
-  "count": 4561,
+  "count": 4576,
   "greylisted_count": 716,
   "works": [
     {
@@ -136270,6 +136270,351 @@
       "language": "English",
       "added": "2026-12-17",
       "summary": "A Malfoid video on YouTube by Shishir.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-SiCjzwzibqw",
+      "title": "Draconia Malfoy - EP31 - Price of Love",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Dangley Films",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=SiCjzwzibqw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by Dangley Films.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-rAr_F0Uv1Po",
+      "title": "When Malfoy is a Girl: I'll Tell Father, Too (English Dub) | Malfoy Won't Be Honest Ep.39",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Karma Moe | 自業自萌",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=rAr_F0Uv1Po",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by Karma Moe | 自業自萌.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-iSf46iTt010",
+      "title": "Harry Told Malfoy’s Father “I Like Her” | Love, Malfoy EP04",
+      "kinds": [
+        "video"
+      ],
+      "creator": "thecux studio",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=iSf46iTt010",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by thecux studio.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-tIj54wpxLvY",
+      "title": "When Wizards Watch a Man Utd Away Game And Then Lose 2-1 | Malfoy Gets Angry | B-Sides 002",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Malfoyverse",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=tIj54wpxLvY",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by The Malfoyverse.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-HIroFS4UvIU",
+      "title": "Draconia Malfoid  - THE MUSICAL - Playing With Fire",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Sky Brandl73",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=HIroFS4UvIU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by Sky Brandl73.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-MBEPaLimFFs",
+      "title": "She turned him into a ferret 🐾💚 | Fem Malfoy (Malfoid) vs Pottah | Harry Potter Anime",
+      "kinds": [
+        "video"
+      ],
+      "creator": "POI36",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=MBEPaLimFFs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by POI36.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-7URDZYpRBaU",
+      "title": "The Sorting Hat Exposed Her Potter Problem 😳💚 Tsundere Malfoy FULL Ep.33",
+      "kinds": [
+        "video"
+      ],
+      "creator": "꿀잼연구소",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=7URDZYpRBaU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by 꿀잼연구소.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-l6fHAL90O6o",
+      "title": "She Built Him a Hogwarts Out of Sand 😳💚 Tsundere Malfoy FULL Ep.34",
+      "kinds": [
+        "video"
+      ],
+      "creator": "꿀잼연구소",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=l6fHAL90O6o",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by 꿀잼연구소.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-bUJo25UVfgI",
+      "title": "On Three | The Graveyard",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Zandran",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=bUJo25UVfgI",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by Zandran.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-41e6EOHkBdg",
+      "title": "Dead End | The Third Task",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Zandran",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=41e6EOHkBdg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by Zandran.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-q74OJP_YR-0",
+      "title": "Dracena Malfoid She's worried about you... Harry",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Blackrecap",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=q74OJP_YR-0",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by Blackrecap.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-xKwafdr7mkE",
+      "title": "Draconia Malfoy: The Series – Ep. 5 | \"Harry\"",
+      "kinds": [
+        "video"
+      ],
+      "creator": "ai_clips_uni",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=xKwafdr7mkE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by ai_clips_uni.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-YQPxSlXNH1Y",
+      "title": "An Easy Catch | Harry & Malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Midknight Sheep",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=YQPxSlXNH1Y",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by Midknight Sheep.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-i_KD03GeB9U",
+      "title": "Pansy Spotted Harry's Scarf on Draconia — Why Did She Refuse to Give It Back? | Episode 33",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Malfoyverse",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=i_KD03GeB9U",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by The Malfoyverse.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-VVONaaihlfQ",
+      "title": "FEM DRACO HAD A TERRIFYING NIGHTMARE ABOUT HARRY... 😱💔⚡",
+      "kinds": [
+        "video"
+      ],
+      "creator": "RioDubs",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=VVONaaihlfQ",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-17",
+      "summary": "A Malfoid video on YouTube by RioDubs.",
       "tags": [
         "video",
         "youtube"
