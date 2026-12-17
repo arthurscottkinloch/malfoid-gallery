@@ -608,7 +608,7 @@ entries:
     input: "input/2026-11-06-advent-17.yaml"
     image: "images/2026-11-06-advent-17.jpg"
     planned: 2026-12-17
-    posted:
+    posted: {date: 2026-12-17, x: "https://x.com/rhedak1/status/2133321472672506106"}
   - id: "2026-11-06-advent-18"
     title: "Advent day 18: enchanted snow globe"
     created: 2026-11-06
@@ -790,7 +790,7 @@ entries:
     input: "input/2026-12-01-31days-17.yaml"
     image: "images/2026-12-01-31days-17.jpg"
     planned: 2026-12-17
-    posted:
+    posted: {date: 2026-12-17, x: "https://x.com/rhedak1/status/2133360327324774754"}
   - id: "2026-12-01-31days-18"
     title: "Day 18: Dear Santa"
     created: 2026-12-01
