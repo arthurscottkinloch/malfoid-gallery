@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-17",
-  "count": 4576,
+  "latest_added": "2026-12-18",
+  "count": 4593,
   "greylisted_count": 716,
   "works": [
     {
@@ -136615,6 +136615,397 @@
       "language": "English",
       "added": "2026-12-17",
       "summary": "A Malfoid video on YouTube by RioDubs.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Hr8uCmBY9WE",
+      "title": "Malfoid wants to protect you | Malfoid x Harry EP6",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Dean",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Hr8uCmBY9WE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by Dean.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-RZ5F-6lA0eA",
+      "title": "How It All Began | Tsundere Malfoy Ep.0 (Anime)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "꿀잼연구소",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=RZ5F-6lA0eA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by 꿀잼연구소.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-NbpodSCsVi8",
+      "title": "Hermione's Pepperup Potion Made Malfoy Say What She Really Feels 😳💚 Tsundere Malfoy FULL Ep.35",
+      "kinds": [
+        "video"
+      ],
+      "creator": "꿀잼연구소",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=NbpodSCsVi8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by 꿀잼연구소.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-yI3wTu31YQ4",
+      "title": "Draconia Malfoy and Harry - Part 18: \"Hold My Broom\"",
+      "kinds": [
+        "video"
+      ],
+      "creator": "MadMax",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=yI3wTu31YQ4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by MadMax.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-6wSC-z0-UH0",
+      "title": "The Door That Wasn't There | The Villainess Malfoy Ch. 82 | Malfoid Audiobook/Visual Novel",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Moonquill Theater",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=6wSC-z0-UH0",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by Moonquill Theater.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-2h3-wdNRdXo",
+      "title": "Draconia Malfoy and the Boy Who Said No - Chapter 13. A Malfoid fanfic by nomoontwo",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Drifblim",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=2h3-wdNRdXo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by Drifblim.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-2m5LGY-SEc4",
+      "title": "POV: Ginny and Draconia Have Made a Christmas Deal… Without You. 🎄",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Brooklyn",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=2m5LGY-SEc4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by Brooklyn.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-YsFB9N3CQk8",
+      "title": "She Hates Harry Potter… Right? | Malfoid, Draconia — Episode 3",
+      "kinds": [
+        "video"
+      ],
+      "creator": "XCaliber",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=YsFB9N3CQk8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by XCaliber.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-J-e7w7WSQx8",
+      "title": "MALFOID — THE ENCHANTED MISTLETOE PART2 ❤️🎄",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Fz",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=J-e7w7WSQx8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by Fz.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-laKWiaKnOQU",
+      "title": "He's Trapped in a Time Loop. Only She Remembers | Draconia Malfoy EP12",
+      "kinds": [
+        "video"
+      ],
+      "creator": "emma_studio99",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=laKWiaKnOQU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by emma_studio99.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-kGuO20vhCQE",
+      "title": "Draconia & Harry | Season Finale (Episode 10) | He's Back",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Next Realm Studios",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=kGuO20vhCQE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by Next Realm Studios.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-_RopWwtc1qk",
+      "title": "Draconia Malfoy and the Boy Who Vexes Her - Year One - Part One",
+      "kinds": [
+        "video"
+      ],
+      "creator": "JeRDLe",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=_RopWwtc1qk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by JeRDLe.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-HbgnLLdyIJk",
+      "title": "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.25",
+      "kinds": [
+        "video"
+      ],
+      "creator": "malfoid-K",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=HbgnLLdyIJk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by malfoid-K.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-hBh7zkq_4GY",
+      "title": "Lady Malfoy's Love Lessons: How to Win Harry Potter's Heart! 💚💕 | Female Draco Malfoy",
+      "kinds": [
+        "video"
+      ],
+      "creator": "AICutieverse",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=hBh7zkq_4GY",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by AICutieverse.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-O1Y0zF8SAFc",
+      "title": "Malice and Pottroast - Part 07 - At the World Cup | Malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Forgotten Chapter",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=O1Y0zF8SAFc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by The Forgotten Chapter.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-u9O7vaHDr5M",
+      "title": "Ep 17 - Who Wrote This ?? - A Most Inaccurate Account - Magic! Mostly out of Spite - #Malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Malfoid Experience",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=u9O7vaHDr5M",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by The Malfoid Experience.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-QJXP_JJ96Cw",
+      "title": "Draconia Malfoid & Harry Potter: The Goblet of Fire – Nen Users vs. Dragons （Hunter X Hunter)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "ZODIACELLEZ",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=QJXP_JJ96Cw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by ZODIACELLEZ.",
       "tags": [
         "video",
         "youtube"
