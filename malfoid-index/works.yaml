@@ -46068,3 +46068,36 @@ works:
     added: 2026-12-18
     summary: "A Malfoid video on YouTube by ZODIACELLEZ."
     tags: ["video", "youtube"]
+  - id: "video-yt-oIVh5xfwIVM"
+    title: "I'm Back"
+    first_name: ""
+    kind: video
+    creator: "Zandran"
+    url: "https://www.youtube.com/watch?v=oIVh5xfwIVM"
+    embed: "https://www.youtube.com/watch?v=oIVh5xfwIVM"
+    language: "English"
+    added: 2026-12-18
+    summary: "A Malfoid video on YouTube by Zandran."
+    tags: ["video", "youtube"]
+  - id: "video-yt-pzPlDc_nibU"
+    title: "Make Me"
+    first_name: ""
+    kind: video
+    creator: "Zandran"
+    url: "https://www.youtube.com/watch?v=pzPlDc_nibU"
+    embed: "https://www.youtube.com/watch?v=pzPlDc_nibU"
+    language: "English"
+    added: 2026-12-18
+    summary: "A Malfoid video on YouTube by Zandran."
+    tags: ["video", "youtube"]
+  - id: "video-yt-lfTuBEq8qlw"
+    title: "Pure Blood, Silver Mask"
+    first_name: ""
+    kind: video
+    creator: "Zandran"
+    url: "https://www.youtube.com/watch?v=lfTuBEq8qlw"
+    embed: "https://www.youtube.com/watch?v=lfTuBEq8qlw"
+    language: "English"
+    added: 2026-12-18
+    summary: "A Malfoid video on YouTube by Zandran."
+    tags: ["video", "youtube"]

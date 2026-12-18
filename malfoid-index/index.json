@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-18",
-  "count": 4593,
+  "count": 4596,
   "greylisted_count": 716,
   "works": [
     {
@@ -137006,6 +137006,75 @@
       "language": "English",
       "added": "2026-12-18",
       "summary": "A Malfoid video on YouTube by ZODIACELLEZ.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-oIVh5xfwIVM",
+      "title": "I'm Back",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Zandran",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=oIVh5xfwIVM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by Zandran.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-pzPlDc_nibU",
+      "title": "Make Me",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Zandran",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=pzPlDc_nibU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by Zandran.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-lfTuBEq8qlw",
+      "title": "Pure Blood, Silver Mask",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Zandran",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=lfTuBEq8qlw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-18",
+      "summary": "A Malfoid video on YouTube by Zandran.",
       "tags": [
         "video",
         "youtube"
