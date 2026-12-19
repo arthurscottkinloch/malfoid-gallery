@@ -622,7 +622,7 @@ entries:
     input: "input/2026-11-06-advent-19.yaml"
     image: "images/2026-11-06-advent-19.jpg"
     planned: 2026-12-19
-    posted:
+    posted: {date: 2026-12-19, x: "https://x.com/rhedak1/status/2134083792931377467"}
   - id: "2026-11-06-advent-20"
     title: "Advent day 20: mistletoe embarrassment"
     created: 2026-11-06
@@ -804,7 +804,7 @@ entries:
     input: "input/2026-12-01-31days-19.yaml"
     image: "images/2026-12-01-31days-19.jpg"
     planned: 2026-12-19
-    posted:
+    posted: {date: 2026-12-19, x: "https://x.com/rhedak1/status/2134062454183440474"}
   - id: "2026-12-01-31days-20"
     title: "Day 20: Cozy by the fire, with owl"
     created: 2026-12-01
