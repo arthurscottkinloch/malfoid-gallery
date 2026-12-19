@@ -1,0 +1,12 @@
+id: "2026-12-19-pirate-1"
+title: "Pirate Malfoid"
+theme: "gallery-only"
+tags: ["gallery-only", "pirate"]
+created: 2026-12-19
+tool: "Grok Imagine"
+base_post: "https://malfoid.jp/?q=library#/2026-11-03-library-2"
+result_post: "https://grok.com/share/bGVnYWN5LWNvcHk_0a46f7a6-fb56-4086-a9b6-58e7faa79f71"
+image: "images/2026-12-19-pirate-1.webp"
+size: "1280x720"
+notes: "Not part of the Daily Malfoid series. Gallery image only, never posted. Prompt and reference were not recorded."
+gallery_only: true

@@ -1302,3 +1302,17 @@ entries:
     image: "images/2027-02-28-february-farewell-1.jpg"
     planned: 2027-02-28
     posted:
+  - id: "2026-12-19-meme-of-the-year-1"
+    title: "Meme of the Year Malfoid"
+    created: 2026-12-19
+    input: "input/2026-12-19-meme-of-the-year-1.yaml"
+    image: "images/2026-12-19-meme-of-the-year-1.webp"
+    gallery_only: true
+    posted:
+  - id: "2026-12-19-pirate-1"
+    title: "Pirate Malfoid"
+    created: 2026-12-19
+    input: "input/2026-12-19-pirate-1.yaml"
+    image: "images/2026-12-19-pirate-1.webp"
+    gallery_only: true
+    posted:
