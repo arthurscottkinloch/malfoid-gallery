@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-20",
-  "count": 4656,
+  "count": 4660,
   "greylisted_count": 716,
   "works": [
     {
@@ -138470,6 +138470,98 @@
       "language": "English",
       "added": "2026-12-20",
       "summary": "Malfoid video on YouTube by NinStudios.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-aVpgEgYvf7g",
+      "title": "Dracilla Malfoy: Beyond the Spell Episode 2 with Bonus Conclusion",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Astor Street Media",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=aVpgEgYvf7g",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Astor Street Media.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-gUp_kijqEns",
+      "title": "Malfoid x Harry Potter: It Was Supposed to Be a Duel",
+      "kinds": [
+        "video"
+      ],
+      "creator": "TechyTricksAI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=gUp_kijqEns",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by TechyTricksAI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-oNekNIZXadE",
+      "title": "episode 7 | DRACONIA MALFOY | DnDMotion",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DnDMotion",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=oNekNIZXadE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by DnDMotion.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-6WYKnDvTnK0",
+      "title": "Malfoid’s Trials at the Weasleys’ | Episode 5 — First Time Behind the Wheel",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Lusy Mo",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=6WYKnDvTnK0",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Lusy Mo.",
       "tags": [
         "video",
         "youtube"
