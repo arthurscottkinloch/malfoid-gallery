@@ -629,7 +629,7 @@ entries:
     input: "input/2026-11-06-advent-20.yaml"
     image: "images/2026-11-06-advent-20.jpg"
     planned: 2026-12-20
-    posted:
+    posted: {date: 2026-12-20, x: "https://x.com/rhedak1/status/2134410027272392719"}
   - id: "2026-11-06-advent-21"
     title: "Advent day 21: sleigh in snowy forest"
     created: 2026-11-06
@@ -811,7 +811,7 @@ entries:
     input: "input/2026-12-01-31days-20.yaml"
     image: "images/2026-12-01-31days-20.jpg"
     planned: 2026-12-20
-    posted:
+    posted: {date: 2026-12-20, x: "https://x.com/rhedak1/status/2134431334114410544"}
   - id: "2026-12-01-31days-21"
     title: "Day 21: Secret Santa"
     created: 2026-12-01
