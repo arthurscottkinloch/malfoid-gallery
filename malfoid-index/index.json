@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-20",
-  "count": 4617,
+  "count": 4651,
   "greylisted_count": 716,
   "works": [
     {
@@ -137573,6 +137573,788 @@
       "language": "English",
       "added": "2026-12-19",
       "summary": "A Malfoid video on YouTube by Vellume Studios.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-9iIjweoh0qc",
+      "title": "Draconia Malfoid & Harry: Christmas Special",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Next Realm Studios",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=9iIjweoh0qc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Next Realm Studios.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-XdaApRwmBFQ",
+      "title": "Malfoid - I Was Joking · The Long Cut | Trailer",
+      "kinds": [
+        "video"
+      ],
+      "creator": "schmede_AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=XdaApRwmBFQ",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by schmede_AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-nwkufP4_cCM",
+      "title": "Malfoy and Potter's First Date | Malfoid AI Fan Film S2 EP2",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Matiel_AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=nwkufP4_cCM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Matiel_AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-cv6NeLZUk-4",
+      "title": "Draconia Malfoy - EP34 - Trust",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Dangley Films",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=cv6NeLZUk-4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Dangley Films.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-_2k_nmxtx5g",
+      "title": "The Last Enchantment EP 12 - Draconia Malfoid Original Story | Chapter 1 Finale",
+      "kinds": [
+        "video"
+      ],
+      "creator": "OtakuAI Studio",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=_2k_nmxtx5g",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by OtakuAI Studio.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-GoDxVaLC680",
+      "title": "No One Raised Their Voice",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Zandran",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=GoDxVaLC680",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Zandran.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-wsIqS0pFL2U",
+      "title": "Permission",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Zandran",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=wsIqS0pFL2U",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Zandran.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-01z3n97QfYw",
+      "title": "PROJECT MALFOID ORIGINAL - THE COURTYARD",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Project Malfoid",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=01z3n97QfYw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Project Malfoid.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-m11aogh_i74",
+      "title": "Bellatrix Mocked Harry About Sirius | The Villainess Malfoy Ch. 86 | Malfoid Audiobook/Visual Novel",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Moonquill Theater",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=m11aogh_i74",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Moonquill Theater.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-iF7d9o8YgKs",
+      "title": "Harry Isn't Afraid of Voldemort | The Villainess Malfoy Ch. 87 | Malfoid Audiobook/Visual Novel",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Moonquill Theater",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=iF7d9o8YgKs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Moonquill Theater.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-8iRMx9HKVHc",
+      "title": "MALFOID AU: The Yule Ball Remake | Official Teaser (Please Read Description)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "J.A. Vázquez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=8iRMx9HKVHc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by J.A. Vázquez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-LCBKWs-B4JM",
+      "title": "Malfoid x Potter | Draconia's New Family and Lucius' Plan - Christmas Special 6",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Dinodragonbooboo STUDIO",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=LCBKWs-B4JM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Dinodragonbooboo STUDIO.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-8OiGbkS7uTs",
+      "title": "FEM DRACO CRIED FOR HER SON... THEN ROASTED HIS FIANCÉE?! 😂💔⚡",
+      "kinds": [
+        "video"
+      ],
+      "creator": "RioDubs",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=8OiGbkS7uTs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by RioDubs.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-GhV_IOiiPHQ",
+      "title": "MALFOID Chose Harry Potter Over Her Family 💔 | I WOULD CHOOSE YOU AGAIN | Female Draco Malfoy",
+      "kinds": [
+        "video"
+      ],
+      "creator": "MALFOVEIL",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=GhV_IOiiPHQ",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by MALFOVEIL.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Gv8HKNSsypE",
+      "title": "Episode 19 - Who Invited HIM?! – Magic! Mostly Out of Spite #Malfoy",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Malfoid Experience",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Gv8HKNSsypE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by The Malfoid Experience.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-hAYWJVKcI38",
+      "title": "Draconia Malfoid - Colors Clashing | EP.06",
+      "kinds": [
+        "video"
+      ],
+      "creator": "SagaSong Cinema",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=hAYWJVKcI38",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by SagaSong Cinema.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-8cDLnjaRZAU",
+      "title": "What if the Malfoys adopted Harry Potter? (Year 1)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Wrong Owl",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=8cDLnjaRZAU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by The Wrong Owl.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-FPWwvhsO1z0",
+      "title": "Harried Told Malfoid's Dad Everything | Malfoid x Harry EP12 💚",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Hasan Creatives",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=FPWwvhsO1z0",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Hasan Creatives.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-nTnHfvHvxVY",
+      "title": "💚Draconia Malfoy | Harry Satoru The Strongest | by @anonmedia #malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Nyalexis",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=nTnHfvHvxVY",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Nyalexis.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-GwYS0BrgfB4",
+      "title": "MALFOID — The Disastrous Baking Date 🧁",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Fz",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=GwYS0BrgfB4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Fz.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-hPI7CEMME9o",
+      "title": "All the Reasons Why I Hate Harry Potter | Lady Malfoy",
+      "kinds": [
+        "video"
+      ],
+      "creator": "EpicVerse傳奇影域",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=hPI7CEMME9o",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by EpicVerse傳奇影域.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-w6faRM46wDo",
+      "title": "Harry Saves Lady Malfoy from Buckbeak! | An Auror's Return to the Past EP02",
+      "kinds": [
+        "video"
+      ],
+      "creator": "EpicVerse傳奇影域",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=w6faRM46wDo",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by EpicVerse傳奇影域.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-OfVAqe2jYjc",
+      "title": "Fate Made Them Enemies, Yet They Could Never Let Each Other Go | Harry & Lady Malfoy",
+      "kinds": [
+        "video"
+      ],
+      "creator": "EpicVerse傳奇影域",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=OfVAqe2jYjc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by EpicVerse傳奇影域.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-SxbZk-TVZaQ",
+      "title": "Harry Travels Back in Time… But Ron and Malfoy Are Girls?! | An Auror's Return to the Past EP01",
+      "kinds": [
+        "video"
+      ],
+      "creator": "EpicVerse傳奇影域",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=SxbZk-TVZaQ",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by EpicVerse傳奇影域.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-ALXW9E9KIbU",
+      "title": "I Saw a Happy Future… But Forgot the Promise I Must Never Forget | Lady Malfoy",
+      "kinds": [
+        "video"
+      ],
+      "creator": "EpicVerse傳奇影域",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=ALXW9E9KIbU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by EpicVerse傳奇影域.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-FBR1HW4TQO0",
+      "title": "DRACO THINKS A TOILET PAPER ROLL IS HER BABY?! 😂🧻 | Harry Potter Comic Dub",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Tnudubs",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=FBR1HW4TQO0",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Tnudubs.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-F_TZ5A6jNdM",
+      "title": "Malfoid Won't Admit It : Yule Ball",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Zey",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=F_TZ5A6jNdM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Zey.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-KbP4qdNQ1m4",
+      "title": "Draconia’s Christmas 01 - Left the Manor for Him… But It's NOT a Date | Malfoid",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Forgotten Chapter",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=KbP4qdNQ1m4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by The Forgotten Chapter.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-E961_G7GnI0",
+      "title": "Draconia vs MEGALODON | Christmas Aquarium Savior",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DogWarts",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=E961_G7GnI0",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by DogWarts.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-XBi2Zdpwbdw",
+      "title": "HARRY × DRACONIA | WEDDING COLLECTION",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Nova AI Storyverse",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=XBi2Zdpwbdw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Nova AI Storyverse.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-qvdwxiKZoDg",
+      "title": "Draconia Malfoy x Harry Potter | All Sweet Scenes | Part 01",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Nova AI Storyverse",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=qvdwxiKZoDg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Nova AI Storyverse.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-viF1OL9QKOc",
+      "title": "Hunted | Episode 2: The First Escape (Malfoy AU Film)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "MYSTAVELLE",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=viF1OL9QKOc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by MYSTAVELLE.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-CQ85xgm9diw",
+      "title": "Harry Potter & Draconia Malfoy – Under the Mistletoe",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Beyond Hogwarts",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=CQ85xgm9diw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Beyond Hogwarts.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-G3tddxRSHns",
+      "title": "You Hurt Her | A Malfoid Fanfiction | Malfoidcember",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Imperator Drakonov",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=G3tddxRSHns",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by Imperator Drakonov.",
       "tags": [
         "video",
         "youtube"
