@@ -2135,6 +2135,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=IQ9eFc9Lnls", label: "Chapter 17: Fire 🔥 (A Dracaena Malfoy Saga)", also: ["https://malfoid.duckdns.org/music/AlxAIProductions/2026-11-26%20Chapter%2017%EF%BC%9A%20Fire%20%F0%9F%94%A5%20%28A%20Dracaena%20Malfoy%20Saga%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=uGjtPxQ0XZ8", label: "Chapter 16: Pride & Plea (A Dracaena Malfoy Saga)", also: ["https://malfoid.duckdns.org/video/AlxAIProductions/2026-11-20%20Chapter%2016%EF%BC%9A%20Pride%20%26%20Plea%20%28A%20Dracaena%20Malfoy%20Saga%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=tvrElocnyRI", label: "Chapter 19: One Night (A Dracaena Malfoy Sage)", also: ["https://malfoid.duckdns.org/music/AlxAIProductions/2026-12-07%20Chapter%2019%EF%BC%9A%20One%20Night%20%28A%20Dracaena%20Malfoy%20Sage%29.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=-VKs_vhB77I", label: "Chapter 21: I Must Not (A Dracaena Malfoy Saga)"}
     tags: [video, ai-generated, youtube]
   - id: "creator-schmede-ai"
     thumb: "https://i.ytimg.com/vi/cNyD-fQWU-Q/hqdefault.jpg"
@@ -41421,6 +41422,7 @@ works:
     summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
     videos:
       - {url: "https://www.youtube.com/watch?v=5c9Ap1zov4I", label: "Draconia Malfoy | Episode 1: Philosopher's Stone | Part 1", also: ["https://malfoid.duckdns.org/video/andrew_denefit/2026-12-05%20Draconia%20Malfoy%20%EF%BD%9C%20Episode%201%EF%BC%9A%20Philosopher%27s%20Stone%20%EF%BD%9C%20Part%201.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=qS1z7y5d8jo", label: "Draconia Malfoy | Episode 1: Philosopher's Stone | Part 3"}
     tags: [video, youtube]
   - id: "creator-theforgott3n-chapter"
     thumb: "https://i.ytimg.com/vi/OeBV1u00Gk8/hqdefault.jpg"
@@ -42029,6 +42031,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=ENWTebfFYio", label: "[Malfoid] Book 1- Chapter 6", also: ["https://malfoid.duckdns.org/stories/Nam%20Plume/2026-11-12%20%5BMalfoid%5D%20Book%201-%20Chapter%206.mp4"]}
       - {url: "https://www.youtube.com/watch?v=ZoG7Xm_1zAg", label: "[Malfoid] Book 1- Chapter 7", also: ["https://malfoid.duckdns.org/stories/Nam%20Plume/2026-11-16%20%5BMalfoid%5D%20Book%201-%20Chapter%207.mp4"]}
       - {url: "https://www.youtube.com/watch?v=hQNgKWy3WHU", label: "[Malfoid] Book 1- Chapter 9", also: ["https://malfoid.duckdns.org/stories/Nam%20Plume/2026-11-29%20%5BMalfoid%5D%20Book%201-%20Chapter%209.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=JfQjpCvILTU", label: "[Malfoid] Book 1- Chapter 12"}
     tags: [video, youtube]
   - id: "creator-therestrictedshelf"
     thumb: "https://i.ytimg.com/vi/ott5Wi723_0/hqdefault.jpg"
@@ -44834,6 +44837,28 @@ works:
     embed: "https://www.youtube.com/watch?v=VUbmx3FrcbM"
     language: "English"
     added: 2026-12-14
+    summary: "Malfoid video on YouTube by The Restricted Shelf."
+    tags: ["video", "youtube"]
+  - id: "video-yt-hSxIkhIT-rg"
+    title: "Chapter 46 P1 | The Villainess Malfoy [Podfic]"
+    first_name: ""
+    kind: video
+    creator: "The Restricted Shelf"
+    url: "https://www.youtube.com/watch?v=hSxIkhIT-rg"
+    embed: "https://www.youtube.com/watch?v=hSxIkhIT-rg"
+    language: "English"
+    added: 2026-12-20
+    summary: "Malfoid video on YouTube by The Restricted Shelf."
+    tags: ["video", "youtube"]
+  - id: "video-yt-U_YgPwT40zU"
+    title: "Chapter 46 P2 | The Villainess Malfoy [Podfic]"
+    first_name: ""
+    kind: video
+    creator: "The Restricted Shelf"
+    url: "https://www.youtube.com/watch?v=U_YgPwT40zU"
+    embed: "https://www.youtube.com/watch?v=U_YgPwT40zU"
+    language: "English"
+    added: 2026-12-20
     summary: "Malfoid video on YouTube by The Restricted Shelf."
     tags: ["video", "youtube"]
   - id: "video-yt-ooz0sjy76U4"

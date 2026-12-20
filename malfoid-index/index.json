@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-19",
-  "count": 4615,
+  "latest_added": "2026-12-20",
+  "count": 4617,
   "greylisted_count": 716,
   "works": [
     {
@@ -6349,6 +6349,11 @@
           "also": [
             "https://malfoid.duckdns.org/music/AlxAIProductions/2026-12-07%20Chapter%2019%EF%BC%9A%20One%20Night%20%28A%20Dracaena%20Malfoy%20Sage%29.mp4"
           ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=-VKs_vhB77I",
+          "label": "Chapter 21: I Must Not (A Dracaena Malfoy Saga)",
+          "also": []
         }
       ],
       "items": [],
@@ -125517,6 +125522,11 @@
           "also": [
             "https://malfoid.duckdns.org/video/andrew_denefit/2026-12-05%20Draconia%20Malfoy%20%EF%BD%9C%20Episode%201%EF%BC%9A%20Philosopher%27s%20Stone%20%EF%BD%9C%20Part%201.mp4"
           ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=qS1z7y5d8jo",
+          "label": "Draconia Malfoy | Episode 1: Philosopher's Stone | Part 3",
+          "also": []
         }
       ],
       "items": [],
@@ -127444,6 +127454,11 @@
           "also": [
             "https://malfoid.duckdns.org/stories/Nam%20Plume/2026-11-29%20%5BMalfoid%5D%20Book%201-%20Chapter%209.mp4"
           ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=JfQjpCvILTU",
+          "label": "[Malfoid] Book 1- Chapter 12",
+          "also": []
         }
       ],
       "items": [],
@@ -134429,6 +134444,52 @@
       "also": [],
       "language": "English",
       "added": "2026-12-14",
+      "summary": "Malfoid video on YouTube by The Restricted Shelf.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-hSxIkhIT-rg",
+      "title": "Chapter 46 P1 | The Villainess Malfoy [Podfic]",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Restricted Shelf",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=hSxIkhIT-rg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
+      "summary": "Malfoid video on YouTube by The Restricted Shelf.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-U_YgPwT40zU",
+      "title": "Chapter 46 P2 | The Villainess Malfoy [Podfic]",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The Restricted Shelf",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=U_YgPwT40zU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-20",
       "summary": "Malfoid video on YouTube by The Restricted Shelf.",
       "tags": [
         "video",
