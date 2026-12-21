@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-21",
-  "count": 4661,
+  "count": 4672,
   "greylisted_count": 716,
   "works": [
     {
@@ -138592,6 +138592,259 @@
         "romance"
       ],
       "length": "novel",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-BwOERRhUtQA",
+      "title": "Just Once Be Someone's First Choice",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Zandran",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=BwOERRhUtQA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-21",
+      "summary": "Malfoid video on YouTube by Zandran.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-gWGA5EBWVpg",
+      "title": "Follow My Lead",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Zandran",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=gWGA5EBWVpg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-21",
+      "summary": "Malfoid video on YouTube by Zandran.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-wdtPSJuNFyE",
+      "title": "Playing the Long Game",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Zandran",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=wdtPSJuNFyE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-21",
+      "summary": "Malfoid video on YouTube by Zandran.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-zKbT3S4c6bk",
+      "title": "Harry Grinned at Voldemort's Curse | The Villainess Malfoy Ch. 88 | Malfoid Audiobook/Visual Novel",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Moonquill Theater",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=zKbT3S4c6bk",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-21",
+      "summary": "Malfoid video on YouTube by Moonquill Theater.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-m4LxD62FIvw",
+      "title": "Slytherin Turns on Malfoy | The Villainess Malfoy Ch. 89 | Malfoid Audiobook/Visual Novel",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Moonquill Theater",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=m4LxD62FIvw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-21",
+      "summary": "Malfoid video on YouTube by Moonquill Theater.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-SeKQwKjr5l4",
+      "title": "Malfoid - I Was Joking · The Long Cut",
+      "kinds": [
+        "video"
+      ],
+      "creator": "schmede_AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=SeKQwKjr5l4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-21",
+      "summary": "Malfoid video on YouTube by schmede_AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-YDLvyeJioVM",
+      "title": "Draconia Malfoy - EP35 - Mirror of Erised",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Dangley Films",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=YDLvyeJioVM",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-21",
+      "summary": "Malfoid video on YouTube by Dangley Films.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-HMeWGxtGe_o",
+      "title": "Detention Pt 4",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Josh Rother",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=HMeWGxtGe_o",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-21",
+      "summary": "Malfoid video on YouTube by Josh Rother.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-k_yhNeI9flI",
+      "title": "MALFOID — A DAY OUT OF THE ORDINARY part 1☔",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Fz",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=k_yhNeI9flI",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-21",
+      "summary": "Malfoid video on YouTube by Fz.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-qygkzKan_AU",
+      "title": "MALFOID — A DAY OUT OF THE ORDINARY PART 2 ❤️☕",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Fz Verse",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=qygkzKan_AU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-21",
+      "summary": "Malfoid video on YouTube by Fz Verse.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-ob6ueOv0w6M",
+      "title": "Episode 9 | DRACONIA MALFOY | DnDMotion",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DnDMotion",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=ob6ueOv0w6M",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-21",
+      "summary": "Malfoid video on YouTube by DnDMotion.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
       "format": "other",
       "videos": [],
       "items": [],
