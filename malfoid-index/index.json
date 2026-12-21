@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-21",
-  "count": 4672,
+  "count": 4674,
   "greylisted_count": 716,
   "works": [
     {
@@ -138840,6 +138840,52 @@
       "language": "English",
       "added": "2026-12-21",
       "summary": "Malfoid video on YouTube by DnDMotion.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-vrWGHeMN8Xg",
+      "title": "Draconia Malfoid LAST CHRISTMAS Dance Music Video | Draconia & Harry",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Next Realm Studios",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=vrWGHeMN8Xg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-21",
+      "summary": "Malfoid video on YouTube by Next Realm Studios.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-xSODOzFWQeE",
+      "title": "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.26",
+      "kinds": [
+        "video"
+      ],
+      "creator": "malfoid-K",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=xSODOzFWQeE",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-21",
+      "summary": "Malfoid video on YouTube by malfoid-K.",
       "tags": [
         "video",
         "youtube"
