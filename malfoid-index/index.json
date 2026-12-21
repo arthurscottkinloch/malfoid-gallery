@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-20",
-  "count": 4660,
+  "latest_added": "2026-12-21",
+  "count": 4661,
   "greylisted_count": 716,
   "works": [
     {
@@ -138567,6 +138567,31 @@
         "youtube"
       ],
       "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "fanfic-ao3-96595576",
+      "title": "Harry Potter and The Mirror of Erised Series",
+      "kinds": [
+        "fanfic"
+      ],
+      "creator": "Magiquill9",
+      "first_name": "",
+      "url": "https://archiveofourown.org/works/96595576",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-21",
+      "summary": "Harry dies in the Forbidden Forest, wakes in his first year, and is sorted into Slytherin. Everything is familiar except Draconia Malfoy. Ongoing, 9 chapters posted.",
+      "tags": [
+        "time-travel",
+        "slytherin-harry",
+        "slow-burn",
+        "romance"
+      ],
+      "length": "novel",
       "format": "other",
       "videos": [],
       "items": [],
