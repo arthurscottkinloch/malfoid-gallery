@@ -636,7 +636,7 @@ entries:
     input: "input/2026-11-06-advent-21.yaml"
     image: "images/2026-11-06-advent-21.jpg"
     planned: 2026-12-21
-    posted:
+    posted: {date: 2026-12-21, x: "https://x.com/rhedak1/status/2134770794010145187"}
   - id: "2026-11-06-advent-22"
     title: "Advent day 22: hanging stockings"
     created: 2026-11-06
@@ -818,7 +818,7 @@ entries:
     input: "input/2026-12-01-31days-21.yaml"
     image: "images/2026-12-01-31days-21.jpg"
     planned: 2026-12-21
-    posted:
+    posted: {date: 2026-12-21, x: "https://x.com/rhedak1/status/2134823625324925440"}
   - id: "2026-12-01-31days-22"
     title: "Day 22: Ice skating, not falling (mostly)"
     created: 2026-12-01
