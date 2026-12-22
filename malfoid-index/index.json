@@ -2,8 +2,8 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-22",
-  "count": 4692,
-  "greylisted_count": 716,
+  "count": 4691,
+  "greylisted_count": 715,
   "works": [
     {
       "id": "webcomic-malfoid-girl-who-yearned",
@@ -149840,32 +149840,6 @@
       "language": "",
       "added": "2026-11-20",
       "summary": "Malfoid videos by TS Malfoy AND Harry Potter, archived on the M.A. (Malfoid Archive).",
-      "tags": [
-        "video",
-        "archive"
-      ],
-      "length": "unknown",
-      "format": "other",
-      "videos": [],
-      "items": [],
-      "greylisted": true
-    },
-    {
-      "id": "creator-ma-talesinmeiody",
-      "title": "Tales in Melody",
-      "kinds": [
-        "creator",
-        "video"
-      ],
-      "creator": "Tales in Melody (@TalesInMeIody)",
-      "first_name": "",
-      "url": "https://www.youtube.com/@TalesInMeIody",
-      "also": [
-        "https://malfoid.duckdns.org/video/Tales%20in%20Melody/"
-      ],
-      "language": "",
-      "added": "2026-11-20",
-      "summary": "Malfoid videos by Tales in Melody, archived on the M.A. (Malfoid Archive).",
       "tags": [
         "video",
         "archive"

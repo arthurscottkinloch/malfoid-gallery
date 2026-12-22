@@ -4360,17 +4360,6 @@ works:
     summary: "Malfoid videos by TS Malfoy AND Harry Potter, archived on the M.A. (Malfoid Archive)."
     tags: [video, archive]
   # unknown (no sample)
-  - id: "creator-ma-talesinmeiody"
-    title: "Tales in Melody"
-    first_name: ""
-    kind: [creator, video]
-    creator: "Tales in Melody (@TalesInMeIody)"
-    url: "https://www.youtube.com/@TalesInMeIody"
-    also: ["https://malfoid.duckdns.org/video/Tales%20in%20Melody/"]
-    added: 2026-11-20
-    summary: "Malfoid videos by Tales in Melody, archived on the M.A. (Malfoid Archive)."
-    tags: [video, archive]
-  # unknown (no sample)
   - id: "creator-ma-tatoru8268"
     title: "Tatoru"
     first_name: ""
