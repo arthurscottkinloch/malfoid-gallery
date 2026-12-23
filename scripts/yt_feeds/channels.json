@@ -412,6 +412,11 @@
       "name": "Centravio Studios"
     },
     {
+      "handle": "channel/UCMhRt1tSfVtY8BTOP0G0SHg",
+      "channel_id": "UCMhRt1tSfVtY8BTOP0G0SHg",
+      "name": "channel/UCMhRt1tSfVtY8BTOP0G0SHg"
+    },
+    {
       "handle": "channel/UCSudk-hFy7pKFbucyrgF-SQ",
       "channel_id": "UCSudk-hFy7pKFbucyrgF-SQ",
       "name": "channel/UCSudk-hFy7pKFbucyrgF-SQ"
@@ -579,11 +584,6 @@
     {
       "handle": "@Draconia_Malfoy1",
       "channel_id": "UCUum0BdX8UaEVbb8iP6Yd5w",
-      "name": "Draconia"
-    },
-    {
-      "handle": "@Draconiayoutube",
-      "channel_id": "UCjC3VsV8fGRNDW8uGu5acAw",
       "name": "Draconia"
     },
     {
@@ -970,6 +970,11 @@
       "handle": "@IchiMaruOfficial",
       "channel_id": "UCTJHr7XNIcjlOfSHL-Cr37Q",
       "name": "IchiMaru Official"
+    },
+    {
+      "handle": "@Draconiayoutube",
+      "channel_id": "UCjC3VsV8fGRNDW8uGu5acAw",
+      "name": "ideafeed"
     },
     {
       "handle": "channel/UCG1p8do98TbE9HJ4i5lhdFg",
@@ -1790,11 +1795,6 @@
       "handle": "@SagaSongCinema",
       "channel_id": "UCypFIlWRQtBpXuKEj0ANECg",
       "name": "SagaSong Cinema"
-    },
-    {
-      "handle": "channel/UCMhRt1tSfVtY8BTOP0G0SHg",
-      "channel_id": "UCMhRt1tSfVtY8BTOP0G0SHg",
-      "name": "SaitoSuper"
     },
     {
       "handle": "@SaltyStudioAnime",

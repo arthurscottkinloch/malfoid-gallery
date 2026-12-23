@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-22",
-  "count": 4691,
+  "latest_added": "2026-12-23",
+  "count": 4697,
   "greylisted_count": 715,
   "works": [
     {
@@ -139300,6 +139300,144 @@
       "language": "English",
       "added": "2026-12-22",
       "summary": "Malfoid video on YouTube by Tales in Melody.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-B_cQ_sEEzD8",
+      "title": "Dracilla Malfoy: Beyond the Spell Episode 3-2 #malfoid #malfoy #harrypotter #enemiestolovers #ai",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Astor Street Media",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=B_cQ_sEEzD8",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-23",
+      "summary": "Malfoid video on YouTube by Astor Street Media.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-0_2Dh0z4L2A",
+      "title": "Malfoid Headcanon | Yule Ball - pt6",
+      "kinds": [
+        "video"
+      ],
+      "creator": "detritus1234",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=0_2Dh0z4L2A",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-23",
+      "summary": "Malfoid video on YouTube by detritus1234.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-UAdZWINOHNg",
+      "title": "Episode 10 | DRACONIA MALFOY | DnDMotion",
+      "kinds": [
+        "video"
+      ],
+      "creator": "DnDMotion",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=UAdZWINOHNg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-23",
+      "summary": "Malfoid video on YouTube by DnDMotion.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-KwpIYTzswLs",
+      "title": "1 Hour of Real-Life Malfoid 🐍 Live-Action AI Female Draco Malfoy (Ep. 9)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "TOONER",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=KwpIYTzswLs",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-23",
+      "summary": "Malfoid video on YouTube by TOONER.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-PvgdSIIexqU",
+      "title": "Draconia Ep - 57",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Galo Gonzalez",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=PvgdSIIexqU",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-23",
+      "summary": "Malfoid video on YouTube by Galo Gonzalez.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-MJmyCoIqsp4",
+      "title": "Draconia Ep - 60",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Raw AI Legends",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=MJmyCoIqsp4",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-23",
+      "summary": "Malfoid video on YouTube by Raw AI Legends.",
       "tags": [
         "video",
         "youtube"
